@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T02:21:24.853161+00:00",
+  "scraped_at": "2026-12-01T09:40:46.788869+00:00",
   "resorts": {
     "oze_iwakura": {
       "available": true,
@@ -21,8 +21,9 @@
       "note": "積雪量の要素が見つかりませんでした"
     },
     "hodaigi": {
-      "available": false,
-      "note": "公式サイトの表示が2026.3.29 06:30更新のまま更新されていません（オフシーズンの可能性）"
+      "available": true,
+      "amount": 100.0,
+      "updated": "2026.12.1 07:30"
     },
     "naeba": {
       "available": false,

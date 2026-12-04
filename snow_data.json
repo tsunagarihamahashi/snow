@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T20:48:50.047236+00:00",
+  "scraped_at": "2026-12-04T10:29:14.289343+00:00",
   "resorts": {
     "oze_iwakura": {
       "available": true,
@@ -13,8 +13,8 @@
     },
     "kawaba": {
       "available": true,
-      "amount": 0.0,
-      "updated": "2026/09/25/12:27"
+      "amount": 30.0,
+      "updated": "2026/12/04/13:46"
     },
     "marunuma": {
       "available": false,

@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T09:23:41.840826+00:00",
+  "scraped_at": "2026-12-17T01:40:07.563614+00:00",
   "resorts": {
     "oze_iwakura": {
       "available": true,
@@ -22,7 +22,7 @@
     "hodaigi": {
       "available": true,
       "amount": 0.0,
-      "updated": "2026.12.16 07:25"
+      "updated": "2026.12.17 07:25"
     },
     "naeba": {
       "available": false,

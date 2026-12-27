@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T00:46:43.953768+00:00",
+  "scraped_at": "2026-12-27T00:16:43.088520+00:00",
   "resorts": {
     "oze_iwakura": {
       "available": true,
@@ -9,12 +9,12 @@
     },
     "ishiuchi_maruyama": {
       "available": false,
-      "note": "オフシーズンのため積雪情報が未掲載です"
+      "note": "積雪要素は見つかったが未対応の構造です（要確認）"
     },
     "kawaba": {
       "available": true,
       "amount": 60.0,
-      "updated": "2026/12/26/06:01"
+      "updated": "2026/12/27/06:35"
     },
     "marunuma": {
       "available": false,
@@ -22,8 +22,8 @@
     },
     "hodaigi": {
       "available": true,
-      "amount": 30.0,
-      "updated": "2026.12.26 06:29"
+      "amount": 40.0,
+      "updated": "2026.12.27 06:10"
     },
     "naeba": {
       "available": false,

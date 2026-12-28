@@ -4,6 +4,7 @@ Static site build: data/resorts/<id>.json + templates/ -> lp_prototype_<id>.html
     python build.py            # build everything
     python build.py naeba      # build one resort (and the index)
 """
+import hashlib
 import json
 import re
 import sys
@@ -21,6 +22,16 @@ env = Environment(
     trim_blocks=False,
     lstrip_blocks=False,
 )
+
+
+
+def asset(name: str) -> str:
+    """CSS/JSはサーバー側で7日間キャッシュされるため、中身が変わったらURLも変わるようにする。"""
+    data = (ROOT / "assets" / name).read_bytes().replace(b"\r\n", b"\n")
+    return f"assets/{name}?v={hashlib.sha256(data).hexdigest()[:8]}"
+
+
+env.globals["asset"] = asset
 
 # keys the browser-side script needs; everything else stays server-rendered
 PAYLOAD_KEYS = ("price", "rental", "weather", "snow", "season", "livecam")

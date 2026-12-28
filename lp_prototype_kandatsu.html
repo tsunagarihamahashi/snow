@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>神立スノーリゾート</title>
+<title>神立スノーリゾートの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関東から一番近い100%天然雪</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥5,800〜6,800</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">湯沢IC 約3分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料シャトル</span></a>
+  </div>
+  <ul class="tags"><li>ナイター</li><li>温泉（場内）</li><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,7 +47,7 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値。トップシーズン（12/19〜3/28）は平日8:00・土休日7:00始発。ナイターは12/18〜3/27の金・土・祝前日＋年末年始5夜連続（12/29〜1/2）。プレシーズン12/11〜18、春シーズン3/29〜4/11は8:00〜16:00</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
     <a href="#reviews">口コミ</a>
@@ -65,7 +77,8 @@
       <div class="stat stat-wide tier-mid"><div class="num">8<span class="num-unit">位 / 13件</span></div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさは駐車場台数を来場者数の代理指標として算出した参考値。輸送力はクワッド3・ペア3の標準値から推定。順位は算出対象13ゲレンデ中。</p>
-    <p class="calc-foot" style="margin-top:8px;">コース16本の内訳は初級5・中級5・上級6（公式コースガイドより本サイトで集計）。最長滑走はミルキーウェイコース（尾根づたいの上級ロングコース）。首都圏から一番近い100%天然雪スキー場。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">コース16本の内訳は初級5・中級5・上級6（公式コースガイドより本サイトで集計）。<details class="more"><summary>くわしい条件</summary>最長滑走はミルキーウェイコース（尾根づたいの上級ロングコース）。首都圏から一番近い100%天然雪スキー場。</details></div>
     <a class="map-card" href="https://www.kandatsu.com/course-guide/" target="_blank" rel="noopener">
       <div class="mc-text">
         <span class="mc-title">コースマップを見る（公式サイト）</span>
@@ -96,7 +109,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">スキー・スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。総合評価3.68（口コミサイト集計値）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スキー・スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。総合評価3.68（口コミサイト集計値）。</div>
   </section>
 
   <section id="weather">
@@ -138,7 +152,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金。WEBチケットは前日までの事前購入が割安（当日購入は平日¥5,500／土曜¥6,000）。日中4時間券 平日¥4,700／土曜¥4,900（小学生¥3,000／¥3,500）。早割1日券¥4,500（12/10まで販売、3/28まで利用可）。19・20歳割は平日¥3,000／土休日¥3,500、平日限定レディースデイ¥3,800（1日券＋フェイスパック＋クレープor神の湯）、誕生日当日は1日券無料（要身分証）。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金。<details class="more"><summary>くわしい条件</summary>WEBチケットは前日までの事前購入が割安（当日購入は平日¥5,500／土曜¥6,000）。日中4時間券 平日¥4,700／土曜¥4,900（小学生¥3,000／¥3,500）。早割1日券¥4,500（12/10まで販売、3/28まで利用可）。19・20歳割は平日¥3,000／土休日¥3,500、平日限定レディースデイ¥3,800（1日券＋フェイスパック＋クレープor神の湯）、誕生日当日は1日券無料（要身分証）。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -151,7 +166,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">1日レンタルの料金。板・ブーツ・ウェア全てセットの場合は大人¥9,500／子供¥6,000のセット割引もあります（公式サイトでご確認ください）。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">1日レンタルの料金。板・ブーツ・ウェア全てセットの場合は大人¥9,500／子供¥6,000のセット割引もあります（公式サイトでご確認ください）。</div>
         </div>
       </details>
     </div>
@@ -163,7 +179,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>ポラリスコース</span><span class="shop-tag">緩やかで広いコース・スクールレッスンにも使用</span></div></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">キッズ向け施設・料金の詳細は<a class="outlink" href="https://www.kandatsu.com/" rel="noopener" target="_blank">公式サイト</a>でご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">キッズ向け施設・料金の詳細は<a class="outlink" href="https://www.kandatsu.com/" rel="noopener" target="_blank">公式サイト</a>でご確認ください。</div>
   </section>
 
   <section id="gochiso">
@@ -174,7 +191,8 @@
       <li><div class="shop-main"><span>大阪焼肉ふたごや</span><span class="shop-tag">大阪鶴橋ルーツの焼肉丼店</span></div><a class="maplink" href="https://www.google.com/maps/search/%E7%A5%9E%E7%AB%8B%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E5%A4%A7%E9%98%AA%E7%84%BC%E8%82%89%E3%81%B5%E3%81%9F%E3%81%94%E3%82%84" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>神立クレープ</span><span class="shop-tag">直営クレープショップ</span></div><a class="maplink" href="https://www.google.com/maps/search/%E7%A5%9E%E7%AB%8B%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E7%A5%9E%E7%AB%8B%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%97" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -183,7 +201,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>神の湯＆サウナ</span><span class="shop-tag">GROUND BASE 4階・約400人収容の湯沢エリア最大級の大浴場、露天風呂＋サウナ＋ジャグジー</span></div><span class="shop-tag">大人¥1,300／小人¥600</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">営業時間は月〜木14:00〜18:00、金14:00〜24:00、土0:00〜24:00（曜日により変動）。雪見風呂が楽しめる露天風呂も完備。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">営業時間は月〜木14:00〜18:00、金14:00〜24:00、土0:00〜24:00（曜日により変動）。雪見風呂が楽しめる露天風呂も完備。</div>
   </section>
 
   <section id="access">
@@ -220,6 +239,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月11日（プレシーズン）〜2027年4月11日（春シーズン終了）・公式発表。トップシーズンは12月19日〜3月28日。コースマップは神立スノーリゾート公式サイト掲載の著作物です。</p>

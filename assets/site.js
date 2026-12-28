@@ -2,7 +2,9 @@
   const R = window.RESORT;
   if (!R) return;
   const yen = (n) => "¥" + Number(n).toLocaleString();
+  const priceText = (n) => (n == null ? "販売なし" : n === 0 ? "無料" : yen(n));
   const $ = (id) => document.getElementById(id);
+  const setText = (id, t) => { const el = $(id); if (el) el.textContent = t; };
 
   let liftTotal = 0;
   let rentalTotal = 0;
@@ -39,10 +41,11 @@
     function render() {
       const pr = prices();
       P.categories.forEach((cat) => {
-        catRows.querySelector(`[data-price="${cat.key}"]`).textContent = yen(pr[cat.key]);
-        catRows.querySelector(`[data-count="${cat.key}"]`).value = counts[cat.key];
+        catRows.querySelector(`[data-price="${cat.key}"]`).textContent = priceText(pr[cat.key]);
+        catRows.querySelector(`[data-count="${cat.key}"]`).value = pr[cat.key] == null ? 0 : counts[cat.key];
+        catRows.querySelectorAll(`button[data-key="${cat.key}"]`).forEach((b) => { b.disabled = pr[cat.key] == null; });
       });
-      const total = P.categories.reduce((s, cat) => s + pr[cat.key] * counts[cat.key], 0);
+      const total = P.categories.reduce((s, cat) => s + (pr[cat.key] || 0) * counts[cat.key], 0);
       $("totalAmount").textContent = yen(total);
       liftTotal = total;
       updateGrandTotal();
@@ -281,16 +284,19 @@
     fetch("snow_data.json").then((r) => r.json()).then((json) => {
       const d = json.resorts && json.resorts[S.key];
       if (!d || !d.available) {
-        el.outerHTML = `<p class="snowdepth-unavailable">積雪の実測値は${(d && d.note) || "現在取得できません"}。<a href="${S.fallback_url}" target="_blank" rel="noopener">公式サイト</a>でご確認ください。</p>`;
+        setText("glSnow", "公式サイトで確認");
+        el.outerHTML = `<p class="snowdepth-unavailable">積雪の実測値はこのページではまだ表示できません。<a href="${S.fallback_url}" target="_blank" rel="noopener">公式サイト</a>でご確認ください。</p>`;
         return;
       }
       const cells = S.layout === "top_mid_base"
         ? [["top", "上部 cm"], ["mid", "中間 cm"], ["base", "ベース cm"]]
         : [["amount", "積雪 cm"]];
+      const shown = cells.filter(([k]) => d[k] != null);
+      setText("glSnow", shown.length > 1 ? shown.map(([k, l]) => `${l.replace(" cm", "")}${d[k]}`).join(" / ") + "cm" : `${d[shown[0][0]]}cm`);
       el.innerHTML = `
-        <div class="sd-cells">${cells.map(([k, l]) => `<div class="sd-cell"><div class="sd-num">${d[k]}</div><div class="sd-label">${l}</div></div>`).join("")}</div>
+        <div class="sd-cells">${shown.map(([k, l]) => `<div class="sd-cell"><div class="sd-num">${d[k]}</div><div class="sd-label">${l}</div></div>`).join("")}</div>
         <div class="sd-updated">積雪実測値・公式サイト ${d.updated || ""} 更新</div>`;
-    }).catch(() => { el.outerHTML = '<p class="snowdepth-unavailable">積雪データを取得できませんでした。</p>'; });
+    }).catch(() => { setText("glSnow", "公式サイトで確認"); el.outerHTML = '<p class="snowdepth-unavailable">積雪データを取得できませんでした。</p>'; });
   }
 
   // ---------------------------------------------------------------- weather (Open-Meteo, no API key)
@@ -339,8 +345,13 @@
       btn.setAttribute("aria-pressed", "true");
       renderCards();
     }));
-    fetch(url).then((r) => r.json()).then((json) => { data = json; renderCards(); })
-      .catch(() => { row.innerHTML = '<p class="weather-foot">天気情報の取得に失敗しました。</p>'; });
+    fetch(url).then((r) => r.json()).then((json) => {
+      data = json;
+      renderCards();
+      const D = json.daily, gl = $("glWeather"), snow = D.snowfall_sum[0];
+      if (gl) gl.innerHTML = `${ICONS[wmo(D.weather_code[0])]}<span>${Math.round(D.temperature_2m_max[0])}°/${Math.round(D.temperature_2m_min[0])}°${snow >= 0.5 ? ` 雪${snow.toFixed(0)}cm` : ""}</span>`;
+    })
+      .catch(() => { setText("glWeather", "取得できません"); row.innerHTML = '<p class="weather-foot">天気情報の取得に失敗しました。</p>'; });
   }
 
   // ---------------------------------------------------------------- season status
@@ -351,8 +362,8 @@
     const approx = S.approximate ? "（目安）" : "";
     if (now >= start && now <= end) {
       pill.classList.add("open");
-      st.textContent = S.approximate ? "営業中（シーズン期間内・目安）" : "営業中（シーズン期間内）";
-      note.textContent = "積雪・リフト稼働の最新状況は公式サイトでご確認ください";
+      st.textContent = `営業期間内${approx}`;
+      note.innerHTML = `きょうの営業・コース状況は<a href="${R.snow.fallback_url}" target="_blank" rel="noopener">公式サイト</a>で確認`;
     } else {
       pill.classList.add("closed");
       st.textContent = "営業期間外";
@@ -400,6 +411,23 @@
     // iframes: initial src is rendered server-side; nothing to do until a tab is clicked
   }
 
+  // ---------------------------------------------------------------- jumpnav: いま見ている項目を示す
+  function initNav() {
+    const nav = document.querySelector(".jumpnav .inner");
+    if (!nav || !("IntersectionObserver" in window)) return;
+    const links = new Map([...nav.querySelectorAll("a")].map((a) => [a.hash.slice(1), a]));
+    let current = null;
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      const a = links.get(e.target.id);
+      if (!e.isIntersecting || !a || a === current) return;
+      if (current) current.removeAttribute("aria-current");
+      a.setAttribute("aria-current", "true");
+      current = a;
+      nav.scrollTo({ left: a.offsetLeft - nav.clientWidth / 2 + a.clientWidth / 2 });
+    }), { rootMargin: "-25% 0px -70% 0px" });
+    links.forEach((a, id) => { const sec = $(id); if (sec) io.observe(sec); });
+  }
+
   // ---------------------------------------------------------------- boot
   if (R.price.mode === "lines") initPriceLines(R.price); else initPriceRows(R.price);
   if (R.rental.mode === "stepper") initRentalStepper(R.rental);
@@ -409,4 +437,5 @@
   initWeather(R.weather);
   initSeason(R.season);
   initLivecam(R.livecam);
+  initNav();
 })();

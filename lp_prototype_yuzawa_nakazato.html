@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>湯沢中里スノーリゾート</title>
+<title>湯沢中里スノーリゾートの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関越道 湯沢ICから約5km・越後中里駅直結</p>
@@ -22,6 +23,16 @@
       <span class="pill" id="statusPill"><span class="dot"></span><span id="statusText">確認中</span></span>
       <span class="status-note" id="statusNote"></span>
     </div>
+  </div>
+</div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥6,700</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">湯沢IC 約10分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">駅直結</span></a>
   </div>
 </div>
 
@@ -35,10 +46,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値（リフト営業8:30〜16:30、営業期間12/19〜3/28予定）。天候・日照時間・積雪により変更の場合あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,7 +77,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積・駐車場台数が公式に公開されていないため算出対象外。</p>
-    <p class="calc-foot" style="margin-top:8px;">公式コース表では初級4（エンゼル・スマイル・キャノピー・フォレスト）、中級2（パノラマ・パラレル）、上級4（ダイナミック・ジャイアント・チャレンジバーン・エクストリーム）に加え、非圧雪コース5本とツリーランエリア「FWT ZONE」がある。子供・ビギナー向けのアトラクションコース「FUN RIDE ZONE」（THE WOODY／PARK／WAVY／BUMPY）も特徴。風に強く運行率が高い。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">公式コース表では初級4（エンゼル・スマイル・キャノピー・フォレスト）、中級2（パノラマ・パラレル）、上級4（ダイナミック・ジャイアント・チャレンジバーン・エクストリーム）に加え、非圧雪コース5本とツリーランエリア「FWT ZONE」がある。<details class="more"><summary>くわしい条件</summary>子供・ビギナー向けのアトラクションコース「FUN RIDE ZONE」（THE WOODY／PARK／WAVY／BUMPY）も特徴。風に強く運行率が高い。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://www.yuzawa-nakazato.com/cms/wp-content/themes/nakazato/images/course-map-2025.jpg" alt="湯沢中里スノーリゾート コースマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.yuzawa-nakazato.com/winter/gerende/course/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -78,28 +90,29 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">湯沢中里<wbr>スノーリゾート</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">湯沢中里<wbr>スノーリゾート</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
-          <li>JR越後中里駅とスキーセンターが連絡通路で直結。越後湯沢駅からの無料シャトルバスもあり、電車で最も行きやすいゲレンデのひとつ</li>
+          <li>JR越後中里駅とスキーセンターが連絡通路で直結。越後湯沢駅からの無料シャトルバスもある</li>
           <li>駐車場の目の前がゲレンデで、小さな子供連れでも荷物を持って歩く距離が短い</li>
           <li>1,000円で1日遊び放題のスマイルキッズパークや100mスノーエスカレーターのエンゼルゲレンデなど、ゲレンデデビュー向けの設備が充実</li>
-          <li>非圧雪コース5本とツリーランエリアがあり、朝イチのパウダーは上級者にも人気</li>
+          <li>非圧雪コース5本とツリーランエリアがある</li>
           <li>薪窯ピッツァの「パオリーノ」やたこ焼き「笑たこ」などゲレ食のバリエーションが豊富</li>
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>コース1本あたりの距離が短く、ロングクルージングを求める人には物足りない</li>
           <li>土日祝は駐車場が有料（¥500、繁忙日¥1,000）</li>
-          <li>標高が低めのため、シーズン序盤・終盤は雪が薄くなりやすい</li>
+          <li>シーズン序盤・終盤は積雪状況の確認を</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -133,7 +146,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金（営業期間12/19〜3/28予定）。5時間券 大人¥5,400／中高生¥4,400／小学生¥2,600、回数券1回¥650。エンゼルゲレンデのスノーエスカレーター専用券¥2,500。障がい者手帳提示で1日券は中学生以上¥4,200／小学生¥2,000（介助者1名も同額）。公式チケットサイト「Smile Ticket」の前売券は割安。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金（営業期間12/19〜3/28予定）。<details class="more"><summary>くわしい条件</summary>5時間券 大人¥5,400／中高生¥4,400／小学生¥2,600、回数券1回¥650。エンゼルゲレンデのスノーエスカレーター専用券¥2,500。障がい者手帳提示で1日券は中学生以上¥4,200／小学生¥2,000（介助者1名も同額）。公式チケットサイト「Smile Ticket」の前売券は割安。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -147,7 +161,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2日以上の連続レンタルはセット20%引き・ウエア付きセット10%引き。板¥3,300／¥2,500、ブーツ¥2,500／¥2,000、ストック¥500、そり¥800などの単品もあり。ゴーグル・手袋・帽子のレンタルなし、事前予約不可、身分証明書が必要。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2日以上の連続レンタルはセット20%引き・ウエア付きセット10%引き。<details class="more"><summary>くわしい条件</summary>板¥3,300／¥2,500、ブーツ¥2,500／¥2,000、ストック¥500、そり¥800などの単品もあり。ゴーグル・手袋・帽子のレンタルなし、事前予約不可、身分証明書が必要。</details></div>
         </div>
       </details>
     </div>
@@ -162,7 +177,8 @@
       <li><div class="shop-main"><span>FUN RIDE ZONE</span><span class="shop-tag">THE WOODY（林間）・THE PARK（障害物）・THE WAVY（ウェーブ）・THE BUMPY（プチモーグル）のキッズ・初心者向けアトラクションコース</span></div><span class="shop-tag">リフト券で利用可</span></li>
       <li><div class="shop-main"><span>スマイルキッズスペース（スキーセンター）</span><span class="shop-tag">ゲレンデを一望できるファミリー専用の無料休憩スペース。休憩所「ブルートレイン・中里」も</span></div><span class="shop-tag">無料</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2026-27シーズンの公式掲載値。キッズパークの入場料（¥1,500）にはスノーエスカレーター、各種ソリ、チュービング、簡易スキーのレンタルが含まれます。リフト券を持っていても別途入場料が必要。未就学児は保護者同伴。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2026-27シーズンの公式掲載値。<details class="more"><summary>くわしい条件</summary>キッズパークの入場料（¥1,500）にはスノーエスカレーター、各種ソリ、チュービング、簡易スキーのレンタルが含まれます。リフト券を持っていても別途入場料が必要。未就学児は保護者同伴。</details></div>
   </section>
 
   <section id="gochiso">
@@ -173,7 +189,8 @@
       <li><div class="shop-main"><span>RESTAURANT SNOWEAT（スキーセンター3F）</span><span class="shop-tag">雪をテーマにしたレストラン。南魚沼産コシヒカリのプレート料理とパスタ。食事11:00〜15:00</span></div><a class="maplink" href="https://www.google.com/maps/search/%E6%B9%AF%E6%B2%A2%E4%B8%AD%E9%87%8C%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20SNOWEAT" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>笑たこ・マウントスナック（マウンテンテラス）</span><span class="shop-tag">揚げないヘルシーなたこ焼きと、カレー・かつ丼・クレープの軽食。9:30〜16:30</span></div><a class="maplink" href="https://www.google.com/maps/search/%E6%B9%AF%E6%B2%A2%E4%B8%AD%E9%87%8C%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E3%83%86%E3%83%A9%E3%82%B9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ほかに昭和レトロな「ナカザトキッチン」（土日祝）やキッチンカーも。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ほかに昭和レトロな「ナカザトキッチン」（土日祝）やキッチンカーも。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</div>
   </section>
 
   <section id="onsen">
@@ -183,7 +200,8 @@
       <li><div class="shop-main"><span>岩の湯（湯沢町営外湯）</span><span class="shop-tag">湯沢IC方面・国道17号沿いの町営日帰り温泉。スキー場から車で約10分</span></div><span class="shop-tag">料金は施設にご確認ください</span></li>
       <li><div class="shop-main"><span>越後湯沢駅周辺の外湯（江神共同浴場・駒子の湯など）</span><span class="shop-tag">無料シャトルバスで越後湯沢駅へ戻ってから入浴できる</span></div><span class="shop-tag">施設により異なる</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。町営外湯の料金・休館日は湯沢町の案内でご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。町営外湯の料金・休館日は湯沢町の案内でご確認ください。</div>
   </section>
 
   <section id="access">
@@ -198,7 +216,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.yuzawa-nakazato.com/winter/access/" target="_blank" rel="noopener">yuzawa-nakazato.com／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">越後中里駅は無人駅・自動改札なし。乗車証明券を駅内で発券し、下車駅で精算する。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">越後中里駅は無人駅・自動改札なし。乗車証明券を駅内で発券し、下車駅で精算する。</div>
   </section>
 
   <section id="news">
@@ -221,6 +240,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月19日〜2027年3月28日（公式発表・予定）。コースマップは湯沢中里スノーリゾート公式サイト掲載の著作物です。</p>

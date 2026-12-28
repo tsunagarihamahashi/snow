@@ -123,7 +123,7 @@
       {
         "key": "adult",
         "label": "大人",
-        "cond": null
+        "cond": "高校生以上"
       },
       {
         "key": "elem",
@@ -154,26 +154,36 @@
       },
       {
         "key": "weekend",
-        "label": "休日"
+        "label": "土日祝"
+      },
+      {
+        "key": "special",
+        "label": "特定日"
       }
     ],
     "aria_label": "日付タイプ",
     "price_table": {
       "weekday": {
-        "adult": 5600,
+        "adult": 6000,
         "elem": 3000,
-        "senior": 5200,
+        "senior": 5700,
         "infant": 0
       },
       "weekend": {
-        "adult": 6300,
+        "adult": 6700,
         "elem": 3000,
-        "senior": 5900,
+        "senior": 6400,
+        "infant": 0
+      },
+      "special": {
+        "adult": 7000,
+        "elem": 3000,
+        "senior": 6700,
         "infant": 0
       }
     },
     "default_option": "weekday",
-    "foot": "小中学生料金は平日・休日共通。未就学児は大人1名同伴時リフト無料（同乗時は要確認）。フレンドリーパス・5時間券など短時間券は別途公式サイトでご確認ください。オンライン購入で1日券が400円引きになる場合があります。"
+    "foot": "2026-27シーズンの公式料金（2026年12月28日確認）。トップシーズン（12月19日〜）の料金です。特定日は12/26〜31、1/1〜3・9・10・16・23・30、2/6・13・20・27。当日5時間券は平日¥5,400／土日祝¥6,100／特定日¥6,500。春シーズンは平日¥5,300／土日祝¥6,000。未就学児は大人1名同伴時リフト無料（同乗時は要確認）。"
   },
   "rental": {
     "summary": "レンタル料金をシミュレーション",
@@ -402,9 +412,9 @@
     "データ精度：料金・面積は複数の公開情報を照合した参考値です。当日の運行状況は公式サイトのライブ情報を優先してください。"
   ],
   "season": {
-    "start": "2026-11-21",
+    "start": "2026-12-03",
     "end": "2027-05-05",
-    "approximate": true,
+    "approximate": false,
     "next_note": "次シーズンは例年11月下旬オープン予定"
   },
   "crowd": {
@@ -414,5 +424,19 @@
       "gondola": 1,
       "pair": 7
     }
+  },
+  "facets": {
+    "price_options": [
+      "weekday",
+      "weekend",
+      "special"
+    ],
+    "ic": "沼田IC 約50分",
+    "rail": null,
+    "night": null,
+    "onsen": "直結",
+    "kids_free": false,
+    "park_free": false,
+    "ski_only": false
   }
 }

@@ -107,30 +107,94 @@ def even_out_stat_grid(stats: list):
             run.append(s)
 
 
+def price_range(r: dict) -> dict:
+    """大人1日券（窓口の一般価格）の最安〜最高。料金セクションと同じデータから出すので食い違わない。"""
+    p, keys = r["price"], r["facets"]["price_options"]
+    if p["mode"] == "toggle":
+        vals = [p["price_table"][k]["adult"] for k in keys]
+    elif p["mode"] == "flat":
+        vals = [p["prices"]["adult"]]
+    else:
+        ticket = next(t for t in p["ticket_types"] if t["id"] == keys)
+        cat = next(c for c in ticket["categories"] if c["key"] == "adult")
+        vals = [cat["prices"]["madoguchi"]]
+    lo, hi = min(vals), max(vals)
+    return {"lo": lo, "hi": hi, "text": f"¥{lo:,}" if lo == hi else f"¥{lo:,}〜{hi:,}"}
+
+
+def longest_run(r: dict):
+    """規模欄の「最長滑走」を m の数値で返す。載せていないゲレンデは None。"""
+    for s in r["scale"]["stats"]:
+        if s["unit"].startswith(("最長滑走", "最長コース")):
+            return int(re.sub(r"\D", "", s["num"]))
+    return None
+
+
+def tags(r: dict) -> list:
+    f, out = r["facets"], []
+    if f["ski_only"]:
+        out.append("スキーヤー専用")
+    if f["night"]:
+        out.append("ナイター" + ("" if f["night"] == "あり" else f"（{f['night']}）"))
+    if f["onsen"]:
+        out.append(f"温泉（{f['onsen']}）")
+    if f["kids_free"]:
+        out.append("小学生以下リフト無料")
+    if f["park_free"]:
+        out.append("駐車場無料")
+    return out
+
+
+CAVEAT = re.compile("参考|2025-26|未確認|推定|休業|中止|要予約")
+
+
+def split_note(text):
+    """長い注記を「最初の一文」と「残り」に分ける。
+
+    料金が前シーズン値であるなど、読み落とすと困る但し書きが残り側に入る場合は分けない。
+    """
+    if not text:
+        return "", ""
+    plain = re.sub(r"<[^>]+>", "", text)
+    i = text.find("。") + 1
+    head, rest = text[:i], text[i:].strip()
+    if len(plain) <= 90 or not i or len(rest) < 30 or CAVEAT.search(rest) or head.count("<") % 2 or head.count("<a") != head.count("</a"):
+        return text, ""
+    return head, rest
+
+
+env.filters["split_note"] = split_note
+
+
 def build_resort(rid: str, idx: dict) -> Path:
     r = load_resort(rid)
     inject_crowd_stats(r, idx)
     even_out_stat_grid(r["scale"]["stats"])
     payload = {k: r[k] for k in PAYLOAD_KEYS}
-    html = env.get_template("resort.html.j2").render(r=r, payload=payload)
+    html = env.get_template("resort.html.j2").render(r=r, payload=payload, price=price_range(r), tags=tags(r))
     out = ROOT / out_name(rid)
     out.write_text(html, encoding="utf-8", newline="\n")
     return out
 
 
-def group_by_pref(site: dict) -> list:
+def group_by_pref(site: dict, idx: dict) -> list:
     """都道府県ごとにまとめる。都道府県の並び順・県内の並び順は site.json の並び順に従う。"""
     groups = {}
     for rid in site["resorts"]:
         r = load_resort(rid)
         pref = re.match(r"..[都道府県]|...[都道府県]", r["pref"]).group()
         area = r["eyebrow"].split("/", 1)[1].strip() if "/" in r["eyebrow"] else ""
-        groups.setdefault(pref, []).append({"name": r["name"], "out": out_name(rid), "area": area})
+        groups.setdefault(pref, []).append({
+            "id": rid, "name": r["name"], "out": out_name(rid), "area": area, "pref": pref,
+            "f": r["facets"], "tags": tags(r), "price": price_range(r), "run": longest_run(r),
+            "rank": idx[rid]["total_rank"] if rid in idx else None,
+            "cam": r["livecam"]["type"] != "linkout", "season": r["season"], "snow_key": r["snow"]["key"],
+        })
     return [{"pref": p, "items": items} for p, items in groups.items()]
 
 
-def build_index(site: dict) -> Path:
-    groups = group_by_pref(site)
+def build_index(site: dict, idx: dict) -> Path:
+    groups = group_by_pref(site, idx)
     total = sum(len(g["items"]) for g in groups)
     html = env.get_template("index.html.j2").render(site=site, groups=groups, total=total)
     out = ROOT / "index.html"
@@ -144,7 +208,7 @@ def main(argv):
     targets = argv or site["resorts"]
     for rid in targets:
         print("built", build_resort(rid, idx).name)
-    print("built", build_index(site).name)
+    print("built", build_index(site, idx).name)
 
 
 if __name__ == "__main__":

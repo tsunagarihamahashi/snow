@@ -391,5 +391,18 @@
   },
   "crowd": {
     "exclude": "駐車場の収容台数が公式に公開されていないため算出対象外"
+  },
+  "facets": {
+    "price_options": [
+      "weekday",
+      "weekend"
+    ],
+    "ic": "水上IC 約30分",
+    "rail": null,
+    "night": null,
+    "onsen": null,
+    "kids_free": false,
+    "park_free": false,
+    "ski_only": false
   }
 }

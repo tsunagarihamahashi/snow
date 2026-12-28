@@ -21,7 +21,7 @@
       },
       {
         "label": "ナイター",
-        "value": "17:00〜21:00"
+        "value": "公式サイトで確認"
       }
     ],
     "foot": "期間・天候・コースにより時刻は前後する場合あり"
@@ -152,20 +152,20 @@
     "aria_label": "券種",
     "price_table": {
       "mtnaeba": {
-        "adult": 9800,
+        "adult": 11800,
         "child": 0
       },
       "kagura1day": {
-        "adult": 7500,
+        "adult": 8500,
         "child": 0
       },
       "halfam": {
-        "adult": 6000,
+        "adult": 6700,
         "child": 0
       }
     },
-    "default_option": "mtnaeba",
-    "foot": "子供（小学生以下）はリフト券売り場で専用チケットが無料で発行されます。2日券（大人¥14,500）・午後半日券（大人¥5,500）等その他の券種は公式サイトでご確認ください。SEIBU PRINCE CLUB会員は割引あり。"
+    "default_option": "kagura1day",
+    "foot": "2026-27シーズンの公式料金（2026年12月28日確認）。子供（小学生以下）はリフト券売り場で専用チケットが無料で発行されます。午後半日券は¥6,200、2日券は¥15,500。SEIBU PRINCE CLUB会員は1日券¥7,700。"
   },
   "rental": {
     "summary": "レンタル料金をシミュレーション",
@@ -295,9 +295,9 @@
     "データ精度：料金・面積は複数の公開情報を照合した参考値です。当日の運行状況は公式サイトのライブ情報を優先してください。"
   ],
   "season": {
-    "start": "2026-11-21",
+    "start": "2026-11-28",
     "end": "2027-05-16",
-    "approximate": true,
+    "approximate": false,
     "next_note": "次シーズンは例年11月下旬オープン予定"
   },
   "crowd": {
@@ -309,5 +309,17 @@
       "quad": 4,
       "pair": 9
     }
+  },
+  "facets": {
+    "price_options": [
+      "kagura1day"
+    ],
+    "ic": "湯沢IC 約15分",
+    "rail": null,
+    "night": null,
+    "onsen": null,
+    "kids_free": true,
+    "park_free": false,
+    "ski_only": false
   }
 }

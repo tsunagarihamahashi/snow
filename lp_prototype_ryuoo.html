@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>竜王スキーパーク</title>
+<title>竜王スキーパークの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">長野県 / 信州中野ICから16km</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥6,000〜6,200</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">信州中野IC 16km</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料シャトル</span></a>
+  </div>
+  <ul class="tags"><li>ナイター</li><li>温泉（場内）</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +47,10 @@
   <p class="hours-foot">ナイターは日曜日・月曜日・連休最終日は休業（12/22〜1/3は連日営業）。山頂エリアのみの営業日は9:00〜。天候により時刻は前後する場合あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,7 +78,8 @@
       <div class="stat stat-wide tier-mid"><div class="num">6<span class="num-unit">位 / 13件</span></div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさは駐車場台数を来場者数の代理指標として算出した参考値。輸送力はロープウェイ1・クワッド1・ペア6の標準値から推定（面積はWikipedia、リフト種別は公式未記載分をペアとして推定）。順位は算出対象13ゲレンデ中。</p>
-    <p class="calc-foot" style="margin-top:8px;">内陸部特有のドライパウダーが楽しめる山頂エリアは平均斜度10度で初心者でも安心。竜王名物・最大斜度36度の非圧雪コース「木落しBowl」やツリーランエリアもあり（ヘルメット着用義務）。スノーパークはBlue&Greenエリアと「Wavy Lines」の2ヵ所。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">内陸部特有のドライパウダーが楽しめる山頂エリアは平均斜度10度で初心者でも安心。<details class="more"><summary>くわしい条件</summary>竜王名物・最大斜度36度の非圧雪コース「木落しBowl」やツリーランエリアもあり（ヘルメット着用義務）。スノーパークはBlue&Greenエリアと「Wavy Lines」の2ヵ所。</details></div>
     <a class="map-card" href="https://ryuoo.com/zP7gL2nW/wp-content/uploads/2026/02/1a9c59bc08d6c056d1299502c03beeca.pdf" target="_blank" rel="noopener">
       <div class="mc-text">
         <span class="mc-title">コースマップを見る（公式サイト・PDF）</span>
@@ -77,10 +90,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">竜王<wbr>スキーパーク</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">竜王<wbr>スキーパーク</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>世界最大級166人乗りロープウェイで標高1,770mの山頂駅まで一気にアクセス、条件が合えば雲海が広がる「SORA terrace」の絶景</li>
           <li>標高1,930mの高標高エリアで良質なパウダースノーが楽しめる</li>
@@ -90,7 +103,7 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>SORA terrace（山頂エリア）へは車で直接行けず、ロープウェイの利用が必須</li>
           <li>電車の場合は湯田中駅からのシャトルバス利用が前提となる</li>
@@ -98,7 +111,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -137,7 +151,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">通常期間（2026年12月19日〜2027年3月22日）の料金。ICカード保証金500円（現金）が別途必要。初滑り・春スキー期間は割安（大人4,700〜4,900円）。ナイター券は大人¥2,600／子供¥1,600。障がい者手帳割引あり。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">通常期間（2026年12月19日〜2027年3月22日）の料金。<details class="more"><summary>くわしい条件</summary>ICカード保証金500円（現金）が別途必要。初滑り・春スキー期間は割安（大人4,700〜4,900円）。ナイター券は大人¥2,600／子供¥1,600。障がい者手帳割引あり。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -150,7 +165,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">SPICYレンタル竜王スキーパーク店の参考価格帯。品目・グレードにより料金は異なるため公式サイト・現地でご確認ください。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">SPICYレンタル竜王スキーパーク店の参考価格帯。品目・グレードにより料金は異なるため公式サイト・現地でご確認ください。</div>
         </div>
       </details>
     </div>
@@ -163,7 +179,8 @@
       <li><div class="shop-main"><span>無料スノボデビューレッスン</span><span class="shop-tag">ヘルメット無料貸出（SMITH）・最大6時間・できるまでチャレンジ可</span></div><span class="shop-tag">無料</span></li>
       <li><div class="shop-main"><span>THE BASE 2階キッズスペース</span><span class="shop-tag">チケットセンター・レストラン併設施設内</span></div><span class="shop-tag">-</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">雪遊び専用のキッズパーク（そり広場等）は公式サイト上で確認できませんでした。営業期間は2026年12月5日〜2027年4月4日（予定）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">雪遊び専用のキッズパーク（そり広場等）は公式サイト上で確認できませんでした。営業期間は2026年12月5日〜2027年4月4日（予定）。</div>
   </section>
 
   <section id="gochiso">
@@ -173,7 +190,8 @@
       <li><div class="shop-main"><span>とんとんとん</span><span class="shop-tag">握りたておにぎり（約27種）と豚汁の専門店、揚げパン・抹茶ドリンクも</span></div><a class="maplink" href="https://www.google.com/maps/search/%E7%AB%9C%E7%8E%8B%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%20%E3%81%A8%E3%82%93%E3%81%A8%E3%82%93%E3%81%A8%E3%82%93" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>SORA terrace cafe</span><span class="shop-tag">標高1,770m山頂駅すぐ、暖炉付きラウンジで絶景を眺めながら休憩</span></div><a class="maplink" href="https://www.google.com/maps/search/%E7%AB%9C%E7%8E%8B%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%20SORA%20terrace%20cafe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -183,7 +201,8 @@
       <li><div class="shop-main"><span>湯の駅ぽんぽこ</span><span class="shop-tag">竜王マウンテンリゾート内の日帰り温泉施設</span></div><span class="shop-tag">公式サイトで確認</span></li>
       <li><div class="shop-main"><span>湯田中渋温泉郷</span><span class="shop-tag">シャトルバス発着の湯田中駅周辺、外湯9湯めぐりで有名な温泉街</span></div><span class="shop-tag">施設により異なる</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">湯の駅ぽんぽこの料金・営業時間は変更されることがあるため公式サイトでご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">湯の駅ぽんぽこの料金・営業時間は変更されることがあるため公式サイトでご確認ください。</div>
   </section>
 
   <section id="access">
@@ -198,7 +217,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://ryuoo.com/access/" rel="noopener" target="_blank">ryuoo.com／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">SORA terrace（山頂エリア）へは車で直接行けません。ロープウェイをご利用ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">SORA terrace（山頂エリア）へは車で直接行けません。ロープウェイをご利用ください。</div>
   </section>
 
   <section id="news">
@@ -219,6 +239,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月5日〜2027年4月4日（予定）、ナイターは12月22日〜3月21日（予定）。コースマップ・ライブカメラ映像は竜王スキーパーク公式サイト掲載の著作物です。</p>

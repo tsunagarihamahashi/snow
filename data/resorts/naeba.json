@@ -163,11 +163,11 @@
     "aria_label": "券種",
     "price_table": {
       "mtnaeba": {
-        "adult": 9800,
+        "adult": 11800,
         "child": 0
       },
       "naeba1day": {
-        "adult": 7800,
+        "adult": 9800,
         "child": 0
       },
       "naeba4h": {
@@ -175,8 +175,8 @@
         "child": 0
       }
     },
-    "default_option": "mtnaeba",
-    "foot": "子供（小学生以下）はリフト券売り場で専用チケットが無料で発行されます。8時間券（¥8,300）等その他の券種は公式サイトでご確認ください。SEIBU PRINCE CLUB会員は割引あり。"
+    "default_option": "naeba1day",
+    "foot": "2026-27シーズンの公式料金（2026年12月28日確認）。子供（小学生以下）はリフト券売り場で専用チケットが無料で発行されます。苗場エリア8時間券は¥8,300。SEIBU PRINCE CLUB会員は1日券¥9,000（苗場エリア）／¥10,800（Mt.Naeba）。"
   },
   "rental": {
     "summary": "レンタル料金をシミュレーション",
@@ -314,5 +314,17 @@
       "quad": 6,
       "pair": 3
     }
+  },
+  "facets": {
+    "price_options": [
+      "naeba1day"
+    ],
+    "ic": "湯沢IC 約30分",
+    "rail": null,
+    "night": "あり",
+    "onsen": "直結",
+    "kids_free": true,
+    "park_free": false,
+    "ski_only": false
   }
 }

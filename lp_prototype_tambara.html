@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>たんばらスキーパーク</title>
+<title>たんばらスキーパークの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">群馬県 / 関越道 沼田ICから約30分</p>
@@ -22,6 +23,16 @@
       <span class="pill" id="statusPill"><span class="dot"></span><span id="statusText">確認中</span></span>
       <span class="status-note" id="statusNote"></span>
     </div>
+  </div>
+</div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥5,500〜7,000</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">沼田IC 約30分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料送迎（要予約）</span></a>
   </div>
 </div>
 
@@ -35,10 +46,10 @@
   <p class="hours-foot">TOPシーズン（12/12〜4/4）の時間。特定日は土日祝・年末年始（12/28〜1/1）。GW（4/26〜5/5）は7:30〜15:00。積雪状況により変更あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -76,7 +87,8 @@
       <span><span class="sw" style="background:var(--ridge-700);"></span>上級 20%</span>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさは駐車場台数を来場者数の代理指標として算出した参考値。輸送力はクワッド1・トリプル1・ペア4の標準値から推定。順位は算出対象13ゲレンデ中。</p>
-    <p class="calc-foot" style="margin-top:8px;">平均斜度10°・最大25°（公式サイトより）。センターコース〜ウッディコースをつなぐ最長2,550mのロングランと、幅の広い緩斜面「ファミリーコース」（平均5°）が特徴。11月下旬〜GWまで約160日のロングシーズン営業。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">平均斜度10°・最大25°（公式サイトより）。<details class="more"><summary>くわしい条件</summary>センターコース〜ウッディコースをつなぐ最長2,550mのロングランと、幅の広い緩斜面「ファミリーコース」（平均5°）が特徴。11月下旬〜GWまで約160日のロングシーズン営業。</details></div>
     <a class="map-card" href="https://www.tambara.co.jp/winter/course/" target="_blank" rel="noopener">
       <div class="mc-text">
         <span class="mc-title">コースガイド・運行状況を見る（公式サイト）</span>
@@ -87,10 +99,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">たんばら<wbr>スキーパーク</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">たんばら<wbr>スキーパーク</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>関越道 沼田ICから約30分、東京から約2時間と日帰りしやすい</li>
           <li>平均斜度5°のワイドなファミリーコースなど、初心者・子供向けの緩斜面が充実</li>
@@ -100,15 +112,15 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>41ha・8コースとコンパクトで、上級者や長距離を滑りたい人には物足りない</li>
-          <li>ファミリー層に人気のため、土日祝はリフト・レストランが混雑しやすい</li>
           <li>土日祝・年末年始は駐車場が有料（普通車¥1,000）</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -140,16 +152,17 @@
       <div class="daytype-toggle" role="group" aria-label="日付タイプ">
         <button data-day="a" aria-pressed="true">A日程（平日）</button>
         <button data-day="b" aria-pressed="false">B日程（土日祝）</button>
-        <button data-day="c" aria-pressed="false">C日程（特定日）</button>
-        <button data-day="spring_a" aria-pressed="false">春A（平日）</button>
-        <button data-day="spring_b" aria-pressed="false">春B（土日祝）</button>
+        <button data-day="c" aria-pressed="false">C日程（年末年始・繁忙期）</button>
+        <button data-day="spring_a" aria-pressed="false">春 a日程（平日）</button>
+        <button data-day="spring_b" aria-pressed="false">春 b日程（土日祝）</button>
       </div>
       <div id="catRows"></div>
       <div class="calc-total">
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金。日程区分は公式サイトのカレンダーでご確認ください（特定日＝土日祝および12/28〜12/31）。3歳以下はリフト無料。午後券（12:00〜）大人¥5,000〜¥6,500、第1リフト専用券 大人¥4,900、1回券¥1,000。障がい者手帳の提示で本人と介助者1名が割引。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金。<details class="more"><summary>くわしい条件</summary>B日程は12/12〜27・1/16〜31・3/6〜28の土日祝、春 a日程は4/5〜4/30の平日、春 b日程は4/10〜5/5の土日祝です。C日程にあたる日は公式サイトのカレンダーでご確認ください。3歳以下はリフト無料。午後券（12:00〜）大人¥5,000〜¥6,500、第1リフト専用券 大人¥4,900、1回券¥1,000。障がい者手帳の提示で本人と介助者1名が割引。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -163,7 +176,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">スキー（HEAD製）・スノーボード（BURTON製）とも同料金。ストック単品¥500、大人用ヘルメット¥1,300、子供用ヘルメット¥800。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">スキー（HEAD製）・スノーボード（BURTON製）とも同料金。ストック単品¥500、大人用ヘルメット¥1,300、子供用ヘルメット¥800。</div>
         </div>
       </details>
     </div>
@@ -176,7 +190,8 @@
       <li><div class="shop-main"><span>たんばランド</span><span class="shop-tag">雪遊び・そり専用エリア。そり・ハンドルそり・スノーストライダー・チュービング（入園者は無料貸出）</span></div><span class="shop-tag">¥1,800（2歳以下無料）</span></li>
       <li><div class="shop-main"><span>ファミリーコース（Gコース）</span><span class="shop-tag">平均斜度5°・750mのワイドな緩斜面。初心者・ちびっこのデビューコース</span></div><span class="shop-tag">リフト券で利用</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">たんばランドの営業は2026年12月19日〜2027年4月4日（予定）、9:00〜16:00（土日祝・年末年始は8:30〜、最終入場15:40）。スキー・スノーボードは持ち込み不可。積雪状況により変更あり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">たんばランドの営業は2026年12月19日〜2027年4月4日（予定）、9:00〜16:00（土日祝・年末年始は8:30〜、最終入場15:40）。<details class="more"><summary>くわしい条件</summary>スキー・スノーボードは持ち込み不可。積雪状況により変更あり。</details></div>
   </section>
 
   <section id="gochiso">
@@ -186,7 +201,8 @@
       <li><div class="shop-main"><span>レストラン オン＆オフ（リゾートセンター・山麓）</span><span class="shop-tag">500席・お子様メニュー充実。座敷の小上がり席・窓際BOX席は予約可</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%81%9F%E3%82%93%E3%81%B0%E3%82%89%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%82%AA%E3%83%B3%EF%BC%86%E3%82%AA%E3%83%95" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>ラーメンボーンブロス（レストハウス・中腹）</span><span class="shop-tag">沼田市の人気店が出店。エビ味噌ラーメン・たんばら風ラーメン二郎（土日祝・年末年始のみ）</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%81%9F%E3%82%93%E3%81%B0%E3%82%89%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -197,7 +213,8 @@
       <li><div class="shop-main"><span>川場温泉 悠湯里庵</span><span class="shop-tag">源泉かけ流しの川場温泉</span></div><span class="shop-tag">車で約30分</span></li>
       <li><div class="shop-main"><span>南郷温泉 しゃくなげの湯</span><span class="shop-tag">檜風呂と玉石を積んだ石風呂</span></div><span class="shop-tag">車で約30分</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はなく、公式サイトが案内する周辺の日帰り温泉です。料金・営業時間は各施設でご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はなく、公式サイトが案内する周辺の日帰り温泉です。料金・営業時間は各施設でご確認ください。</div>
   </section>
 
   <section id="access">
@@ -212,7 +229,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.tambara.co.jp/winter/access/" target="_blank" rel="noopener">tambara.co.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">特定日（土日祝・年末年始）は駐車場が5:00開場。夜間の駐車は不可。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">特定日（土日祝・年末年始）は駐車場が5:00開場。夜間の駐車は不可。</div>
   </section>
 
   <section id="news">
@@ -236,13 +254,15 @@
     </a>
   </section>
 
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
+
   <footer>
     <p>営業期間：2026年11月28日〜2027年5月5日（公式発表・予定）。コース情報は公式サイト掲載の著作物です。</p>
     <p>データ精度：営業期間・リフト券は2026-27シーズンの公式値、面積・コース・リフトは公式サイトの値です。当日の運行状況は公式サイトのライブ情報を優先してください。</p>
   </footer>
 </div>
 
-<script>window.RESORT = {"livecam": {"cards": [{"href": "https://www.tambara.co.jp/winter/gelande/", "sub": "\u516c\u5f0f\u30b5\u30a4\u30c8\u306b\u30e9\u30a4\u30d6\u30ab\u30e1\u30e9\u306e\u914d\u4fe1\u306f\u306a\u304f\u3001\u5929\u5019\u30fb\u6c17\u6e29\u30fb\u7a4d\u96ea\u3068\u30ea\u30d5\u30c8\u904b\u884c\u72b6\u6cc1\u304c\u6bce\u65e5\u66f4\u65b0\u3055\u308c\u3066\u3044\u307e\u3059", "title": "\u672c\u65e5\u306e\u30b2\u30ec\u30f3\u30c7\u72b6\u6cc1\u3092\u898b\u308b\uff08\u516c\u5f0f\u30b5\u30a4\u30c8\uff09"}], "foot": null, "type": "linkout"}, "price": {"aria_label": "\u65e5\u4ed8\u30bf\u30a4\u30d7", "categories": [{"cond": "\u4e2d\u5b66\u751f\u301c59\u6b73", "key": "adult", "label": "\u5927\u4eba"}, {"cond": "60\u6b73\u4ee5\u4e0a\uff08\u8981\u8a3c\u660e\u66f8\uff09", "key": "senior", "label": "\u30b7\u30cb\u30a2"}, {"cond": "A\u30fb\u6625A\u65e5\u7a0b\u306f\u7121\u6599\uff08\u8981\u8a3c\u660e\u66f8\uff09", "key": "elem", "label": "\u5c0f\u5b66\u751f"}, {"cond": "4\u6b73\u4ee5\u4e0a\u306e\u672a\u5c31\u5b66\u5150\uff08A\u30fb\u6625A\u65e5\u7a0b\u306f\u7121\u6599\uff09", "key": "kids", "label": "\u30ad\u30c3\u30ba"}], "counts": {"adult": 2, "elem": 0, "kids": 0, "senior": 0}, "default_option": "a", "foot": "2026-27\u30b7\u30fc\u30ba\u30f3\u306e\u516c\u5f0f\u767a\u8868\u6599\u91d1\u3002\u65e5\u7a0b\u533a\u5206\u306f\u516c\u5f0f\u30b5\u30a4\u30c8\u306e\u30ab\u30ec\u30f3\u30c0\u30fc\u3067\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\uff08\u7279\u5b9a\u65e5\uff1d\u571f\u65e5\u795d\u304a\u3088\u307312/28\u301c12/31\uff09\u30023\u6b73\u4ee5\u4e0b\u306f\u30ea\u30d5\u30c8\u7121\u6599\u3002\u5348\u5f8c\u5238\uff0812:00\u301c\uff09\u5927\u4eba\u00a55,000\u301c\u00a56,500\u3001\u7b2c1\u30ea\u30d5\u30c8\u5c02\u7528\u5238 \u5927\u4eba\u00a54,900\u30011\u56de\u5238\u00a51,000\u3002\u969c\u304c\u3044\u8005\u624b\u5e33\u306e\u63d0\u793a\u3067\u672c\u4eba\u3068\u4ecb\u52a9\u80051\u540d\u304c\u5272\u5f15\u3002", "intro": null, "mode": "toggle", "options": [{"key": "a", "label": "A\u65e5\u7a0b\uff08\u5e73\u65e5\uff09"}, {"key": "b", "label": "B\u65e5\u7a0b\uff08\u571f\u65e5\u795d\uff09"}, {"key": "c", "label": "C\u65e5\u7a0b\uff08\u7279\u5b9a\u65e5\uff09"}, {"key": "spring_a", "label": "\u6625A\uff08\u5e73\u65e5\uff09"}, {"key": "spring_b", "label": "\u6625B\uff08\u571f\u65e5\u795d\uff09"}], "price_table": {"a": {"adult": 5500, "elem": 0, "kids": 0, "senior": 5300}, "b": {"adult": 6300, "elem": 3900, "kids": 2700, "senior": 6100}, "c": {"adult": 7000, "elem": 4000, "kids": 2700, "senior": 6700}, "spring_a": {"adult": 5300, "elem": 0, "kids": 0, "senior": 5300}, "spring_b": {"adult": 5300, "elem": 3700, "kids": 2700, "senior": 5300}}, "total_label": "1\u65e5\u5238 \u5408\u8a08"}, "rental": {"foot": "\u30b9\u30ad\u30fc\uff08HEAD\u88fd\uff09\u30fb\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\uff08BURTON\u88fd\uff09\u3068\u3082\u540c\u6599\u91d1\u3002\u30b9\u30c8\u30c3\u30af\u5358\u54c1\u00a5500\u3001\u5927\u4eba\u7528\u30d8\u30eb\u30e1\u30c3\u30c8\u00a51,300\u3001\u5b50\u4f9b\u7528\u30d8\u30eb\u30e1\u30c3\u30c8\u00a5800\u3002", "items": [{"key": "set_adult", "label": "\u30b9\u30ad\u30fc\uff0f\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u30bb\u30c3\u30c8\u30fb\u5927\u4eba", "price": 5500}, {"key": "set_elem", "label": "\u30b9\u30ad\u30fc\uff0f\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u30bb\u30c3\u30c8\u30fb\u5c0f\u5b66\u751f", "price": 3500}, {"key": "set_kids", "label": "\u30b9\u30ad\u30fc\uff0f\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u30bb\u30c3\u30c8\u30fb\u30ad\u30c3\u30ba", "price": 2500}, {"key": "wear_adult", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30fb\u5927\u4eba", "price": 4500}, {"key": "wear_elem", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30fb\u5c0f\u5b66\u751f", "price": 2800}, {"key": "wear_kids", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30fb\u30ad\u30c3\u30ba", "price": 1800}], "legend": "\u5927\u4eba\uff1d\u4e2d\u5b66\u751f\u4ee5\u4e0a\u3001\u30ad\u30c3\u30ba\uff1d\u672a\u5c31\u5b66\u5150\u3002\u30ef\u30f3\u30b3\u30a4\u30f3\u88dc\u511f\u30d7\u30e9\u30f3\uff08\u00a5500\u30fb\u639b\u3051\u6368\u3066\uff09\u306f\u5225\u9014", "mode": "stepper", "summary": "\u30ec\u30f3\u30bf\u30eb\u6599\u91d1\u3092\u30b7\u30df\u30e5\u30ec\u30fc\u30b7\u30e7\u30f3"}, "season": {"approximate": false, "end": "2027-05-05", "next_note": "\u6b21\u30b7\u30fc\u30ba\u30f3\u306f\u4f8b\u5e7411\u6708\u4e0b\u65ec\u30aa\u30fc\u30d7\u30f3\u4e88\u5b9a", "start": "2026-11-28"}, "snow": {"fallback_url": "https://www.tambara.co.jp/winter/gelande/", "key": "tambara", "layout": "amount"}, "weather": {"foot": "\u7fa4\u99ac\u770c\u6cbc\u7530\u5e02\u30fb\u7389\u539f\u9ad8\u539f\u4ed8\u8fd1\uff08\u6a19\u9ad8\u7d041,300m\uff09\u306e\u4e88\u5831\u3002\u003ca href=\"https://www.tambara.co.jp/winter/gelande/\" target=\"_blank\" rel=\"noopener\"\u003e\u73fe\u5730\u306e\u6700\u65b0\u60c5\u5831\u003c/a\u003e\u3082\u5408\u308f\u305b\u3066\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002", "lat": 36.783, "lon": 139.076}};</script>
+<script>window.RESORT = {"livecam": {"cards": [{"href": "https://www.tambara.co.jp/winter/gelande/", "sub": "\u516c\u5f0f\u30b5\u30a4\u30c8\u306b\u30e9\u30a4\u30d6\u30ab\u30e1\u30e9\u306e\u914d\u4fe1\u306f\u306a\u304f\u3001\u5929\u5019\u30fb\u6c17\u6e29\u30fb\u7a4d\u96ea\u3068\u30ea\u30d5\u30c8\u904b\u884c\u72b6\u6cc1\u304c\u6bce\u65e5\u66f4\u65b0\u3055\u308c\u3066\u3044\u307e\u3059", "title": "\u672c\u65e5\u306e\u30b2\u30ec\u30f3\u30c7\u72b6\u6cc1\u3092\u898b\u308b\uff08\u516c\u5f0f\u30b5\u30a4\u30c8\uff09"}], "foot": null, "type": "linkout"}, "price": {"aria_label": "\u65e5\u4ed8\u30bf\u30a4\u30d7", "categories": [{"cond": "\u4e2d\u5b66\u751f\u301c59\u6b73", "key": "adult", "label": "\u5927\u4eba"}, {"cond": "60\u6b73\u4ee5\u4e0a\uff08\u8981\u8a3c\u660e\u66f8\uff09", "key": "senior", "label": "\u30b7\u30cb\u30a2"}, {"cond": "A\u30fb\u6625A\u65e5\u7a0b\u306f\u7121\u6599\uff08\u8981\u8a3c\u660e\u66f8\uff09", "key": "elem", "label": "\u5c0f\u5b66\u751f"}, {"cond": "4\u6b73\u4ee5\u4e0a\u306e\u672a\u5c31\u5b66\u5150\uff08A\u30fb\u6625A\u65e5\u7a0b\u306f\u7121\u6599\uff09", "key": "kids", "label": "\u30ad\u30c3\u30ba"}], "counts": {"adult": 2, "elem": 0, "kids": 0, "senior": 0}, "default_option": "a", "foot": "2026-27\u30b7\u30fc\u30ba\u30f3\u306e\u516c\u5f0f\u767a\u8868\u6599\u91d1\u3002B\u65e5\u7a0b\u306f12/12\u301c27\u30fb1/16\u301c31\u30fb3/6\u301c28\u306e\u571f\u65e5\u795d\u3001\u6625 a\u65e5\u7a0b\u306f4/5\u301c4/30\u306e\u5e73\u65e5\u3001\u6625 b\u65e5\u7a0b\u306f4/10\u301c5/5\u306e\u571f\u65e5\u795d\u3067\u3059\u3002C\u65e5\u7a0b\u306b\u3042\u305f\u308b\u65e5\u306f\u516c\u5f0f\u30b5\u30a4\u30c8\u306e\u30ab\u30ec\u30f3\u30c0\u30fc\u3067\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u30023\u6b73\u4ee5\u4e0b\u306f\u30ea\u30d5\u30c8\u7121\u6599\u3002\u5348\u5f8c\u5238\uff0812:00\u301c\uff09\u5927\u4eba\u00a55,000\u301c\u00a56,500\u3001\u7b2c1\u30ea\u30d5\u30c8\u5c02\u7528\u5238 \u5927\u4eba\u00a54,900\u30011\u56de\u5238\u00a51,000\u3002\u969c\u304c\u3044\u8005\u624b\u5e33\u306e\u63d0\u793a\u3067\u672c\u4eba\u3068\u4ecb\u52a9\u80051\u540d\u304c\u5272\u5f15\u3002", "intro": null, "mode": "toggle", "options": [{"key": "a", "label": "A\u65e5\u7a0b\uff08\u5e73\u65e5\uff09"}, {"key": "b", "label": "B\u65e5\u7a0b\uff08\u571f\u65e5\u795d\uff09"}, {"key": "c", "label": "C\u65e5\u7a0b\uff08\u5e74\u672b\u5e74\u59cb\u30fb\u7e41\u5fd9\u671f\uff09"}, {"key": "spring_a", "label": "\u6625 a\u65e5\u7a0b\uff08\u5e73\u65e5\uff09"}, {"key": "spring_b", "label": "\u6625 b\u65e5\u7a0b\uff08\u571f\u65e5\u795d\uff09"}], "price_table": {"a": {"adult": 5500, "elem": 0, "kids": 0, "senior": 5300}, "b": {"adult": 6300, "elem": 3900, "kids": 2700, "senior": 6100}, "c": {"adult": 7000, "elem": 4000, "kids": 2700, "senior": 6700}, "spring_a": {"adult": 5300, "elem": 0, "kids": 0, "senior": 5300}, "spring_b": {"adult": 5300, "elem": 3700, "kids": 2700, "senior": 5300}}, "total_label": "1\u65e5\u5238 \u5408\u8a08"}, "rental": {"foot": "\u30b9\u30ad\u30fc\uff08HEAD\u88fd\uff09\u30fb\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\uff08BURTON\u88fd\uff09\u3068\u3082\u540c\u6599\u91d1\u3002\u30b9\u30c8\u30c3\u30af\u5358\u54c1\u00a5500\u3001\u5927\u4eba\u7528\u30d8\u30eb\u30e1\u30c3\u30c8\u00a51,300\u3001\u5b50\u4f9b\u7528\u30d8\u30eb\u30e1\u30c3\u30c8\u00a5800\u3002", "items": [{"key": "set_adult", "label": "\u30b9\u30ad\u30fc\uff0f\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u30bb\u30c3\u30c8\u30fb\u5927\u4eba", "price": 5500}, {"key": "set_elem", "label": "\u30b9\u30ad\u30fc\uff0f\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u30bb\u30c3\u30c8\u30fb\u5c0f\u5b66\u751f", "price": 3500}, {"key": "set_kids", "label": "\u30b9\u30ad\u30fc\uff0f\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u30bb\u30c3\u30c8\u30fb\u30ad\u30c3\u30ba", "price": 2500}, {"key": "wear_adult", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30fb\u5927\u4eba", "price": 4500}, {"key": "wear_elem", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30fb\u5c0f\u5b66\u751f", "price": 2800}, {"key": "wear_kids", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30fb\u30ad\u30c3\u30ba", "price": 1800}], "legend": "\u5927\u4eba\uff1d\u4e2d\u5b66\u751f\u4ee5\u4e0a\u3001\u30ad\u30c3\u30ba\uff1d\u672a\u5c31\u5b66\u5150\u3002\u30ef\u30f3\u30b3\u30a4\u30f3\u88dc\u511f\u30d7\u30e9\u30f3\uff08\u00a5500\u30fb\u639b\u3051\u6368\u3066\uff09\u306f\u5225\u9014", "mode": "stepper", "summary": "\u30ec\u30f3\u30bf\u30eb\u6599\u91d1\u3092\u30b7\u30df\u30e5\u30ec\u30fc\u30b7\u30e7\u30f3"}, "season": {"approximate": false, "end": "2027-05-05", "next_note": "\u6b21\u30b7\u30fc\u30ba\u30f3\u306f\u4f8b\u5e7411\u6708\u4e0b\u65ec\u30aa\u30fc\u30d7\u30f3\u4e88\u5b9a", "start": "2026-11-28"}, "snow": {"fallback_url": "https://www.tambara.co.jp/winter/gelande/", "key": "tambara", "layout": "amount"}, "weather": {"foot": "\u7fa4\u99ac\u770c\u6cbc\u7530\u5e02\u30fb\u7389\u539f\u9ad8\u539f\u4ed8\u8fd1\uff08\u6a19\u9ad8\u7d041,300m\uff09\u306e\u4e88\u5831\u3002\u003ca href=\"https://www.tambara.co.jp/winter/gelande/\" target=\"_blank\" rel=\"noopener\"\u003e\u73fe\u5730\u306e\u6700\u65b0\u60c5\u5831\u003c/a\u003e\u3082\u5408\u308f\u305b\u3066\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002", "lat": 36.783, "lon": 139.076}};</script>
 <script src="assets/site.js"></script>
 </body>
 </html>

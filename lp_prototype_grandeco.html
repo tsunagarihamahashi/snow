@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>グランデコスノーリゾート</title>
+<title>グランデコスノーリゾートの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">福島県 / 猪苗代磐梯高原ICから車で30分</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥4,300〜5,500</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">猪苗代磐梯高原IC 約30分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料シャトル（要予約）</span></a>
+  </div>
+  <ul class="tags"><li>温泉（直結）</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +47,10 @@
   <p class="hours-foot">6人乗り高速ゴンドラ1基・4人乗り高速フード付きリフト3基。運行時間は天候・降雪状況により変動する場合あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,15 +78,16 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：駐車場の収容台数が公式に公開されていないため算出対象外。</p>
-    <p class="calc-foot" style="margin-top:8px;">ピーク標高1,590mは東北エリアNo.1（公式サイトより）。コース内訳は初級40%・中級45%・上級15%、最大斜度33°。SNOW SURF PARK・FREE RIDE PARK・KIDS PARK・PLAY GROUNDなどパークも充実。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">ピーク標高1,590mは東北エリアNo.1（公式サイトより）。<details class="more"><summary>くわしい条件</summary>コース内訳は初級40%・中級45%・上級15%、最大斜度33°。SNOW SURF PARK・FREE RIDE PARK・KIDS PARK・PLAY GROUNDなどパークも充実。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://grandecoresort.co.jp/wp-content/themes/snow/assets/images/course/map.jpg" alt="グランデコスノーリゾート コースマップ（クリックで拡大）" loading="lazy">
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">グランデコ<wbr>スノーリゾート</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">グランデコ<wbr>スノーリゾート</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>ピーク標高1,590mは東北エリアNo.1、上質なパウダースノーが楽しめる</li>
           <li>標高差580m・最長4,500mのロングコースを6人乗り高速ゴンドラで一気にアクセス</li>
@@ -84,7 +97,7 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>コース数は11と、大規模スキー場と比べるとコンパクト</li>
           <li>猪苗代磐梯高原ICから車で約30分・公共交通は要事前予約のシャトルバス</li>
@@ -92,7 +105,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -132,7 +146,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">オンシーズン（2026年12月12日〜2027年3月22日）の現地券売機料金。プレシーズン（11/21〜12/11）・スプリングシーズン（3/23〜4/11）は割安料金。年末年始12/26〜1/3は特定日として土日祝料金。事前オンライン購入で500円引きになる割引あり。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">オンシーズン（2026年12月12日〜2027年3月22日）の現地券売機料金。<details class="more"><summary>くわしい条件</summary>プレシーズン（11/21〜12/11）・スプリングシーズン（3/23〜4/11）は割安料金。年末年始12/26〜1/3は特定日として土日祝料金。事前オンライン購入で500円引きになる割引あり。</details></div>
     </div>
   </section>
 
@@ -144,7 +159,8 @@
       <li><div class="shop-main"><span>託児所</span><span class="shop-tag">2〜6歳・完全予約制（最大5名、3日前24時までに要予約）</span></div><span class="shop-tag">公式サイトで確認</span></li>
       <li><div class="shop-main"><span>ファミリールーム</span><span class="shop-tag">授乳室・おむつ交換台付き、山麓マウンテンセンター2F</span></div><span class="shop-tag">無料</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">料金・営業期間は変更される場合があるため公式サイトでご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">料金・営業期間は変更される場合があるため公式サイトでご確認ください。</div>
   </section>
 
   <section id="gochiso">
@@ -154,7 +170,8 @@
       <li><div class="shop-main"><span>BUNABUNA</span><span class="shop-tag">山頂レストラン・本格ピザ窯で焼くピザやパスタ</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%87%E3%82%B3%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20BUNABUNA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>Decoクレープ</span><span class="shop-tag">山麓マウンテンセンター・定番の甘い系メニューからおかずクレープまで</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%87%E3%82%B3%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20Deco%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%97" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -163,7 +180,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>デコ平温泉 ぶなの湯</span><span class="shop-tag">EN RESORT Grandeco Hotel内・単純泉、サウナ＆水風呂併設</span></div><span class="shop-tag">中学生以上¥1,100</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">日帰り入浴は12:00〜16:00（最終受付）。小学生¥800・4歳以上¥500。シーズン券提示で平日半額特典あり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">日帰り入浴は12:00〜16:00（最終受付）。小学生¥800・4歳以上¥500。シーズン券提示で平日半額特典あり。</div>
   </section>
 
   <section id="access">
@@ -200,6 +218,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年11月21日〜2027年4月11日（予定・プレシーズン/オンシーズン/スプリングシーズンの3期間制）。コースマップ・ライブカメラ映像はグランデコスノーリゾート公式サイト掲載の著作物です。</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>ロッテアライリゾート</title>
+<title>ロッテアライリゾートの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 高速ICから約10分・上越妙高駅から約30分</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥7,777</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">最寄りIC 約10分</span></a>
+  </div>
+  <ul class="tags"><li>ナイター（金土・年末年始）</li><li>温泉（場内）</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">2025-26シーズンの掲載値（2026-27は公式サイトで順次更新予定）。ナイターは毎週金・土曜、年末年始（12/26〜1/4）は毎日営業。天候状況により乗車開始時間が変わる場合あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -47,7 +58,7 @@
     <a href="#onsen">温泉</a>
     <a href="#access">アクセス</a>
     <a href="#news">お知らせ</a>
-    <a href="#sns">X</a>
+    <a href="#sns">SNS</a>
   </div>
 </nav>
 
@@ -76,7 +87,8 @@
       <span><span class="sw" style="background:var(--ridge-700);"></span>上級・超上級 28%</span>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：駐車場の収容台数が公式に公開されていないため算出対象外（滑走可能面積2.14㎢・索道5基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">大毛無山の圧倒的な積雪量と、10エリア・1.608㎢（東京ドーム約34個分）のフリーライディングゾーンが最大の特徴。膳棚ボウル（FJT／FWQ3*公認）やマムシ（FWQ2*公認）など国際大会公認の非圧雪エリアを備える一方、アンコール・ビーフリーなど山頂から続くなだらかなロングコースもあり、最長7kmのクルージングが楽しめる。好天時は日本海まで見渡せる。IKON PASS加盟リゾート。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">大毛無山の圧倒的な積雪量と、10エリア・1.608㎢（東京ドーム約34個分）のフリーライディングゾーンが最大の特徴。<details class="more"><summary>くわしい条件</summary>膳棚ボウル（FJT／FWQ3*公認）やマムシ（FWQ2*公認）など国際大会公認の非圧雪エリアを備える一方、アンコール・ビーフリーなど山頂から続くなだらかなロングコースもあり、最長7kmのクルージングが楽しめる。好天時は日本海まで見渡せる。IKON PASS加盟リゾート。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://img.lottehotel.com/cms/asset/2026/01/29/36539/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%9E%E3%83%83%E3%83%972.jpg" alt="ロッテアライリゾート コースマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.lottehotel.com/arai-resort/ja/snow-season" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -88,20 +100,20 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">ロッテアライ<wbr>リゾート</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">ロッテアライ<wbr>リゾート</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>10エリア・1.608㎢の広大なフリーライディングゾーン（非圧雪）は国内最大級。FWQ・FJT公認エリアもある</li>
           <li>日本有数の積雪量と標高差951m・最長7kmのロングラン</li>
-          <li>ホテル・温泉・レストランが一体のリゾートで、ゲレンデから直接チェックインできる</li>
+          <li>ホテル・温泉・レストランが一体のリゾート</li>
           <li>地下1,750mから湧く「星空温泉」に日帰り入浴（大人¥900）でも入れる</li>
           <li>金・土はナイター営業（18:00〜22:00）、ジップツアーやスノーラフティングなど滑らない人向けのアクティビティも充実</li>
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>1日券は大人¥7,777（ハイシーズン）と国内では高い部類</li>
           <li>超上級・上級エリアの比率が高く、フリーライディングゾーンは初中級者には不向き</li>
@@ -109,7 +121,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -147,7 +160,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンのエコノミークラス公式料金。ハイシーズンはPM券（11:00〜）大人¥6,800／50＋¥6,300／子ども¥5,000、山麓パス（山麓第1・第2リフトのみ）¥5,500／¥5,000／¥4,500、2日券¥15,000ほか。スプリングシーズンは山麓パス¥4,000／¥3,500／¥3,000。6歳以下は無料だがチケットセンターでの発行が必要。IKON PASS加盟リゾートで、同パスでも滑走可。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンのエコノミークラス公式料金。<details class="more"><summary>くわしい条件</summary>ハイシーズンはPM券（11:00〜）大人¥6,800／50＋¥6,300／子ども¥5,000、山麓パス（山麓第1・第2リフトのみ）¥5,500／¥5,000／¥4,500、2日券¥15,000ほか。スプリングシーズンは山麓パス¥4,000／¥3,500／¥3,000。6歳以下は無料だがチケットセンターでの発行が必要。IKON PASS加盟リゾートで、同パスでも滑走可。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -161,7 +175,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2025-26シーズンの料金。PM（12:00〜17:00）はスタンダードセット¥4,000／¥3,000。ハイエンドセット1日¥7,500、ハイエンド単品¥5,500、スキーのみのハイエンドブーツ¥4,000。長靴¥1,000、スノーシュー¥2,000、スノースケート・スノードライブ¥3,000。スキー⇔スノーボードの交換乗換は1回¥2,000、ブーツ乾燥¥500、用具お預かり¥1,000。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2025-26シーズンの料金。<details class="more"><summary>くわしい条件</summary>PM（12:00〜17:00）はスタンダードセット¥4,000／¥3,000。ハイエンドセット1日¥7,500、ハイエンド単品¥5,500、スキーのみのハイエンドブーツ¥4,000。長靴¥1,000、スノーシュー¥2,000、スノースケート・スノードライブ¥3,000。スキー⇔スノーボードの交換乗換は1回¥2,000、ブーツ乾燥¥500、用具お預かり¥1,000。</details></div>
         </div>
       </details>
     </div>
@@ -175,7 +190,8 @@
       <li><div class="shop-main"><span>キッズルーム（アライ棟1F）</span><span class="shop-tag">ロッテのキャラクターがいっぱいの室内プレイルーム。乳児〜6歳、保護者同伴。8:00〜20:00（13:00〜14:30は清掃）</span></div><span class="shop-tag">無料（宿泊者専用）</span></li>
       <li><div class="shop-main"><span>スノーラフティング／ジップライン</span><span class="shop-tag">スノーモービルに引かれたボートに乗る家族向けアクティビティや、170mのジップラインなど</span></div><span class="shop-tag">公式サイトで確認</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">6歳以下はリフト無料（チケットセンターでの発行が必要）。屋内の「プレイグラウンド」（ボルダリング・トランポリンなど）は天候によらず遊べます。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">6歳以下はリフト無料（チケットセンターでの発行が必要）。屋内の「プレイグラウンド」（ボルダリング・トランポリンなど）は天候によらず遊べます。</div>
   </section>
 
   <section id="gochiso">
@@ -186,7 +202,8 @@
       <li><div class="shop-main"><span>THE PLATE（アライ棟1F）</span><span class="shop-tag">洋食レストラン（夕食パッケージ対応）</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%83%AD%E3%83%83%E3%83%86%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20THE%20PLATE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>日本料理 あさ日（ロッジ棟2F）</span><span class="shop-tag">日本料理（夕食パッケージ対応）。ほかにしゃぶしゃぶ矢代、ステーキハウスBECOも</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%83%AD%E3%83%83%E3%83%86%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86%20%E3%81%82%E3%81%95%E6%97%A5" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ピエール・エルメ・パリの北信越初の常設イートイン＆物販スペースも館内にあります。各店のメニュー料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ピエール・エルメ・パリの北信越初の常設イートイン＆物販スペースも館内にあります。<details class="more"><summary>くわしい条件</summary>各店のメニュー料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</details></div>
   </section>
 
   <section id="onsen">
@@ -195,7 +212,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>星空温泉（アライI棟2F）</span><span class="shop-tag">地下1,750mから湧く弱アルカリ性の単純温泉（源泉名：大毛無温泉）。岩風呂の露天、寝湯、打たせ湯、水風呂、男女別サウナを備える。日帰りは平日13:00〜23:00、土日祝11:00〜23:00（最終入場22:00）</span></div><a class="maplink" href="https://www.lottehotel.com/arai-resort/ja/wellness/hoshizora-onsen" target="_blank" rel="noopener">公式ページ</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">大人＝13歳以上、子ども＝4〜12歳、3歳以下無料。宿泊者は無料、チェックイン前・チェックアウト後は大人¥500／子ども¥250。タオルは2枚組¥200で貸出。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">大人＝13歳以上、子ども＝4〜12歳、3歳以下無料。宿泊者は無料、チェックイン前・チェックアウト後は大人¥500／子ども¥250。タオルは2枚組¥200で貸出。</div>
   </section>
 
   <section id="access">
@@ -210,7 +228,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.lottehotel.com/arai-resort/ja/attractions/transportation" target="_blank" rel="noopener">lottehotel.com／交通観光ガイド</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">スノーシーズンは妙高高原バスターミナルから地獄谷野猿公苑・野沢温泉・斑尾高原方面へのバスもあります。観光タクシーの予約はホテルフロントで受付。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スノーシーズンは妙高高原バスターミナルから地獄谷野猿公苑・野沢温泉・斑尾高原方面へのバスもあります。観光タクシーの予約はホテルフロントで受付。</div>
   </section>
 
   <section id="news">
@@ -220,7 +239,8 @@
       <li><span class="news-date">2026年07月13日</span><a href="https://www.lottehotel.com/arai-resort/ja/offers/events/IF260713/arai-pierre" target="_blank" rel="noopener">ピエール・エルメ・パリの北信越初の常設イートイン＆物販スペースがロッテアライリゾートに登場！</a></li>
       <li><span class="news-date">2026年07月13日</span><a href="https://www.lottehotel.com/arai-resort/ja/snow/ski-lift/economy-class" target="_blank" rel="noopener">2026-27シーズンのリフト券料金を公開（ハイシーズン12/12〜3/21、スプリング3/22〜5/9予定）</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:10px;">リフト券料金ページの公開日は公式サイトに明記がないため、同時期のお知らせの日付を参考に記載しています。</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">リフト券料金ページの公開日は公式サイトに明記がないため、同時期のお知らせの日付を参考に記載しています。</div>
   </section>
 
   <section id="sns">
@@ -234,6 +254,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月12日オープン（公式発表）〜2027年5月9日（スプリングシーズンの掲載期間による予定）。コースマップはロッテアライリゾート公式サイト掲載の著作物です。</p>

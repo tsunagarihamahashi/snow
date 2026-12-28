@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>群馬みなかみほうだいぎスキー場</title>
+<title>群馬みなかみほうだいぎスキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">群馬県 / みなかみのパウダーエリア</p>
@@ -22,6 +23,15 @@
       <span class="pill" id="statusPill"><span class="dot"></span><span id="statusText">確認中</span></span>
       <span class="status-note" id="statusNote"></span>
     </div>
+  </div>
+</div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥7,100〜7,400</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">水上IC 約30分</span></a>
   </div>
 </div>
 
@@ -35,7 +45,7 @@
   <p class="hours-foot">期間・天候により時刻は前後する場合あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
     <a href="#reviews">口コミ</a>
@@ -66,7 +76,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：駐車場の収容台数が公式に公開されていないため算出対象外。</p>
-    <p class="calc-foot" style="margin-top:8px;">コース16本の内訳は初級4・中級6・上級6（公式ゲレンデガイドより）。総コース長12,620m、最大斜度40度。コース面積86haはSURF&SNOW掲載値のため参考値です。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">コース16本の内訳は初級4・中級6・上級6（公式ゲレンデガイドより）。総コース長12,620m、最大斜度40度。コース面積86haはSURF&SNOW掲載値のため参考値です。</div>
     <img class="trail-map-img" id="trailMapImg" src="https://hodaigi.jp/wp-content/uploads/2025/12/%E3%82%B2%E3%83%AC%E3%83%B3%E3%83%87%E3%83%9E%E3%83%83%E3%83%97_.png" alt="群馬みなかみほうだいぎスキー場 コースマップ（クリックで拡大）" loading="lazy">
   </section>
 
@@ -93,7 +104,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">SURF&SNOW・スキー&スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">SURF&SNOW・スキー&スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</div>
   </section>
 
   <section id="weather">
@@ -118,7 +130,8 @@
         <iframe id="lcFrame" src="https://www.youtube.com/embed/FNrVE0yzEpA?autoplay=1&mute=1" title="群馬みなかみほうだいぎスキー場ライブカメラ" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen loading="lazy"></iframe>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:10px;">撮影対象：たんぽぽコース・ファミリーゲレンデ・第6ペアリフト乗り場・第8クワッドリフト乗り場・駐車場付近</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">撮影対象：たんぽぽコース・ファミリーゲレンデ・第6ペアリフト乗り場・第8クワッドリフト乗り場・駐車場付近</div>
   </section>
 
   <section id="price">
@@ -133,7 +146,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">シニアは55歳以上（要証明）。5時間券（¥6,900）等の時間制チケットは別途公式サイトでご確認ください。障がい者割引（本人のみ）もあります。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">シニアは55歳以上（要証明）。5時間券（¥6,900）等の時間制チケットは別途公式サイトでご確認ください。障がい者割引（本人のみ）もあります。</div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -147,7 +161,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">子供料金は小学生以下、シニアは55歳以上が対象。午前・午後の半日料金は別途公式サイトでご確認ください。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">子供料金は小学生以下、シニアは55歳以上が対象。午前・午後の半日料金は別途公式サイトでご確認ください。</div>
         </div>
       </details>
     </div>
@@ -160,7 +175,8 @@
       <li><div class="shop-main"><span>キッズランド</span><span class="shop-tag">フェンスで囲まれた専用エリア、専用スノーエスカレーター付き</span></div></li>
       <li><div class="shop-main"><span>連続ウェーブ</span><span class="shop-tag">第8クワッドリフト下部・お子様に人気のウェーブ地形</span></div></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">料金・営業時間の詳細は<a class="outlink" href="https://hodaigi.jp/gelande-guide/#kidsland" rel="noopener" target="_blank">公式ゲレンデガイド</a>でご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">料金・営業時間の詳細は<a class="outlink" href="https://hodaigi.jp/gelande-guide/#kidsland" rel="noopener" target="_blank">公式ゲレンデガイド</a>でご確認ください。</div>
   </section>
 
   <section id="gochiso">
@@ -172,7 +188,8 @@
       <li><div class="shop-main"><span>カレーハウス武尊</span><span class="shop-tag">土日祝のみ営業</span></div><a class="maplink" href="https://www.google.com/maps/search/%E7%BE%A4%E9%A6%AC%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E3%81%BB%E3%81%86%E3%81%A0%E3%81%84%E3%81%8E%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%B9%E6%AD%A6%E5%B0%8A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>カフェレストラン谷川・宝台樹ベーカリー</span><span class="shop-tag">土日祝のみ営業</span></div><a class="maplink" href="https://www.google.com/maps/search/%E7%BE%A4%E9%A6%AC%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E3%81%BB%E3%81%86%E3%81%A0%E3%81%84%E3%81%8E%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%82%AB%E3%83%95%E3%82%A7%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E8%B0%B7%E5%B7%9D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -181,7 +198,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>宝川温泉 宝川山荘</span><span class="shop-tag">スキー場から車で約15分・大露天風呂</span></div><span class="shop-tag">大人¥1,500／小学生¥1,000</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">未就学児は無料。リフト券が近隣の日帰り温泉の割引券になる場合があります。料金・営業時間は変動するため各施設にご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">未就学児は無料。リフト券が近隣の日帰り温泉の割引券になる場合があります。料金・営業時間は変動するため各施設にご確認ください。</div>
   </section>
 
   <section id="access">
@@ -218,6 +236,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月12日オープン予定（公式発表）〜2027年3月下旬（例年ベース）。コースマップ画像は群馬みなかみほうだいぎスキー場公式サイト掲載の著作物です。</p>

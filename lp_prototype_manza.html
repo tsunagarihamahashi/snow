@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>万座温泉スキー場</title>
+<title>万座温泉スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">群馬県 / 標高1,800m・プリンススノーリゾート</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥6,300</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">碓氷軽井沢IC</span></a>
+  </div>
+  <ul class="tags"><li>温泉（直結）</li><li>小学生以下リフト無料</li><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値（平日・日曜・祝日 8:30〜16:30、土曜・年末年始 8:30〜17:00）。天候・積雪状況により営業期間・時間が変更になる場合があります</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -77,7 +88,8 @@
       <span><span class="sw" style="background:var(--ridge-700);"></span>上級 3本</span>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさは駐車場台数を来場者数の代理指標として算出した参考値。輸送力はクワッド1・ペア3の標準値から推定。順位は算出対象13ゲレンデ中。</p>
-    <p class="calc-foot" style="margin-top:8px;">最大斜度30°（B2しゃくなげコース）。標高1,800mの「粉雪の万座」として知られ、ベースの標高が高いぶん雪質は関東屈指。万座山ゲレンデ（D1・最大29°）や黒湯上級コースなど短くても手応えのある斜面と、1,687mのどうぶつの森コース（平均6°）のような初級ロングコースが揃う。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">最大斜度30°（B2しゃくなげコース）。<details class="more"><summary>くわしい条件</summary>標高1,800mの「粉雪の万座」として知られ、ベースの標高が高いぶん雪質は関東屈指。万座山ゲレンデ（D1・最大29°）や黒湯上級コースなど短くても手応えのある斜面と、1,687mのどうぶつの森コース（平均6°）のような初級ロングコースが揃う。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://www.princehotels.co.jp/image.jsp?id=520911" alt="万座温泉スキー場 コースマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.princehotels.co.jp/ski/manza/winter/coursemap/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -89,20 +101,20 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">万座温泉<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">万座温泉<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>標高1,800mのベースがもたらす良質なパウダー「粉雪の万座」</li>
           <li>日本有数の硫黄濃度を誇る万座温泉の乳白色のにごり湯がゲレンデ直結。滑った後にそのまま湯めぐりできる</li>
           <li>小学生以下はリフト券無料で、ファミリーの費用負担が軽い</li>
-          <li>コンパクトで人が少なく、初級コースが広いため初心者・子供連れが落ち着いて練習できる</li>
-          <li>万座プリンスホテルがゲレンデ徒歩0分で、泊まりなら朝一の圧雪バーンを独占しやすい</li>
+          <li>初級コースが広く、初心者や子供連れの練習に向く</li>
+          <li>万座プリンスホテルがゲレンデ徒歩0分</li>
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>38ha・14コースと小規模で、1日中滑り込むには物足りない</li>
           <li>万座ハイウェー（有料）経由の山道で、冬季は草津側からの国道292号が通行止め。電車もバス乗り継ぎで時間がかかる</li>
@@ -110,7 +122,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -148,7 +161,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズン（12/19〜3/22）の公式発表料金。小学生以下はリフト券売り場で無料の専用チケットを発行（未就学児は保護者同伴）。4時間券 一般¥5,800／会員¥5,300、1回券¥1,000。20歳は対象期間中の平日リフト無料。Webket で早割リフト1日券・シーズン券も販売。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズン（12/19〜3/22）の公式発表料金。<details class="more"><summary>くわしい条件</summary>小学生以下はリフト券売り場で無料の専用チケットを発行（未就学児は保護者同伴）。4時間券 一般¥5,800／会員¥5,300、1回券¥1,000。20歳は対象期間中の平日リフト無料。Webket で早割リフト1日券・シーズン券も販売。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -162,7 +176,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">4時間セット（おとな¥4,500／こども¥3,000）、2日セット（¥10,000／¥5,500）、板・ブーツ・ストックの単品もあり。グローブ・ゴーグル・帽子のレンタルはなく、スキーセンター内「ゲレスポ」で販売。こども用はガチャピン・ムックデザインの板。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">4時間セット（おとな¥4,500／こども¥3,000）、2日セット（¥10,000／¥5,500）、板・ブーツ・ストックの単品もあり。<details class="more"><summary>くわしい条件</summary>グローブ・ゴーグル・帽子のレンタルはなく、スキーセンター内「ゲレスポ」で販売。こども用はガチャピン・ムックデザインの板。</details></div>
         </div>
       </details>
     </div>
@@ -175,7 +190,8 @@
       <li><div class="shop-main"><span>Manzaスノーフィールド</span><span class="shop-tag">スノーエスカレーター・そり・ふあふあなどアイテム満載のキッズパーク。そりは無料貸出（台数限定）</span></div><span class="shop-tag">小学生以上¥1,800／未就学児¥1,000</span></li>
       <li><div class="shop-main"><span>こどものリフト無料</span><span class="shop-tag">小学生以下はシーズン中全日リフト料金無料。リフト券売り場で専用チケットを発行</span></div><span class="shop-tag">無料</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。3歳未満は無料。営業は土休日9:00〜16:00、平日10:00〜15:00（12/20〜3/22）。PRINCE KIDS CLUB会員向けのプログラムもあり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。<details class="more"><summary>くわしい条件</summary>3歳未満は無料。営業は土休日9:00〜16:00、平日10:00〜15:00（12/20〜3/22）。PRINCE KIDS CLUB会員向けのプログラムもあり。</details></div>
   </section>
 
   <section id="gochiso">
@@ -185,7 +201,8 @@
       <li><div class="shop-main"><span>万座山ヒュッテ</span><span class="shop-tag">スキー場中腹の山小屋風レストラン。窓の外に雄大な景色が広がる</span></div><a class="maplink" href="https://www.google.com/maps/search/%E4%B8%87%E5%BA%A7%E6%B8%A9%E6%B3%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E4%B8%87%E5%BA%A7%E5%B1%B1%E3%83%92%E3%83%A5%E3%83%83%E3%83%86" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>レストラン しゃくなげ（万座プリンスホテル内）</span><span class="shop-tag">広々としたホテルレストランでゆっくりランチ</span></div><a class="maplink" href="https://www.google.com/maps/search/%E4%B8%87%E5%BA%A7%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%81%97%E3%82%83%E3%81%8F%E3%81%AA%E3%81%92" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">各店のメニュー・料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">各店のメニュー・料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</div>
   </section>
 
   <section id="onsen">
@@ -197,7 +214,8 @@
       <li><div class="shop-main"><span>万座温泉 日進舘</span><span class="shop-tag">苦湯・姥湯など湯船が並び湯めぐりができる。日帰り受付10:00〜17:00（入浴受付16:00まで）</span></div><span class="shop-tag">中学生以上¥1,000／小学生¥700</span></li>
       <li><div class="shop-main"><span>豊国館</span><span class="shop-tag">湯治場の雰囲気を残した内湯と露天風呂。日帰り受付8:30〜16:30</span></div><span class="shop-tag">大人¥800／子供¥400</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">万座温泉観光協会の日帰り温泉一覧（2026年9月時点）より。ほかに湯の花旅館・万座ホテルジュラク・万座亭も日帰り可。「万座温泉湯めぐり手形」（¥1,300、各施設利用料¥500）もあり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">万座温泉観光協会の日帰り温泉一覧（2026年9月時点）より。<details class="more"><summary>くわしい条件</summary>ほかに湯の花旅館・万座ホテルジュラク・万座亭も日帰り可。「万座温泉湯めぐり手形」（¥1,300、各施設利用料¥500）もあり。</details></div>
   </section>
 
   <section id="access">
@@ -212,7 +230,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.princehotels.co.jp/ski/manza/winter/access/" target="_blank" rel="noopener">princehotels.co.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">万座周辺の道路状況は群馬県のライブカメラで確認できます（公式アクセスページからリンク）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">万座周辺の道路状況は群馬県のライブカメラで確認できます（公式アクセスページからリンク）。</div>
   </section>
 
   <section id="news">
@@ -234,6 +253,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月19日〜2027年3月22日（公式発表）。コースマップは万座温泉スキー場（西武プリンスホテルズ＆リゾーツ）公式サイト掲載の著作物です。</p>

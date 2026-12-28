@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>GALA湯沢スキー場</title>
+<title>GALA湯沢スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 新幹線駅直結スキー場</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥8,000</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">新幹線の駅直結</span></a>
+  </div>
+  <ul class="tags"><li>温泉（場内）</li><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,7 +46,7 @@
   <p class="hours-foot">2026-27シーズンは12月12日〜18日がゴンドラ・観光リフトのみの観光営業（滑走不可）、12月19日からゲレンデ営業。運行時間は公式サイトの最新情報をご確認ください</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
     <a href="#reviews">口コミ</a>
@@ -67,7 +78,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：新幹線直結で来場者の多くが車以外のため、駐車場台数を来場者の代理指標にできず算出対象外。</p>
-    <p class="calc-foot" style="margin-top:8px;">コース14本の内訳は初級6・中級7・上級1、索道9基は8人乗りゴンドラ1＋リフト8（公式サイトの本日のコース・リフト一覧を本サイトで集計、南エリア分を除く）。総面積70ha・標高358〜1,181mは南エリア休止前の全体値のため参考値です。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">コース14本の内訳は初級6・中級7・上級1、索道9基は8人乗りゴンドラ1＋リフト8（公式サイトの本日のコース・リフト一覧を本サイトで集計、南エリア分を除く）。総面積70ha・標高358〜1,181mは南エリア休止前の全体値のため参考値です。</div>
     <a class="map-card" href="https://gala.co.jp/winter/cmsw/wp-content/uploads/2025/11/3a2fd628ce100e195c916f805d12f38d.pdf" target="_blank" rel="noopener">
       <div class="mc-text">
         <span class="mc-title">コースマップを見る（公式PDF）</span>
@@ -98,7 +110,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">トリップアドバイザー・スキー&スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">トリップアドバイザー・スキー&スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</div>
   </section>
 
   <section id="weather">
@@ -141,7 +154,8 @@
         <span class="label">合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金。WEB購入は窓口より割安。未就学児は大人1名につき2名まで無料（3人目から小学生料金）。ゴンドラ＆バルーシュ券（滑走なしの観光利用）大人¥6,500／小学生¥3,400、WEB¥5,500／¥2,900。シーズンパスポートは大人¥70,000、3月以降限定は¥35,000。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金。<details class="more"><summary>くわしい条件</summary>WEB購入は窓口より割安。未就学児は大人1名につき2名まで無料（3人目から小学生料金）。ゴンドラ＆バルーシュ券（滑走なしの観光利用）大人¥6,500／小学生¥3,400、WEB¥5,500／¥2,900。シーズンパスポートは大人¥70,000、3月以降限定は¥35,000。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -154,7 +168,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">「FISCHER SNOW BASE GALA YUZAWA」の1日料金。子供は小学生以下が対象。WEB事前申込＋決済でスムーズに受け取れます（PICK UP BOXは+¥1,000/人）。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">「FISCHER SNOW BASE GALA YUZAWA」の1日料金。<details class="more"><summary>くわしい条件</summary>子供は小学生以下が対象。WEB事前申込＋決済でスムーズに受け取れます（PICK UP BOXは+¥1,000/人）。</details></div>
         </div>
       </details>
     </div>
@@ -166,7 +181,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>ゆきあそびパーク</span><span class="shop-tag">フード付きスノーエスカレーター完備・雪の日でも快適にそり遊び</span></div></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">中央エリア・北エリアには展望台もあり記念撮影にも人気。料金・営業時間の詳細は<a class="outlink" href="https://gala.co.jp/winter/activities#c_a2" rel="noopener" target="_blank">公式サイト</a>でご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">中央エリア・北エリアには展望台もあり記念撮影にも人気。料金・営業時間の詳細は<a class="outlink" href="https://gala.co.jp/winter/activities#c_a2" rel="noopener" target="_blank">公式サイト</a>でご確認ください。</div>
   </section>
 
   <section id="gochiso">
@@ -177,7 +193,8 @@
       <li><div class="shop-main"><span>フードコート パルパル</span><span class="shop-tag">GALA湯沢で一番座席数の多いメインレストラン</span></div><a class="maplink" href="https://www.google.com/maps/search/GALA%E6%B9%AF%E6%B2%A2%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%91%E3%83%AB%E3%83%91%E3%83%AB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>六花RIKKA</span><span class="shop-tag">VEGANメニュー・お寿司など多彩な食のニーズに対応</span></div><a class="maplink" href="https://www.google.com/maps/search/GALA%E6%B9%AF%E6%B2%A2%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E5%85%AD%E8%8A%B1RIKKA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -186,7 +203,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>SPAガーラの湯</span><span class="shop-tag">スキーセンター内・温泉＋フィットネスプール＋子供用プール併設</span></div><span class="shop-tag">大人¥1,200〜／小学生¥700〜</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">タオルセット付き。営業12:00〜19:00（15時までの入場は割安、15〜19時は大人¥1,500／小学生¥900）。春期間は12:00〜17:00に短縮。無料休憩スペース「ZASHIKI」も併設。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">タオルセット付き。<details class="more"><summary>くわしい条件</summary>営業12:00〜19:00（15時までの入場は割安、15〜19時は大人¥1,500／小学生¥900）。春期間は12:00〜17:00に短縮。無料休憩スペース「ZASHIKI」も併設。</details></div>
   </section>
 
   <section id="access">
@@ -225,6 +243,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：ゲレンデ営業 2026年12月19日〜2027年5月5日（公式発表。12/12〜18は観光営業で滑走不可）。コースマップはGALA湯沢スキー場公式サイト掲載の著作物です。</p>

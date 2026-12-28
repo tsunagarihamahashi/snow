@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>NASPAスキーガーデン</title>
+<title>NASPAスキーガーデンの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関越道 湯沢ICから約5分・スキーヤー専用</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥7,000</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">湯沢IC 約5分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">駅からシャトル3分</span></a>
+  </div>
+  <ul class="tags"><li>スキーヤー専用</li><li>ナイター（特定日のみ）</li><li>温泉（直結）</li><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +47,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値。通常のナイター営業はなく、特定日のみ18:00〜19:30の「ナイトファーストトラック」（¥2,000）を実施。各券ともリフト運行開始15分前から販売</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -47,7 +59,7 @@
     <a href="#onsen">温泉</a>
     <a href="#access">アクセス</a>
     <a href="#news">お知らせ</a>
-    <a href="#sns">X</a>
+    <a href="#sns">SNS</a>
   </div>
 </nav>
 
@@ -77,7 +89,8 @@
       <span><span class="sw" style="background:var(--ridge-700);"></span>上級 30%</span>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積が公式に公開されていないため算出対象外（駐車場2,000台・リフト5基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">ホテル「NASPAニューオータニ」に隣接するスキー専用ゲレンデ。圧雪70%・非圧雪20%・コブ10%で、初心者向けのH〜Fコース（2.2km）から、SAJ B級公認モーグルコースのあるAコース、最大38°のコブができるDコースまで8コース。ホテル宿泊者はリフト券が無料。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">ホテル「NASPAニューオータニ」に隣接するスキー専用ゲレンデ。<details class="more"><summary>くわしい条件</summary>圧雪70%・非圧雪20%・コブ10%で、初心者向けのH〜Fコース（2.2km）から、SAJ B級公認モーグルコースのあるAコース、最大38°のコブができるDコースまで8コース。ホテル宿泊者はリフト券が無料。</details></div>
     <p class="piste-source">コースマップは公式サイトの対話型マップ（画像ではないため掲載していません）。</p>
     <a class="map-card" href="https://www.naspa.co.jp/ski/gerende/#map" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -89,10 +102,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">NASPA<wbr>スキーガーデン</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">NASPA<wbr>スキーガーデン</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>スキーヤー専用ゲレンデで、スノーボーダーとの接触を気にせず初心者や子供が練習できる</li>
           <li>湯沢ICから約5分、越後湯沢駅からシャトルバス約3分。駐車場は2,000台全日無料</li>
@@ -102,15 +115,15 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>スノーボードは利用不可。ボーダーを含むグループでは選べない</li>
           <li>8コース・標高差260mとコンパクトで、上級者が1日滑るには物足りない</li>
-          <li>1日券¥7,000は湯沢エリアでは高めの設定（早割・宿泊利用が前提の価格）</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -144,7 +157,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式掲載料金（8:30〜17:00）。5時間券 大人¥5,800／こども¥3,800、2日券¥10,000／¥7,300、1回券¥700。春スキー（3/23〜3/28）¥5,000／¥3,300、NASPAデー（1/13〜3/17の水曜）大人¥4,500、スキーこどもの日（1〜3月の第3日曜）はこども無料。湯沢町民・南魚沼市民割引1日券（12/24〜3/22、大浴場利用券付）¥5,500／¥3,600。障がい者割引1日券¥3,300。NASPAニューオータニ宿泊者はリフト券無料。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式掲載料金（8:30〜17:00）。<details class="more"><summary>くわしい条件</summary>5時間券 大人¥5,800／こども¥3,800、2日券¥10,000／¥7,300、1回券¥700。春スキー（3/23〜3/28）¥5,000／¥3,300、NASPAデー（1/13〜3/17の水曜）大人¥4,500、スキーこどもの日（1〜3月の第3日曜）はこども無料。湯沢町民・南魚沼市民割引1日券（12/24〜3/22、大浴場利用券付）¥5,500／¥3,600。障がい者割引1日券¥3,300。NASPAニューオータニ宿泊者はリフト券無料。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -158,7 +172,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2025-26シーズンの料金。半日（8:30〜13:00／12:30〜17:00）はセット¥5,000／¥4,000、板・ブーツ単品¥3,500／¥3,000。ヘルメット¥1,000、そり¥500、長靴¥500、キッズキャリア¥1,000。事前予約不可。ゴーグル・グローブは販売のみ。スノーボードのレンタルは少数のみ（ゲレンデはスキー専用）。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2025-26シーズンの料金。<details class="more"><summary>くわしい条件</summary>半日（8:30〜13:00／12:30〜17:00）はセット¥5,000／¥4,000、板・ブーツ単品¥3,500／¥3,000。ヘルメット¥1,000、そり¥500、長靴¥500、キッズキャリア¥1,000。事前予約不可。ゴーグル・グローブは販売のみ。スノーボードのレンタルは少数のみ（ゲレンデはスキー専用）。</details></div>
         </div>
       </details>
     </div>
@@ -173,7 +188,8 @@
       <li><div class="shop-main"><span>スノーラフティング／スノーモービル</span><span class="shop-tag">ガーデンロッジで当日受付。3歳以上（未就学児は保護者同乗）、水・木曜は原則休み</span></div><span class="shop-tag">¥1,000〜／¥1,500〜</span></li>
       <li><div class="shop-main"><span>雪あそび広場</span><span class="shop-tag">ログセンター脇の小さな雪の広場。雪だるま作りなど</span></div><span class="shop-tag">無料</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。キッズガーデンはランチ券・ドリンク券付きのセット券（1日¥4,000／ハーフ¥3,500）もあり。未就学児は保護者同伴（同伴者も有料）。幼児用プラスチックスキーは第4リフト・Fコースのみ利用可。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。<details class="more"><summary>くわしい条件</summary>キッズガーデンはランチ券・ドリンク券付きのセット券（1日¥4,000／ハーフ¥3,500）もあり。未就学児は保護者同伴（同伴者も有料）。幼児用プラスチックスキーは第4リフト・Fコースのみ利用可。</details></div>
   </section>
 
   <section id="gochiso">
@@ -183,7 +199,8 @@
       <li><div class="shop-main"><span>カフェテリア オーロラ（NASPAニューオータニ メイン4F）</span><span class="shop-tag">ブーツのまま直行できるホテル直営カフェテリア。自家製肉みそ担々麺¥1,600、ローストビーフ丼¥2,600。340席、11:00〜16:00</span></div><a class="maplink" href="https://www.google.com/maps/search/NASPA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%BF%E3%83%8B%20%E3%82%AB%E3%83%95%E3%82%A7%E3%83%86%E3%83%AA%E3%82%A2%20%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>スノーランチョ ダイニング＆クレープ（ガーデンログセンター）</span><span class="shop-tag">ミートソースプレート¥1,500などワンプレートランチとクレープ・チュロス。100席、11:00〜16:00</span></div><a class="maplink" href="https://www.google.com/maps/search/NASPA%E3%82%B9%E3%82%AD%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%20%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。週末はホテルのメインダイニング「フォンタナ」でもランチ営業。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。週末はホテルのメインダイニング「フォンタナ」でもランチ営業。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</div>
   </section>
 
   <section id="onsen">
@@ -192,7 +209,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>NASPAニューオータニ 温泉大浴場（越後湯沢温泉）</span><span class="shop-tag">男女各250坪の大浴場と露天風呂・サウナ。「美人の湯」と呼ばれる弱アルカリ性単純温泉。日帰り入浴9:00〜18:00（最終受付17:00、清掃時間あり）。受付はスキーセンター内インフォメーション</span></div><span class="shop-tag">大人¥1,500／子供¥1,000（タオル付き）</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">清掃時間（男女で異なる）は公式サイトでご確認ください。湯沢町民・南魚沼市民割引1日券には大浴場利用券が付きます。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">清掃時間（男女で異なる）は公式サイトでご確認ください。湯沢町民・南魚沼市民割引1日券には大浴場利用券が付きます。</div>
   </section>
 
   <section id="access">
@@ -207,7 +225,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.naspa.co.jp/access/" target="_blank" rel="noopener">naspa.co.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">ゲレンデ内に湯沢の4スキー場を結ぶシャトルバスの停留所あり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレンデ内に湯沢の4スキー場を結ぶシャトルバスの停留所あり。</div>
   </section>
 
   <section id="news">
@@ -230,6 +249,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月中旬〜2027年3月28日（春スキー料金の期間が3月28日までのため終了日は公式掲載値、オープン日は未発表のため例年の目安）。ゲレンデ情報はNASPAスキーガーデン（NASPAニューオータニ）公式サイトによります。</p>

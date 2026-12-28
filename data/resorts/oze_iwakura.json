@@ -374,5 +374,19 @@
       "quad": 2,
       "pair": 8
     }
+  },
+  "facets": {
+    "price_options": [
+      "weekday",
+      "weekend",
+      "special"
+    ],
+    "ic": "沼田IC 約45分",
+    "rail": null,
+    "night": "特定日のみ",
+    "onsen": "直結",
+    "kids_free": false,
+    "park_free": false,
+    "ski_only": false
   }
 }

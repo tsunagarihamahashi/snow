@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ site.title }}</title>
+<meta name="description" content="{% for g in groups %}{{ g.pref }}{% if not loop.last %}・{% endif %}{% endfor %}の{{ total }}ゲレンデを、リフト券の料金・ナイター・温泉・アクセスで比べて選べます。">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
@@ -12,15 +13,60 @@
   <main class="directory-wrap">
     <div class="directory-kicker"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>SNOW GUIDE</span></div>
     <h1>{{ site.heading }}</h1>
-  <p class="lead">全{{ total }}ゲレンデ（都道府県別）</p>
+    <p class="lead">{% for g in groups %}{{ g.pref }}{% if not loop.last %}・{% endif %}{% endfor %}の{{ total }}ゲレンデ</p>
+
+    <form class="finder" id="finder" role="search" hidden>
+      <label class="finder-search"><span class="vh">ゲレンデ名・IC・駅で検索</span><input type="search" id="q" placeholder="ゲレンデ名・エリア・IC名で検索" autocomplete="off"></label>
+      <div class="chips" role="group" aria-label="都道府県">
 {%- for g in groups %}
-  <h2>{{ g.pref }}<span class="count">{{ g['items'] | length }}件</span></h2>
-  <ul>
+        <button type="button" data-pref="{{ g.pref }}" aria-pressed="false">{{ g.pref }}</button>
+{%- endfor %}
+      </div>
+      <div class="chips" role="group" aria-label="条件">
+        <button type="button" data-cond="rail" aria-pressed="false">駅近・無料送迎</button>
+        <button type="button" data-cond="night" aria-pressed="false">ナイター</button>
+        <button type="button" data-cond="onsen" aria-pressed="false">温泉が場内・徒歩圏</button>
+        <button type="button" data-cond="kids" aria-pressed="false">小学生以下無料</button>
+        <button type="button" data-cond="park" aria-pressed="false">駐車場が全日無料</button>
+        <button type="button" data-cond="cam" aria-pressed="false">ライブカメラをページで見られる</button>
+      </div>
+      <div class="finder-foot">
+        <p id="hitCount" role="status"></p>
+        <button type="button" class="reset" id="reset" hidden>条件をクリア</button>
+        <label class="sorter">並び順
+          <select id="sort">
+            <option value="">都道府県別</option>
+            <option value="price">1日券が安い順</option>
+            <option value="run">最長滑走が長い順</option>
+            <option value="rank">混雑しにくい順</option>
+          </select>
+        </label>
+      </div>
+      <p class="sort-note" id="sortNote" hidden></p>
+    </form>
+    <p class="no-hit" id="noHit" hidden>条件に合うゲレンデがありません。条件を減らしてみてください。</p>
+    <ul class="resort-list" id="sorted" hidden></ul>
+{%- for g in groups %}
+    <section class="pref-group" data-pref="{{ g.pref }}">
+      <h2>{{ g.pref }}<span class="count">{{ g['items'] | length }}件</span></h2>
+      <ul class="resort-list">
 {%- for r in g['items'] %}
-    <li><a href="{{ r.out }}"><span class="name">{{ r.name }}</span>{% if r.area %}<span class="area">{{ r.area }}</span>{% endif %}</a></li>
+        <li data-id="{{ r.id }}" data-pref="{{ r.pref }}" data-search="{{ [r.name, r.area, r.pref, r.f.ic or '', r.f.rail or '']|join(' ')|e }}" data-price="{{ r.price.lo }}" data-run="{{ r.run or '' }}" data-rank="{{ r.rank or '' }}" data-rail="{{ 1 if r.f.rail else '' }}" data-night="{{ 1 if r.f.night else '' }}" data-onsen="{{ 1 if r.f.onsen else '' }}" data-kids="{{ 1 if r.f.kids_free else '' }}" data-park="{{ 1 if r.f.park_free else '' }}" data-cam="{{ 1 if r.cam else '' }}" data-start="{{ r.season.start }}" data-end="{{ r.season.end }}" data-snow="{{ r.snow_key }}">
+          <a href="{{ r.out }}">
+            <span class="name">{{ r.name }}</span>
+            <span class="meta"><span class="state"></span><span class="snow"></span></span>
+            <span class="price"><small>大人1日券</small> {{ r.price.text }}</span>
+            <span class="way">{% if r.f.ic %}<span>車：{{ r.f.ic }}</span>{% endif %}{% if r.f.rail %}<span>電車：{{ r.f.rail }}</span>{% endif %}{% if not r.f.ic and not r.f.rail %}<span>{{ r.area }}</span>{% endif %}</span>
+            {%- if r.tags %}<span class="tagline">{{ r.tags|join('・') }}</span>{% endif %}
+            <span class="sortval"></span>
+          </a>
+        </li>
 {%- endfor %}
-  </ul>
+      </ul>
+    </section>
 {%- endfor %}
+    <p class="dir-foot">料金は大人1日券の窓口の一般価格で、平日・休日などで変わる場合は幅で示しています。営業期間は公式発表または目安です。当日の営業・コース開放の状況は、各ページから公式サイトでご確認ください。</p>
   </main>
+<script src="assets/index.js"></script>
 </body>
 </html>

@@ -62,7 +62,7 @@
       {
         "href": "https://www.kawaba.co.jp/gelande/course/",
         "title": "コースマップを見る（公式サイト）",
-        "sub": "全体図の画像を確認できていないため、公式サイトへのリンクに留めています"
+        "sub": "コース全体図は公式サイトで見られます"
       }
     ]
   },
@@ -131,18 +131,18 @@
       },
       {
         "key": "elem",
-        "label": "小学生",
-        "cond": null
+        "label": "小人",
+        "cond": "小学生・中学生"
       },
       {
         "key": "senior",
-        "label": "シニア・中学生",
-        "cond": "50歳以上 または 中学生"
+        "label": "シニア",
+        "cond": "50歳以上"
       },
       {
         "key": "infant",
-        "label": "幼児",
-        "cond": "未就学児"
+        "label": "3歳以上の未就学児",
+        "cond": "2歳以下は無料（ICカード保証金¥500）"
       }
     ],
     "counts": {
@@ -153,51 +153,51 @@
     },
     "options": [
       {
-        "key": "normal",
-        "label": "通常"
+        "key": "weekday",
+        "label": "平日"
       },
       {
-        "key": "peak_wd",
-        "label": "繁忙期平日"
-      },
-      {
-        "key": "peak_we",
-        "label": "繁忙期休日"
+        "key": "weekend",
+        "label": "土日祝"
       },
       {
         "key": "special",
         "label": "特定日"
+      },
+      {
+        "key": "spring",
+        "label": "春滑り"
       }
     ],
     "aria_label": "日付タイプ",
     "price_table": {
-      "normal": {
-        "adult": 5900,
-        "elem": 2800,
-        "senior": 4000,
-        "infant": 0
+      "weekday": {
+        "adult": 7600,
+        "elem": 5000,
+        "senior": 7100,
+        "infant": 2500
       },
-      "peak_wd": {
-        "adult": 6500,
-        "elem": 2800,
-        "senior": 4000,
-        "infant": 0
-      },
-      "peak_we": {
-        "adult": 6800,
-        "elem": 2800,
-        "senior": 4000,
-        "infant": 0
+      "weekend": {
+        "adult": 7900,
+        "elem": 5200,
+        "senior": 7300,
+        "infant": 2500
       },
       "special": {
-        "adult": 7300,
-        "elem": 5700,
-        "senior": 6800,
-        "infant": 0
+        "adult": 8400,
+        "elem": 5800,
+        "senior": 7900,
+        "infant": 2500
+      },
+      "spring": {
+        "adult": 6900,
+        "elem": 4000,
+        "senior": 6600,
+        "infant": null
       }
     },
-    "default_option": "normal",
-    "foot": "シニア・中学生は50歳以上または中学生が対象。繁忙期のシニア・中学生料金は未確認のため通常料金と同額で表示しています。特定日は年末年始等の指定日。"
+    "default_option": "weekday",
+    "foot": "公式サイトの掲載料金（2026年12月28日確認）。特定日は12/30、1/2・9・10、2/6・13・20・27。10時から使える5時間券は大人¥7,000。春滑りの未就学児料金は公式サイトに記載がありません。"
   },
   "rental": {
     "summary": "レンタル料金をシミュレーション",
@@ -433,7 +433,7 @@
       },
       {
         "k": "駐車場",
-        "v": "立体駐車場900台＋屋外400台＝計1,300台。立体駐車場は日帰りスキーセンターと直結"
+        "v": "立体駐車場900台＋屋外400台＝計1,300台。立体駐車場は日帰りスキーセンターと直結。レギュラーシーズンの土日祝は立体¥1,500・屋外第1¥1,000（屋外第2〜5は無料）"
       },
       {
         "k": "公式",
@@ -488,5 +488,19 @@
       "pair": 1
     },
     "capacity_official": 11032
+  },
+  "facets": {
+    "price_options": [
+      "weekday",
+      "weekend",
+      "special"
+    ],
+    "ic": "沼田IC 約25分",
+    "rail": "無料送迎（要予約）",
+    "night": null,
+    "onsen": null,
+    "kids_free": false,
+    "park_free": false,
+    "ski_only": false
   }
 }

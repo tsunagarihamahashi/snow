@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>妙高 杉ノ原スキー場</title>
+<title>妙高 杉ノ原スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 妙高山の麓・プリンススノーリゾート</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥9,000</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">妙高高原IC</span></a>
+  </div>
+  <ul class="tags"><li>小学生以下リフト無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値（ゴンドラ・リフト8:30〜16:00）。天候や降雪状況によって変更になる場合があります</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -47,7 +58,7 @@
     <a href="#onsen">温泉</a>
     <a href="#access">アクセス</a>
     <a href="#news">お知らせ</a>
-    <a href="#sns">X</a>
+    <a href="#sns">SNS</a>
   </div>
 </nav>
 
@@ -77,7 +88,8 @@
       <span><span class="sw" style="background:var(--ridge-700);"></span>上級 2本</span>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：駐車場の収容台数が公式に公開されていないため算出対象外（総面積90ha・索道5基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">全長3,074mの8人乗りゴンドラで一気に標高1,485mへ上がり、最長8.5km・標高差1,124mのロングランが看板。初級のパノラマゲレンデ（上部1,925m＋下部2,124m）や3,255mの白樺コースなど長い緩中斜面が中心で、三田原エリア最上部には最大38°のスーパージャイアント、32°のスーパーモーグルがある。眼下に野尻湖と北信濃の山々を望む眺望も魅力。Sugi Parkは3エリア。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">全長3,074mの8人乗りゴンドラで一気に標高1,485mへ上がり、最長8.5km・標高差1,124mのロングランが看板。<details class="more"><summary>くわしい条件</summary>初級のパノラマゲレンデ（上部1,925m＋下部2,124m）や3,255mの白樺コースなど長い緩中斜面が中心で、三田原エリア最上部には最大38°のスーパージャイアント、32°のスーパーモーグルがある。眼下に野尻湖と北信濃の山々を望む眺望も魅力。Sugi Parkは3エリア。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://www.princehotels.co.jp/image.jsp?id=498726" alt="妙高 杉ノ原スキー場 コースマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.princehotels.co.jp/ski/myoko/winter/coursemap/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -89,10 +101,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">妙高 杉ノ原<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">妙高 杉ノ原<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>最長8.5km・標高差1,124mのロングランは国内有数のスケール</li>
           <li>初級コースが8本と多く、長い緩斜面でロングクルージングを楽しめる</li>
@@ -102,15 +114,16 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>2026-27はシーズン券・早割・前売券の販売が中止され、当日券が基本になる</li>
-          <li>1日券はおとな¥8,000（2025-26）と高め</li>
+          <li>1日券はおとな¥9,000と、掲載ゲレンデの中では高め</li>
           <li>駐車場は土休日有料（乗用車¥1,000）で、2026-27はコンパクト運営の予定</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -148,7 +161,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズン（12/19〜3/28）の公式発表料金。リフト・ゴンドラ共通券。4時間券（10:00〜利用可）おとな¥8,000／シニア・中高生¥7,500、2日券¥17,000／¥15,800。ポイント券はリフト1回（1P）¥1,100、高速リフト1回（2P）¥2,200、ゴンドラ上り1回（3P）¥3,300。シーズン券・早割・前売券は2026-27は販売中止。妙高ツーリズムマネジメントの「Mt.Myokoスーパーシーズン券」は利用可。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズン（12/19〜3/28）の公式発表料金。リフト・ゴンドラ共通券。4時間券（10:00〜利用可）おとな¥8,000／シニア・中高生¥7,500、2日券¥17,000／¥15,800。ポイント券はリフト1回（1P）¥1,100、高速リフト1回（2P）¥2,200、ゴンドラ上り1回（3P）¥3,300。シーズン券・早割・前売券は2026-27は販売中止。妙高ツーリズムマネジメントの「Mt.Myokoスーパーシーズン券」は利用可。</div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -162,7 +176,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2025-26シーズンの料金。4時間はセット¥4,500／¥3,000、ウエア¥4,000／¥3,000。板¥3,500／¥2,500、ブーツ¥3,000／¥2,000、ストック¥1,000、そり¥500。スノースクート・スノースケートは1日¥4,500。ゴーグル・グローブ・帽子のレンタルはなし。毎月第3日曜は家族来場に限り小学生以下のセットが無料。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2025-26シーズンの料金。<details class="more"><summary>くわしい条件</summary>4時間はセット¥4,500／¥3,000、ウエア¥4,000／¥3,000。板¥3,500／¥2,500、ブーツ¥3,000／¥2,000、ストック¥1,000、そり¥500。スノースクート・スノースケートは1日¥4,500。ゴーグル・グローブ・帽子のレンタルはなし。毎月第3日曜は家族来場に限り小学生以下のセットが無料。</details></div>
         </div>
       </details>
     </div>
@@ -176,7 +191,8 @@
       <li><div class="shop-main"><span>こども応援プロジェクト</span><span class="shop-tag">毎月第3日曜は小学生までのスキー・スノーボードセットのレンタルが無料（家族での来場に限る・団体は対象外）</span></div><span class="shop-tag">レンタル無料</span></li>
       <li><div class="shop-main"><span>ファミリーRコース／三田原連絡ビギナーライン</span><span class="shop-tag">平均7°・1,048mと平均6°・896mの緩斜面。初心者・子供の練習向け</span></div><span class="shop-tag">リフト券で利用可</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">常設のキッズパークは公式サイトに掲載がありません。PRINCE KIDS CLUB会員向けのプログラム（ワンポイントレッスン等）もあります。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">常設のキッズパークは公式サイトに掲載がありません。PRINCE KIDS CLUB会員向けのプログラム（ワンポイントレッスン等）もあります。</div>
   </section>
 
   <section id="gochiso">
@@ -187,7 +203,8 @@
       <li><div class="shop-main"><span>レストラン アリエスカ</span><span class="shop-tag">第1駐車場の目の前、三角屋根が目印。108席</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%A6%99%E9%AB%98%E6%9D%89%E3%83%8E%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%82%A2%E3%83%AA%E3%82%A8%E3%82%B9%E3%82%AB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>SUGINOHARA BASE</span><span class="shop-tag">本格コーヒーが楽しめるカフェ。18席</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%A6%99%E9%AB%98%E6%9D%89%E3%83%8E%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20SUGINOHARA%20BASE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">三田原エリアにはレストラン トロイカ、サンアントン、L&C ゆきつばきなどが並ぶ「三田原食堂街」も。レストランは冬期のみの営業です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">三田原エリアにはレストラン トロイカ、サンアントン、L&C ゆきつばきなどが並ぶ「三田原食堂街」も。<details class="more"><summary>くわしい条件</summary>レストランは冬期のみの営業です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</details></div>
   </section>
 
   <section id="onsen">
@@ -196,7 +213,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>杉野沢・妙高高原エリアの日帰り入浴施設</span><span class="shop-tag">スキー場のある杉野沢地区や池の平温泉・赤倉温泉など、妙高高原一帯に日帰り入浴可の施設があります</span></div><span class="shop-tag">施設により異なる</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。公式サイトの「周辺施設・観光スポットのご紹介」では宿泊施設「LIME RESORT MYOKO」などが案内されています。各施設の料金・営業時間は直接ご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。<details class="more"><summary>くわしい条件</summary>公式サイトの「周辺施設・観光スポットのご紹介」では宿泊施設「LIME RESORT MYOKO」などが案内されています。各施設の料金・営業時間は直接ご確認ください。</details></div>
   </section>
 
   <section id="access">
@@ -211,7 +229,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.princehotels.co.jp/ski/myoko/winter/access/" target="_blank" rel="noopener">princehotels.co.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">2026-27シーズンは近隣に臨時駐車場を設置予定（公式発表）。駐車料金は2025-26シーズンの掲載値です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2026-27シーズンは近隣に臨時駐車場を設置予定（公式発表）。駐車料金は2025-26シーズンの掲載値です。</div>
   </section>
 
   <section id="news">
@@ -234,6 +253,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月19日〜2027年3月28日（公式発表）。コースマップは妙高 杉ノ原スキー場（西武プリンスホテルズ＆リゾーツ）公式サイト掲載の著作物です。</p>

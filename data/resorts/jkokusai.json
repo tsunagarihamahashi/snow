@@ -98,7 +98,8 @@
       "エリアが横に広く、ゾーン間の移動に林間コースやリフトの乗り継ぎで時間がかかる",
       "当間・大沢エリアは週末限定で、平日はマザーズ・パノラマゾーン中心の営業になる"
     ],
-    "foot": "公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。"
+    "foot": "公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。",
+    "kind": "official"
   },
   "weather": {
     "lat": 37.008,
@@ -293,26 +294,26 @@
     "foot": "岩原スキー場との完全予約制無料送迎バス（前日17時までにホテルグリーンプラザ上越へ予約）あり。駐車場の情報は2025-26シーズンの掲載値。"
   },
   "news": {
-    "source": "from jkokusai.co.jp/wp-json, 2026-10-04",
+    "source": "from jkokusai.co.jp/wp-json, 2026-12-28",
     "items": [
       {
-        "date": "2026年09月08日",
-        "title": "2026-2027ウィンターシーズンのご案内",
-        "url": "https://jkokusai.co.jp/news/20260901/"
+        "date": "2026年12月28日",
+        "title": "スキー場営業予定",
+        "url": "https://jkokusai.co.jp/ski/news/%e3%82%b9%e3%82%ad%e3%83%bc%e5%a0%b4%e5%96%b6%e6%a5%ad%e4%ba%88%e5%ae%9a/"
+      },
+      {
+        "date": "2026年10月08日",
+        "title": "冬期アルバイト募集",
+        "url": "https://jkokusai.co.jp/ski/news/2025110501/"
       },
       {
         "date": "2026年09月01日",
-        "title": "休館のご案内",
-        "url": "https://jkokusai.co.jp/news/closed/"
-      },
-      {
-        "date": "2026年08月28日",
-        "title": "予約システムが新しくなります",
-        "url": "https://jkokusai.co.jp/news/20260828/"
+        "title": "2026-2027シーズン以降のハーフパイプ・スノーパークについて",
+        "url": "https://jkokusai.co.jp/ski/news/20260901/"
       }
     ],
     "foot": null,
-    "feed": "https://jkokusai.co.jp/wp-json/wp/v2/news"
+    "feed": "https://jkokusai.co.jp/ski/wp-json/wp/v2/news"
   },
   "sns": {
     "kind": "instagram",
@@ -332,5 +333,17 @@
   },
   "crowd": {
     "exclude": "総面積が公式に公開されていないため算出対象外（駐車場3,000台・リフト19基）"
+  },
+  "facets": {
+    "price_options": [
+      "day"
+    ],
+    "ic": "塩沢石打IC 約7分",
+    "rail": "駅の目の前",
+    "night": "毎日",
+    "onsen": "場内",
+    "kids_free": false,
+    "park_free": false,
+    "ski_only": false
   }
 }

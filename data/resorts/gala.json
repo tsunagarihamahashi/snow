@@ -344,5 +344,17 @@
   },
   "crowd": {
     "exclude": "新幹線直結で来場者の多くが車以外のため、駐車場台数を来場者の代理指標にできず算出対象外"
+  },
+  "facets": {
+    "price_options": [
+      "gondola_lift"
+    ],
+    "ic": null,
+    "rail": "新幹線の駅直結",
+    "night": null,
+    "onsen": "場内",
+    "kids_free": false,
+    "park_free": true,
+    "ski_only": false
   }
 }

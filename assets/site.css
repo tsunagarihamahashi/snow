@@ -422,6 +422,7 @@ footer p { margin: 0 0 8px; }
   --sky-600: #39708e;
   --glacier: #5dacc4;
   --signal: #c85a35;
+  --accent-ink: #1f5470; /* 背景の上に置く強調文字。ダークでは明るくする */
   --surface-raised: rgba(255, 255, 255, 0.88);
   --shadow-soft: 0 14px 34px -26px rgba(16, 38, 56, 0.42);
 }
@@ -477,24 +478,91 @@ h2 { font-size: clamp(19px, 4.8vw, 23px); line-height: 1.45; }
 .directory-wrap { width: min(100% - 40px, 760px); margin: 0 auto; padding: 64px 0 80px; }
 .directory-kicker { color: var(--sky-600); font-size: 11px; font-weight: 700; letter-spacing: .16em; }
 .directory-wrap > h1 { margin: 16px 0 7px; font-family: "Shippori Mincho", serif; font-size: clamp(28px, 6vw, 38px); line-height: 1.35; color: var(--sky-950); }
-.directory-wrap > .lead { margin: 0 0 42px; color: var(--text-muted); }
-.directory-wrap > h2 { display: flex; align-items: baseline; gap: 10px; margin: 42px 0 13px; padding-bottom: 10px; border-bottom: 1px solid var(--sky-800); font-family: "Shippori Mincho", serif; }
-.directory-wrap > h2 .count { font-family: "Zen Kaku Gothic New", sans-serif; font-size: 12px; font-weight: 700; color: var(--sky-600); }
-.directory-wrap > ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; list-style: none; margin: 0; padding: 0; }
-.directory-wrap > ul li { margin: 0; }
-.directory-wrap > ul a { position: relative; display: block; min-height: 82px; padding: 15px 42px 15px 16px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface-raised); box-shadow: var(--shadow-soft); color: var(--text); text-decoration: none; transition: transform .18s ease, border-color .18s ease; }
-.directory-wrap > ul a::after { content: "→"; position: absolute; top: 50%; right: 14px; color: var(--sky-600); transform: translateY(-50%); }
-.directory-wrap > ul a:hover { color: var(--sky-800); border-color: var(--glacier); transform: translateY(-2px); }
-.directory-wrap .name { display: block; font-size: 14px; font-weight: 700; line-height: 1.5; }
-.directory-wrap .area { display: block; margin-top: 3px; color: var(--text-muted); font-size: 12px; line-height: 1.45; }
+.directory-wrap > .lead { margin: 0 0 24px; color: var(--text-muted); }
+/* finder */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.finder { padding: 18px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface-raised); box-shadow: var(--shadow-soft); }
+.finder[hidden] { display: none; }
+.finder-search input { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--text); font: inherit; font-size: 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chips button { min-height: 38px; padding: 6px 13px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--text); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.chips button:hover { border-color: var(--glacier); }
+.chips button[aria-pressed="true"] { background: var(--sky-800); border-color: var(--sky-800); color: #fff; }
+.finder-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-top: 14px; font-size: 13px; }
+.finder-foot p { margin: 0; font-weight: 700; }
+.finder .reset { padding: 6px 2px; border: 0; background: none; color: var(--accent-ink); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.sorter { margin-left: auto; color: var(--text-muted); }
+.sorter select { min-height: 38px; margin-left: 6px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 9px; background: var(--card); color: var(--text); font: inherit; font-size: 14px; }
+.sort-note { margin: 10px 0 0; font-size: 12px; color: var(--text-muted); }
+.no-hit { padding: 28px 0; text-align: center; color: var(--text-muted); }
+/* list */
+.pref-group { padding: 0; border: 0; }
+.pref-group h2 { display: flex; align-items: baseline; gap: 10px; margin: 36px 0 13px; padding-bottom: 10px; border-bottom: 1px solid var(--accent-ink); }
+.pref-group .count { font-family: "Zen Kaku Gothic New", sans-serif; font-size: 12px; font-weight: 700; color: var(--accent-ink); }
+.resort-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; list-style: none; margin: 0; padding: 0; }
+.resort-list[hidden], .resort-list li[hidden], .pref-group[hidden] { display: none; }
+#sorted { margin-top: 24px; }
+.resort-list a { display: flex; flex-direction: column; gap: 5px; height: 100%; padding: 15px 16px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface-raised); box-shadow: var(--shadow-soft); color: var(--text); text-decoration: none; }
+.resort-list a:hover { border-color: var(--glacier); }
+.resort-list a:hover .name { color: var(--accent-ink); }
+.resort-list .name { font-size: 16px; font-weight: 700; line-height: 1.45; }
+.resort-list .meta { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 12px; color: var(--text-muted); }
+.resort-list .state.on { color: var(--pine-600); font-weight: 700; }
+.resort-list .snow { color: var(--accent-ink); font-weight: 700; }
+.resort-list .price { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.resort-list .price small { font-size: 12px; font-weight: 400; color: var(--text-muted); }
+.resort-list .way { display: flex; flex-wrap: wrap; gap: 0 12px; font-size: 13px; }
+.resort-list .tagline { font-size: 12px; line-height: 1.6; color: var(--text-muted); }
+.resort-list .sortval { font-size: 13px; font-weight: 700; color: var(--accent-ink); }
+.resort-list .sortval:empty, .resort-list .snow:empty { display: none; }
+.dir-foot { margin: 40px 0 0; font-size: 12px; color: var(--text-muted); }
+
+/* ---- resort page: back link and at-a-glance ---- */
+.back-link { display: inline-block; margin: -10px 0 12px; padding: 8px 0; color: #cfe3ec; font-size: 13px; font-weight: 700; text-decoration: none; }
+.back-link:hover { text-decoration: underline; }
+.back-bottom { display: block; margin: 28px 0 0; padding: 15px; border: 1px solid var(--border); border-radius: 13px; background: var(--card); color: var(--accent-ink); font-weight: 700; text-align: center; text-decoration: none; }
+.back-bottom:hover { border-color: var(--glacier); }
+.glance { background: var(--card); border-bottom: 1px solid var(--border); padding: 16px 20px; }
+.glance .inner { max-width: 720px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 13px; overflow: hidden; }
+.gl { flex: 1; display: flex; flex-direction: column; gap: 2px; min-height: 64px; padding: 11px 13px; background: var(--card); color: var(--text); text-decoration: none; }
+.gl:hover .gl-v { color: var(--accent-ink); text-decoration: underline; }
+.gl:nth-child(4):last-child { grid-column: 1 / -1; }
+.gl:nth-child(5):last-child { grid-column: span 2; }
+.gl-k { font-size: 12px; color: var(--text-muted); }
+.gl-v { display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.gl-v .w-icon { width: 20px; height: 20px; flex: none; }
+.tags { max-width: 720px; margin: 12px auto 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; }
+.tags li { padding: 3px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); font-size: 12px; font-weight: 700; }
+.wrap > section { scroll-margin-top: 40px; }
+.jumpnav a[aria-current] { background: var(--sky-800); color: #fff; }
+.more { margin-top: 6px; }
+.more summary { width: fit-content; padding: 4px 0; color: var(--accent-ink); font-weight: 700; cursor: pointer; }
+
+/* class の指定がないリンクもダークで読める色にする */
+:where(.wrap) a { color: var(--accent-ink); }
+
+/* ---- header is dark in both themes, so its text colours do not follow the theme ---- */
+.statusbar { color: #f5f7fa; }
+.statusbar .eyebrow, .statusbar .pref, .statusbar .status-note { color: #a9c6d6; }
+.statusbar .status-note a { color: #fff; }
+.pill.closed { color: #e8edf2; }
+.grand-total { background: var(--sky-950); color: #f5f7fa; }
+.grand-total .label { color: #a9c6d6; }
+.grand-total .amount { color: #fff; }
+.section-num, .directory-kicker { color: var(--accent-ink); }
+.directory-wrap > h1 { color: var(--text); }
+.jumpnav a:hover, .jumpnav a:focus-visible { color: var(--accent-ink); }
+.jumpnav a[aria-current]:hover { color: #fff; }
+.calc-total { border-color: var(--accent-ink); }
+
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --surface-raised: rgba(24, 32, 41, .9); --shadow-soft: 0 14px 34px -26px rgba(0,0,0,.7); }
+  :root:not([data-theme="light"]) { --accent-ink: #9fd0e0; --surface-raised: rgba(24, 32, 41, .9); --shadow-soft: 0 14px 34px -26px rgba(0,0,0,.7); }
   :root:not([data-theme="light"]) body, :root:not([data-theme="light"]) .directory-page { background: linear-gradient(180deg, #111e28 0, var(--bg) 440px); }
   :root:not([data-theme="light"]) .stat .num { color: var(--text); }
   :root:not([data-theme="light"]) .map-card .mc-arrow::after { background: var(--sky-800); color: #fff; }
 }
-:root[data-theme="dark"] { --surface-raised: rgba(24, 32, 41, .9); --shadow-soft: 0 14px 34px -26px rgba(0,0,0,.7); }
+:root[data-theme="dark"] { --accent-ink: #9fd0e0; --surface-raised: rgba(24, 32, 41, .9); --shadow-soft: 0 14px 34px -26px rgba(0,0,0,.7); }
 :root[data-theme="dark"] body, :root[data-theme="dark"] .directory-page { background: linear-gradient(180deg, #111e28 0, var(--bg) 440px); }
 :root[data-theme="dark"] .stat .num { color: var(--text); }
 :root[data-theme="dark"] .map-card .mc-arrow::after { background: var(--sky-800); color: #fff; }
-@media (max-width: 480px) { .statusbar { padding: 25px 16px 23px; } .hours-strip .inner, .jumpnav .inner { padding-inline: 16px; } .hour-item:nth-child(odd) { border-left: 0; } section { padding: 38px 0; } .section-head { align-items: flex-start; } .section-num { width: 100%; } .directory-wrap { width: min(100% - 28px, 760px); padding: 28px 0 56px; } .directory-wrap > .lead { margin-bottom: 32px; } .directory-wrap > h2 { margin-top: 32px; } .directory-wrap > ul { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .statusbar { padding: 25px 16px 23px; } .hours-strip .inner, .jumpnav .inner { padding-inline: 16px; } .hour-item:nth-child(odd) { border-left: 0; } section { padding: 38px 0; } .section-head { align-items: flex-start; } .section-num { width: 100%; } .directory-wrap { width: min(100% - 28px, 760px); padding: 28px 0 56px; } .directory-wrap > .lead { margin-bottom: 20px; } .resort-list { grid-template-columns: 1fr; } .finder { padding: 14px; } .glance { padding: 12px 16px; } .glance .inner { grid-template-columns: repeat(2, 1fr); } .gl:nth-child(4):last-child { grid-column: auto; } .gl:nth-child(5):last-child { grid-column: 1 / -1; } }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>草津温泉スキー場</title>
+<title>草津温泉スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">群馬県 / 草津温泉街から車で5分</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥6,000</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">渋川伊香保IC</span></a>
+  </div>
+  <ul class="tags"><li>ナイター（土曜・年末年始）</li><li>温泉（徒歩圏）</li><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値。リフトごとに運行時間が異なり、しゃくなげ高速クワッド・青葉山ペアは9:00〜15:50。ナイターは天狗山ゲレンデのみで、12/29〜3/21の毎週土曜と12/29〜1/3・1/10・3/21</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -76,7 +87,8 @@
       <span><span class="sw" style="background:var(--ridge-700);"></span>上級 20%</span>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積が公式に公開されていないため算出対象外（駐車場約860台・リフト7基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">カラマツ林を抜ける3,200mのしゃくなげコース（平均8°）や、冬季通行止めの国道292号を滑るR292コースなど緩やかなロングコースが中心で、ファミリー・初級者向き。ゲレンデトップの青葉山第1ゲレンデ（最大28°）は晴れた日に富士山が見えることも。天狗山山頂へは8人乗りパルスゴンドラ（全長473m・4分）で上がれ、バンジップ・スカイスウィングなどのアトラクションも併設。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">カラマツ林を抜ける3,200mのしゃくなげコース（平均8°）や、冬季通行止めの国道292号を滑るR292コースなど緩やかなロングコースが中心で、ファミリー・初級者向き。<details class="more"><summary>くわしい条件</summary>ゲレンデトップの青葉山第1ゲレンデ（最大28°）は晴れた日に富士山が見えることも。天狗山山頂へは8人乗りパルスゴンドラ（全長473m・4分）で上がれ、バンジップ・スカイスウィングなどのアトラクションも併設。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://www.932-onsen.com/winter/assets/img/course/map.png" alt="草津温泉スキー場 ゲレンデマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.932-onsen.com/winter/course/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -88,10 +100,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">草津温泉<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">草津温泉<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>日本三名泉・草津温泉の温泉街まで車で5分。滑った後に大滝乃湯・御座之湯・西の河原露天風呂の湯めぐりができる</li>
           <li>緩斜面のロングコースとキッズパークで、初心者・子供連れが安心して練習できる</li>
@@ -101,15 +113,16 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>5ゲレンデ・コース全長4,300mとコンパクトで、滑走本数を稼ぎたい中上級者には物足りない</li>
-          <li>標高1,245〜1,600mと高くはなく、シーズン序盤・終盤は雪が薄くなりやすい</li>
+          <li>標高は1,245〜1,600m。シーズン序盤・終盤は積雪状況の確認を</li>
           <li>2025-26は託児所・キッズパラダイス・授乳室が休業しており、幼児連れの屋内施設は限られる</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -135,7 +148,8 @@
       </div>
       <div class="lc-tabs" id="lcTabs"></div>
     </div>
-    <p class="calc-foot" style="margin-top:10px;">公式YouTubeのライブ配信。ほかに国道292号（草津入口・前口）の道路カメラも公式サイトのライブカメラページで見られます。</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">公式YouTubeのライブ配信。ほかに国道292号（草津入口・前口）の道路カメラも公式サイトのライブカメラページで見られます。</div>
   </section>
 
   <section id="price">
@@ -150,7 +164,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金。サービスデー料金はオープニング週（12/18〜25）と春スキー（3/23〜4/4）に適用。3歳以下無料。4時間券 大人¥5,300／ジュニア¥2,000／シニア・中高生¥4,700、ナイター券¥2,000／¥1,000／¥2,000、回数券（11回）¥6,000、1回券¥600（ゴンドラ片道は大人2枚）。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金。<details class="more"><summary>くわしい条件</summary>サービスデー料金はオープニング週（12/18〜25）と春スキー（3/23〜4/4）に適用。3歳以下無料。4時間券 大人¥5,300／ジュニア¥2,000／シニア・中高生¥4,700、ナイター券¥2,000／¥1,000／¥2,000、回数券（11回）¥6,000、1回券¥600（ゴンドラ片道は大人2枚）。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -164,7 +179,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2026-27シーズンの料金。4時間・ナイター料金は割安。ハイグレードスキーセット¥6,000、ファンスキーセット¥4,500、板・ブーツ単品、ゴーグル・帽子¥700、防寒靴¥600、ソリ¥1,000もあり。連泊は翌日以降10%引き。リフト1日券＋レンタル一式の「手ぶらでスキーセット」（WEB予約限定、大人¥14,300／ジュニア¥7,600）も。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの料金。<details class="more"><summary>くわしい条件</summary>4時間・ナイター料金は割安。ハイグレードスキーセット¥6,000、ファンスキーセット¥4,500、板・ブーツ単品、ゴーグル・帽子¥700、防寒靴¥600、ソリ¥1,000もあり。連泊は翌日以降10%引き。リフト1日券＋レンタル一式の「手ぶらでスキーセット」（WEB予約限定、大人¥14,300／ジュニア¥7,600）も。</details></div>
         </div>
       </details>
     </div>
@@ -178,7 +194,8 @@
       <li><div class="shop-main"><span>スノーレーサーレンタル</span><span class="shop-tag">キッズパーク内。1人乗り1時間¥800、大人＋子供の2人乗りKINGサイズ1時間¥1,000</span></div><span class="shop-tag">¥800〜/時間</span></li>
       <li><div class="shop-main"><span>ファミリーゲレンデ</span><span class="shop-tag">平均・最大斜度8°の450m。ゲレンデデビューや子供の練習向け</span></div><span class="shop-tag">リフト券で利用可</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。キッズパークは12月下旬〜4月上旬（予定）、入場料は現地清算・現金のみ。保護者の追加付き添いは1名¥500。2025-26は託児所・キッズパラダイス・授乳室・貸切休憩室が休業。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。キッズパークは12月下旬〜4月上旬（予定）、入場料は現地清算・現金のみ。保護者の追加付き添いは1名¥500。2025-26は託児所・キッズパラダイス・授乳室・貸切休憩室が休業。</div>
   </section>
 
   <section id="gochiso">
@@ -189,7 +206,8 @@
       <li><div class="shop-main"><span>おなりロッヂ</span><span class="shop-tag">おなり山ゲレンデベース。焼きたてパンとパスタ、46席。9:00〜16:00</span></div><a class="maplink" href="https://www.google.com/maps/search/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%81%8A%E3%81%AA%E3%82%8A%E3%83%AD%E3%83%83%E3%83%82" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>青葉山レストラン</span><span class="shop-tag">本格手作り中華が自慢、150席。9:00〜16:00</span></div><a class="maplink" href="https://www.google.com/maps/search/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E9%9D%92%E8%91%89%E5%B1%B1%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -200,7 +218,8 @@
       <li><div class="shop-main"><span>御座之湯</span><span class="shop-tag">湯畑前の木造共同浴場。湯畑源泉と万代鉱源泉の2つの湯。冬季8:00〜21:00</span></div><span class="shop-tag">大人¥900／子供¥450</span></li>
       <li><div class="shop-main"><span>大滝乃湯</span><span class="shop-tag">合わせ湯や露天風呂、食事処・貸切風呂を備える日帰り温泉施設。9:00〜21:00</span></div><span class="shop-tag">大人¥1,200／子供¥600</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">「草津三湯」の料金は2025年9月改定後の値（各施設公式サイトより）。3か所に1回ずつ入れる「ちょいな三湯めぐり手形」は大人¥2,100／子ども¥1,050で有効期限なし。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">「草津三湯」の料金は2025年9月改定後の値（各施設公式サイトより）。3か所に1回ずつ入れる「ちょいな三湯めぐり手形」は大人¥2,100／子ども¥1,050で有効期限なし。</div>
   </section>
 
   <section id="access">
@@ -215,7 +234,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.932-onsen.com/common/access/" target="_blank" rel="noopener">932-onsen.com／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">道路状況は公式ライブカメラページの国道292号カメラ（草津入口・前口）で確認できます。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">道路状況は公式ライブカメラページの国道292号カメラ（草津入口・前口）で確認できます。</div>
   </section>
 
   <section id="news">
@@ -238,6 +258,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月18日〜2027年4月4日（公式発表）。ゲレンデマップ・ライブカメラは草津温泉スキー場（草津観光公社）公式サイト掲載の著作物です。</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>岩原スキー場</title>
+<title>岩原スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関越道 湯沢ICから約3km</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥5,500</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">湯沢IC 約3km</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料シャトル</span></a>
+  </div>
+  <ul class="tags"><li>ナイター（毎日）</li><li>温泉（場内）</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +47,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値。ナイターは第1・第2ペアリフト（土曜等は第3ペアも）で運行、終了は平日・日曜19:00、土曜20:00。リゾートセンターは7:30〜19:00（土曜等は20:00）</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,7 +78,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積が公式に公開されていないため算出対象外（駐車場1,500台・リフト9基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">最大幅200m・全長1,200mのメインバーンをはじめ、ワイドバーン（最小斜度6°）・グランドバーンなど中腹に超ワイドな緩斜面が広がり、初心者・ファミリー向けの整備に力を入れている。山頂付近にはジャイアント・テクニカル（最大35°）・ナチュラル・ロマンスの非圧雪4コースがあり、降雪翌朝はパウダーも。谷川連峰を正面に望む開放感が特徴。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">最大幅200m・全長1,200mのメインバーンをはじめ、ワイドバーン（最小斜度6°）・グランドバーンなど中腹に超ワイドな緩斜面が広がり、初心者・ファミリー向けの整備に力を入れている。<details class="more"><summary>くわしい条件</summary>山頂付近にはジャイアント・テクニカル（最大35°）・ナチュラル・ロマンスの非圧雪4コースがあり、降雪翌朝はパウダーも。谷川連峰を正面に望む開放感が特徴。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://iwa-ppara.com/wp-content/uploads/2024/10/gelandemap_2024.jpg" alt="岩原スキー場 ゲレンデマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://iwa-ppara.com/gelande/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -78,10 +91,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">岩原<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">岩原<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>湯沢ICから約3kmで道路に融雪装置があり、雪道運転の不安が少ない。越後湯沢駅から無料シャトルバスも</li>
           <li>最大幅200mのメインバーンなど広くフラットな緩斜面が多く、初心者や子供のゲレンデデビューに最適</li>
@@ -91,7 +104,7 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>土休日は中腹の人気駐車場（P1・P3）が9〜10時頃に満車になり、P4以降はゲレンデまで徒歩約200m</li>
           <li>土休日の中腹駐車場は有料（予約制「いわっパ」¥2,000/日）</li>
@@ -99,7 +112,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -137,7 +151,8 @@
         <span class="label">1日入場券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金（営業期間12/19〜3/28、ナイターは12/19〜3/27）。岩原ではリフト券を「入場券」と呼び、3歳から必要（3歳未満無料）。午後＆ナイター入場券（13:00〜）大人¥4,500／ジュニア¥2,800／マスター¥3,500、ナイター入場券（17:00〜）¥1,500／¥1,000／¥1,000、いっかい入場券¥800。ナイター終了は平日・日曜・連休最終日19:00、土曜20:00。上越国際との相互利用は1日単位。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金（営業期間12/19〜3/28、ナイターは12/19〜3/27）。<details class="more"><summary>くわしい条件</summary>岩原ではリフト券を「入場券」と呼び、3歳から必要（3歳未満無料）。午後＆ナイター入場券（13:00〜）大人¥4,500／ジュニア¥2,800／マスター¥3,500、ナイター入場券（17:00〜）¥1,500／¥1,000／¥1,000、いっかい入場券¥800。ナイター終了は平日・日曜・連休最終日19:00、土曜20:00。上越国際との相互利用は1日単位。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -151,7 +166,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2日・3日の連日料金は割安（フルセット大人2日¥13,000など）。サロモンエキスパート（スキー大人のみ）はフルセット¥9,500／セット¥6,000。板・ブーツ・ポールの単品、ショートスキー、スノースクート（1日¥7,000）もあり。グローブ・ゴーグル・帽子のレンタルなし。出発前のWeb申込みが便利。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2日・3日の連日料金は割安（フルセット大人2日¥13,000など）。<details class="more"><summary>くわしい条件</summary>サロモンエキスパート（スキー大人のみ）はフルセット¥9,500／セット¥6,000。板・ブーツ・ポールの単品、ショートスキー、スノースクート（1日¥7,000）もあり。グローブ・ゴーグル・帽子のレンタルなし。出発前のWeb申込みが便利。</details></div>
         </div>
       </details>
     </div>
@@ -165,7 +181,8 @@
       <li><div class="shop-main"><span>ソリランド</span><span class="shop-tag">第2ペアリフト沿いの全長634m「日本一長い」ソリ専用コース</span></div><span class="shop-tag">入場券B ¥1,500（リフト1回券付き）</span></li>
       <li><div class="shop-main"><span>スポンジボブ キッズパーク</span><span class="shop-tag">キッズパラダイス隣接のキャラクターパーク</span></div><span class="shop-tag">公式サイトで確認</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。キッズパラダイス入場券はキッズパラダイス受付でのみ販売。スノーストライダーは保護者同伴・リーシュコード装着で全コース滑走可。スクールの「スキーこどもの日」初心者レッスンパックなどのプログラムも。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。<details class="more"><summary>くわしい条件</summary>キッズパラダイス入場券はキッズパラダイス受付でのみ販売。スノーストライダーは保護者同伴・リーシュコード装着で全コース滑走可。スクールの「スキーこどもの日」初心者レッスンパックなどのプログラムも。</details></div>
   </section>
 
   <section id="gochiso">
@@ -174,7 +191,8 @@
       <li><div class="shop-main"><span>スノーマンズ</span><span class="shop-tag">中央クワッド乗り場下のレストラン。谷川連峰を一望できる</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%B2%A9%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>ロシェ・プレイン（リゾートセンター1 2F）</span><span class="shop-tag">山麓リゾートセンター内のレストラン</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%B2%A9%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">各店のメニュー・料金は公式サイトに掲載がないため未記載です。ファインスノーバーンには自販機・トイレのある無料休憩施設「サイドキックス」も。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">各店のメニュー・料金は公式サイトに掲載がないため未記載です。<details class="more"><summary>くわしい条件</summary>ファインスノーバーンには自販機・トイレのある無料休憩施設「サイドキックス」も。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</details></div>
   </section>
 
   <section id="onsen">
@@ -183,7 +201,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>いわっぱらの湯（リゾートセンター2内）</span><span class="shop-tag">中腹のリゾートセンター2にある日帰り温泉。13:00〜17:00</span></div><span class="shop-tag">大人¥600／子ども¥300</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">料金は公式サイトのシーズン券特典欄に記載の通常料金（2025-26）。営業時間・休業日は変更になる場合があります。越後湯沢温泉街の外湯も車・シャトルバスで約10分。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">料金は公式サイトのシーズン券特典欄に記載の通常料金（2025-26）。営業時間・休業日は変更になる場合があります。越後湯沢温泉街の外湯も車・シャトルバスで約10分。</div>
   </section>
 
   <section id="access">
@@ -198,7 +217,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://iwa-ppara.com/access/" target="_blank" rel="noopener">iwa-ppara.com／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">越後湯沢・中里・岩原を回る予約制の循環バス（1周約22分）と、上越国際スキー場との完全予約制無料送迎バスもあり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">越後湯沢・中里・岩原を回る予約制の循環バス（1周約22分）と、上越国際スキー場との完全予約制無料送迎バスもあり。</div>
   </section>
 
   <section id="news">
@@ -208,7 +228,8 @@
       <li><span class="news-date">2026年11月18日</span><a href="https://iwa-ppara.com/event/yukidaruma_2027/" target="_blank" rel="noopener">雪だるま作ろう シーズン6</a></li>
       <li><span class="news-date">2026年11月18日</span><a href="https://iwa-ppara.com/event/2027_new-year/" target="_blank" rel="noopener">今年もやっぱり元日は振る舞い！</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:10px;">早割の掲載日は公式トップページに明記がないため取得時点の月初としています。</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">早割の掲載日は公式トップページに明記がないため取得時点の月初としています。</div>
   </section>
 
   <section id="sns">
@@ -222,6 +243,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月19日〜2027年3月28日（公式発表）。ゲレンデマップは岩原スキー場公式サイト掲載の著作物です。</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>オグナほたかスキー場</title>
+<title>オグナほたかスキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">群馬県 / 関越道 沼田ICから約28km</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥5,600〜5,900</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">沼田IC 約45分</span></a>
+  </div>
+  <ul class="tags"><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値（平日8:30〜16:00、土日祝8:00〜16:00）。センターハウスはリフト運行開始1時間前に開場。天候・積雪状況により変更あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,7 +77,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積が公式に公開されていないため算出対象外（駐車場800台・ペアリフト6基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">標高1,828mからのロングクルージング「ほたかスカイウェイ」（2,250m・SAJ公認）を軸に、非圧雪のウェーデルン・トレーニングコースやコブのスラロームコースも。隠れパウダーエリアとして知られ、ジブ・キッカーを備えた「オグちゃんスノーパーク」もある。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">標高1,828mからのロングクルージング「ほたかスカイウェイ」（2,250m・SAJ公認）を軸に、非圧雪のウェーデルン・トレーニングコースやコブのスラロームコースも。<details class="more"><summary>くわしい条件</summary>隠れパウダーエリアとして知られ、ジブ・キッカーを備えた「オグちゃんスノーパーク」もある。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://k-hotaka.jp/ogna/wp/wp-content/uploads/2025/12/%E3%82%AA%E3%82%B0%E3%83%8A%E3%81%BB%E3%81%9F%E3%81%8B%E3%82%B2%E3%83%AC%E3%83%B3%E3%83%87map%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%95%E3%83%88%E7%84%A1%E3%81%97.jpg" alt="オグナほたかスキー場 ゲレンデマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://k-hotaka.jp/ogna/slope-guide" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -78,10 +90,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">オグナほたか<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">オグナほたか<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>標高1,828mの高さと良質なパウダースノー。「隠れパウダーエリア」として知られる</li>
           <li>3,500mのロングクルージングから非圧雪・コブまで、13コースで初級〜上級まで楽しめる</li>
@@ -91,15 +103,16 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>沼田ICから約28km・45分の山道で、冬タイヤ必須（2WDはチェーン携行も）</li>
-          <li>リフトは全てペアリフトで輸送力が小さく、混雑日は待ち時間が出やすい</li>
+          <li>リフト6基はすべてペアリフト</li>
           <li>ナイター営業がなく、営業時間は16:00まで</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -137,7 +150,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金。平日割引1日券は12/29〜1/1は利用不可。未就学児は1日券無料（保証金¥500が別途）。5時間券 おとな¥5,400／こども¥4,200／シニア¥4,900、10時間券¥10,500、20時間券¥20,000、4回券¥2,800／¥2,300、スノーエスカレーター券¥1,500。障害者手帳・療育手帳の提示で本人は1日券2割引。WEB事前購入のチケットは自動引換機「SKIOSK」で発券。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金。<details class="more"><summary>くわしい条件</summary>平日割引1日券は12/29〜1/1は利用不可。未就学児は1日券無料（保証金¥500が別途）。5時間券 おとな¥5,400／こども¥4,200／シニア¥4,900、10時間券¥10,500、20時間券¥20,000、4回券¥2,800／¥2,300、スノーエスカレーター券¥1,500。障害者手帳・療育手帳の提示で本人は1日券2割引。WEB事前購入のチケットは自動引換機「SKIOSK」で発券。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -151,7 +165,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">半日セット¥3,500／¥3,000、板・ブーツ単品もあり。事前予約不可・要本人確認書類。「レンタルあんしん保障」は掛捨て¥500/日。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">半日セット¥3,500／¥3,000、板・ブーツ単品もあり。事前予約不可・要本人確認書類。「レンタルあんしん保障」は掛捨て¥500/日。</div>
         </div>
       </details>
     </div>
@@ -164,7 +179,8 @@
       <li><div class="shop-main"><span>キッズパーク</span><span class="shop-tag">雪遊び広場とスノーエスカレーターを使ったそり用ゲレンデ</span></div><span class="shop-tag">スノーエスカレーター券¥1,500</span></li>
       <li><div class="shop-main"><span>オグちゃんテラス（センターハウス2F）</span><span class="shop-tag">キッズスペース完備の有料休憩室。平日は予約なしで無料開放</span></div><span class="shop-tag">土日祝は席¥2,000〜</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スノーエスカレーターはリフト1日券・時間券でも乗車可（未就学児は無料リフト券でも別途有料）。NSDキッズプログラムの対象スキー場。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スノーエスカレーターはリフト1日券・時間券でも乗車可（未就学児は無料リフト券でも別途有料）。NSDキッズプログラムの対象スキー場。</div>
   </section>
 
   <section id="gochiso">
@@ -174,7 +190,8 @@
       <li><div class="shop-main"><span>花咲BASE（ゲレンデ中腹）</span><span class="shop-tag">カレーとラーメンが豊富。年末年始と金土日祝のみ営業、100席</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%82%AA%E3%82%B0%E3%83%8A%E3%81%BB%E3%81%9F%E3%81%8B%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E8%8A%B1%E5%92%B2BASE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>CAFE めし屋ごはんじょう</span><span class="shop-tag">片品名物「はげ盛ソースカツ丼」とカフェメニュー。120席</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%82%AA%E3%82%B0%E3%83%8A%E3%81%BB%E3%81%9F%E3%81%8B%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%81%94%E3%81%AF%E3%82%93%E3%81%98%E3%82%87%E3%81%86" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ほかに土日祝営業のカフェレストラン「カプリコーン」（ふわとろデミオムライス）あり。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ほかに土日祝営業のカフェレストラン「カプリコーン」（ふわとろデミオムライス）あり。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</div>
   </section>
 
   <section id="onsen">
@@ -183,7 +200,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>花咲の湯</span><span class="shop-tag">片品村の日帰り温泉。オグナほたかのシーズン券提示で入浴料200円引き</span></div><span class="shop-tag">車で移動</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。料金・営業時間は施設にご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。料金・営業時間は施設にご確認ください。</div>
   </section>
 
   <section id="access">
@@ -198,7 +216,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://k-hotaka.jp/ogna/access" target="_blank" rel="noopener">k-hotaka.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">新宿・立川・大宮発の日帰りバスツアー（¥6,600〜、1/10〜3/22）もあり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">新宿・立川・大宮発の日帰りバスツアー（¥6,600〜、1/10〜3/22）もあり。</div>
   </section>
 
   <section id="news">
@@ -220,6 +239,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月25日〜2027年3月22日（公式サイト掲載・予定）。ゲレンデマップはオグナほたかスキー場公式サイト掲載の著作物です。</p>

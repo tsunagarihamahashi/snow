@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>六日町 八海山スキー場</title>
+<title>六日町 八海山スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関越道 六日町ICから12km・プリンススノーリゾート</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥7,000</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">六日町IC 約20分</span></a>
+  </div>
+  <ul class="tags"><li>小学生以下リフト無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">2025-26シーズンの運行時間（2026-27は公式サイトで順次更新予定）。第2ロマンスリフトは土休日・年末年始のみ運行、第2・第3ロマンスは8:45〜15:30</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,7 +77,8 @@
       <div class="stat stat-wide tier-low"><div class="num">11<span class="num-unit">位 / 13件</span></div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさは駐車場台数を来場者数の代理指標として算出した参考値。輸送力はロープウェイ1・ペア3の標準値から推定。順位は算出対象13ゲレンデ中。</p>
-    <p class="calc-foot" style="margin-top:8px;">最大斜度35°。全長2,217mの81人乗りロープウェーで標高差771mをわずか7分で上がり、山頂から山麓まで5,280mの「山頂ゲレンデ〜ポプラ平ゲレンデ」を一気に滑り降りられる。八海山を象徴するダウンヒルコース（最大26°）、コブ斜面、深雪と滑り応え重視のレイアウトで、山頂からは魚沼平野や晴れた日には佐渡島まで見渡せる。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">最大斜度35°。<details class="more"><summary>くわしい条件</summary>全長2,217mの81人乗りロープウェーで標高差771mをわずか7分で上がり、山頂から山麓まで5,280mの「山頂ゲレンデ〜ポプラ平ゲレンデ」を一気に滑り降りられる。八海山を象徴するダウンヒルコース（最大26°）、コブ斜面、深雪と滑り応え重視のレイアウトで、山頂からは魚沼平野や晴れた日には佐渡島まで見渡せる。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://www.princehotels.co.jp/image.jsp?id=500500" alt="六日町 八海山スキー場 コースマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.princehotels.co.jp/ski/hakkaisan/winter/coursemap/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -78,28 +90,29 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">六日町 八海山<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">六日町 八海山<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
-          <li>標高差820m・最長5,280mのロングランと、ダウンヒル・コブ・深雪など滑り応えのあるコースが上級者に人気</li>
+          <li>標高差820m・最長5,280mのロングラン。ダウンヒル・コブ・深雪など滑り応えのあるコースが揃う</li>
           <li>81人乗りロープウェーで山頂まで7分。山頂からの魚沼平野の大パノラマは絶景</li>
           <li>小学生以下はシーズン中全日リフト無料で、ファミリーの費用負担が軽い</li>
           <li>ゲレンデを一望する「THE HUT CURRY & RESTAURANT」や石窯ピザの「PIZZA工房 隼」などゲレ食が個性的</li>
-          <li>六日町ICから12kmと近く、湯沢エリアより混雑が少ない</li>
+          <li>六日町ICから12km（平常時約20分）</li>
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>初級コースは山麓と山頂の連絡コース中心で、初心者向けバリエーションが少ない</li>
-          <li>索道はロープウェー1本とペアリフト3本で、ロープウェー待ちの行列が出ることがある</li>
+          <li>索道はロープウェー1本とペアリフト3本</li>
           <li>第2ロマンスリフトは土休日のみ運行で、平日は利用できるコースが限られる</li>
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -125,7 +138,8 @@
       </div>
       <div class="lc-tabs" id="lcTabs"></div>
     </div>
-    <p class="calc-foot" style="margin-top:10px;">公式YouTubeのライブ配信（テスト配信中と表示される場合があります）。</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">公式YouTubeのライブ配信（テスト配信中と表示される場合があります）。</div>
   </section>
 
   <section id="price">
@@ -140,7 +154,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズン（12/19〜3/28）の公式発表料金。ロープウェー・リフト共通。こども（小学生まで）はリフト券売り場で無料の専用チケットを発行（未就学児はおとな同伴）。午前券¥6,000、午後券¥5,500、ロープウェー往復¥3,500・片道¥2,500、リフト1回券¥1,000。オンライン事前購入（KKday）は割安。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズン（12/19〜3/28）の公式発表料金。<details class="more"><summary>くわしい条件</summary>ロープウェー・リフト共通。こども（小学生まで）はリフト券売り場で無料の専用チケットを発行（未就学児はおとな同伴）。午前券¥6,000、午後券¥5,500、ロープウェー往復¥3,500・片道¥2,500、リフト1回券¥1,000。オンライン事前購入（KKday）は割安。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -154,7 +169,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">2025-26シーズンの料金。板・ブーツ単品¥4,000／¥3,000、ストック¥1,000、そり¥700、スノースクート・スノースケート1時間¥1,500。2日・3日料金あり。ゴーグル・手袋の貸出はなし（販売あり）。こども用スノーボードは数量限定。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">2025-26シーズンの料金。<details class="more"><summary>くわしい条件</summary>板・ブーツ単品¥4,000／¥3,000、ストック¥1,000、そり¥700、スノースクート・スノースケート1時間¥1,500。2日・3日料金あり。ゴーグル・手袋の貸出はなし（販売あり）。こども用スノーボードは数量限定。</details></div>
         </div>
       </details>
     </div>
@@ -167,7 +183,8 @@
       <li><div class="shop-main"><span>こどものリフト無料</span><span class="shop-tag">小学生以下はシーズン中全日リフト・ロープウェー無料。リフト券売り場で専用チケットを発行</span></div><span class="shop-tag">無料</span></li>
       <li><div class="shop-main"><span>うさぎ平コース（初級）</span><span class="shop-tag">山麓の697m・平均8°のゆるやかなコース。第1ロマンスリフト沿いで初心者の練習向け</span></div><span class="shop-tag">リフト券で利用可</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">常設のキッズパークは公式サイトに掲載がありません。PRINCE KIDS CLUB会員向けのプログラム（ワンポイントレッスン等）あり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">常設のキッズパークは公式サイトに掲載がありません。PRINCE KIDS CLUB会員向けのプログラム（ワンポイントレッスン等）あり。</div>
   </section>
 
   <section id="gochiso">
@@ -178,7 +195,8 @@
       <li><div class="shop-main"><span>PIZZA工房 隼（第1駐車場横）</span><span class="shop-tag">本格石窯で焼くマリナーラ・ベーコンピザ、ジャンボ牛串焼き。土休日・年末年始の11:00〜15:00</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%85%AD%E6%97%A5%E7%94%BA%E5%85%AB%E6%B5%B7%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20PIZZA%E5%B7%A5%E6%88%BF%20%E9%9A%BC" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>ラーメンコーナー（ベースキャンプ1F）</span><span class="shop-tag">豚ゲンコツと鶏の旨味のスープ。醤油・塩・みそ・麻婆ラーメン、餃子。11:00〜14:30（水・木曜定休）</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%85%AD%E6%97%A5%E7%94%BA%E5%85%AB%E6%B5%B7%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%99%E3%83%BC%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。各店のメニュー料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。各店のメニュー料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</div>
   </section>
 
   <section id="onsen">
@@ -187,7 +205,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>六日町温泉の日帰り入浴施設・旅館</span><span class="shop-tag">六日町駅周辺の温泉街（車で約20分）。日帰り入浴可の施設が複数あり</span></div><span class="shop-tag">施設により異なる</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。各施設の料金・営業時間は直接ご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スキー場内に日帰り温泉施設はありません。各施設の料金・営業時間は直接ご確認ください。</div>
   </section>
 
   <section id="access">
@@ -202,7 +221,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.princehotels.co.jp/ski/hakkaisan/winter/access/" target="_blank" rel="noopener">princehotels.co.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">北関東道〜高崎JCT経由で茨城・栃木方面から、圏央道〜鶴ヶ島JCT経由で神奈川・静岡方面からのアクセスが便利。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">北関東道〜高崎JCT経由で茨城・栃木方面から、圏央道〜鶴ヶ島JCT経由で神奈川・静岡方面からのアクセスが便利。</div>
   </section>
 
   <section id="news">
@@ -212,7 +232,8 @@
       <li><span class="news-date">2026年07月26日</span><a href="https://www.princehotels.co.jp/ski/hakkaisan/informations/cp_okutadami" target="_blank" rel="noopener">山と湖の相互割引キャンペーン（奥只見）</a></li>
       <li><span class="news-date">2026年07月01日</span><a href="https://www.princehotels.co.jp/ski/hakkaisan/informations/kinkenwari" target="_blank" rel="noopener">近県割のご案内</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:10px;">営業期間の掲載日は公式トップページに明記がないため取得日としています。</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">営業期間の掲載日は公式トップページに明記がないため取得日としています。</div>
   </section>
 
   <section id="sns">
@@ -226,6 +247,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月19日〜2027年3月28日（公式発表・予定）。コースマップ・ライブカメラは六日町 八海山スキー場（西武プリンスホテルズ＆リゾーツ）公式サイト掲載の著作物です。</p>

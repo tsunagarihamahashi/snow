@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>志賀高原</title>
+<title>志賀高原の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">長野県 / 東京から約3時間30分</p>
@@ -24,6 +25,16 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥9,500</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">信州中野IC</span></a>
+  </div>
+  <ul class="tags"><li>温泉（エリア内）</li><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +46,10 @@
   <p class="hours-foot">ユネスコエコパーク指定・標高差1,000mの国内最大級のスキーエリア。各スキー場ごとに営業時間・営業期間は異なります</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -66,7 +77,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：18スキー場に駐車場が分散しているため算出対象外。</p>
-    <p class="calc-foot" style="margin-top:8px;">上信越高原国立公園・ユネスコエコパーク指定エリア。標高1,300m超に18のスキー場が集まり、1枚の共通リフト券（キーチケット）で全山のリフト・ゴンドラを利用可能（公式サイトより）。豊富な積雪で例年11月下旬〜5月のロングシーズン営業。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">上信越高原国立公園・ユネスコエコパーク指定エリア。<details class="more"><summary>くわしい条件</summary>標高1,300m超に18のスキー場が集まり、1枚の共通リフト券（キーチケット）で全山のリフト・ゴンドラを利用可能（公式サイトより）。豊富な積雪で例年11月下旬〜5月のロングシーズン営業。</details></div>
     <a class="map-card" href="https://www.shigakogen-ski.or.jp/e-book/" target="_blank" rel="noopener">
       <div class="mc-text">
         <span class="mc-title">全山コースマップ・デジタルパンフレットを見る（公式サイト）</span>
@@ -77,10 +89,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">志賀高原</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">志賀高原</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>18スキー場・80以上のコースという国内最大級のスケールで、レベルやエリアの雰囲気を選んで滑走できる</li>
           <li>1枚の共通リフト券で全山移動でき、旅するように「ライド＆スライド」を楽しめる</li>
@@ -90,7 +102,7 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>エリアが広大で18スキー場すべてを1日で回るのは難しく、初めてだと迷いやすい</li>
           <li>東京から車で約3時間30分、電車では長野駅から乗り継ぎが必要でアクセスに時間がかかる</li>
@@ -98,7 +110,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -140,7 +153,8 @@
         <span class="label">全山共通1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-2027シーズンの窓口販売料金（確定・公式サイトより）。18スキー場・45基のリフト/ゴンドラすべてに乗車可能な「全山共通券（キーチケット）」の1日券。オンライン事前購入は割安になる場合があります。12〜4月の第3日曜（スキーこどもの日）は小学生以下無料。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-2027シーズンの窓口販売料金（確定・公式サイトより）。<details class="more"><summary>くわしい条件</summary>18スキー場・45基のリフト/ゴンドラすべてに乗車可能な「全山共通券（キーチケット）」の1日券。オンライン事前購入は割安になる場合があります。12〜4月の第3日曜（スキーこどもの日）は小学生以下無料。</details></div>
     </div>
   </section>
 
@@ -152,7 +166,8 @@
       <li><div class="shop-main"><span>奥志賀 キッズパーク</span><span class="shop-tag">動く歩道・そり遊び、第1ペアリフト横</span></div><span class="shop-tag">無料</span></li>
       <li><div class="shop-main"><span>丸池 スノーランド＆キッズスクール</span><span class="shop-tag">レンタルそり・動く歩道完備、キッズレッスンあり</span></div><span class="shop-tag">大人¥3,000／子供¥1,500</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">このほか高天ヶ原の託児所（生後3ヶ月〜就学前・完全予約制）など、複数のスキー場にキッズ向け施設あり。営業期間・料金は各スキー場公式サイトでご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">このほか高天ヶ原の託児所（生後3ヶ月〜就学前・完全予約制）など、複数のスキー場にキッズ向け施設あり。営業期間・料金は各スキー場公式サイトでご確認ください。</div>
   </section>
 
   <section id="gochiso">
@@ -162,7 +177,8 @@
       <li><div class="shop-main"><span>THE ROOFTOP DINING</span><span class="shop-tag">ジャイアント・西館山エリア</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F%20THE%20ROOFTOP%20DINING" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>志賀高原 山の駅 山のキッチン</span><span class="shop-tag">サンバレー・丸池・蓮池エリア</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F%20%E5%B1%B1%E3%81%AE%E9%A7%85%20%E5%B1%B1%E3%81%AE%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -173,7 +189,8 @@
       <li><div class="shop-main"><span>木戸池温泉ホテル</span><span class="shop-tag">100％源泉かけ流し・無色透明の単純温泉</span></div><span class="shop-tag">14:00〜18:00</span></li>
       <li><div class="shop-main"><span>志賀高原 白い温泉 渓谷の湯</span><span class="shop-tag">渓谷を眺めながら大自然の中で入浴</span></div><span class="shop-tag">10:00〜14:00</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">上記は日帰り入浴可能な施設の一例です。営業時間・料金・営業カレンダーは季節により変動するため公式サイトでご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">上記は日帰り入浴可能な施設の一例です。営業時間・料金・営業カレンダーは季節により変動するため公式サイトでご確認ください。</div>
   </section>
 
   <section id="access">
@@ -210,6 +227,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：スキー場・エリアにより異なります（例年11月下旬〜5月上旬、公式サイトより）。個別スキー場の正式な開業日は各スキー場公式サイトでご確認ください。ライブカメラ映像は志賀高原観光協会・各スキー場公式サイト掲載の著作物です。</p>

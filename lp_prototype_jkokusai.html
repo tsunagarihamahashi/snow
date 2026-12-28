@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>上越国際スキー場</title>
+<title>上越国際スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関越道 塩沢石打ICから約6km・駅前がゲレンデ</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥5,500</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">塩沢石打IC 約7分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">駅の目の前</span></a>
+  </div>
+  <ul class="tags"><li>ナイター（毎日）</li><li>温泉（場内）</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +47,10 @@
   <p class="hours-foot">2026-27シーズンの公式発表値。山麓リフトから順次山頂へ向けて運行開始。アクティブゾーン（大沢）は12/26〜3/22、フォレストゾーン（当間）は12/29〜3/7の土日祝・年末年始のみ営業</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -47,7 +59,7 @@
     <a href="#onsen">温泉</a>
     <a href="#access">アクセス</a>
     <a href="#news">お知らせ</a>
-    <a href="#sns">X</a>
+    <a href="#sns">SNS</a>
   </div>
 </nav>
 
@@ -67,7 +79,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積が公式に公開されていないため算出対象外（駐車場3,000台・リフト19基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">ホテルグリーンプラザ上越を中心にした初心者・ファミリー向けの「マザーズゾーン」、雪質の良い北斜面の「パノラマゾーン」、最大38°の大別当チャンピオンコースがある「アクティブゾーン」、ブナ林の奥に広がる「フォレストゾーン」の4ゾーン構成。パノラマ山頂から日帰りセンターまで全長6kmのファミリー林間コースは初級者でも山頂の眺望を楽しめる。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">ホテルグリーンプラザ上越を中心にした初心者・ファミリー向けの「マザーズゾーン」、雪質の良い北斜面の「パノラマゾーン」、最大38°の大別当チャンピオンコースがある「アクティブゾーン」、ブナ林の奥に広がる「フォレストゾーン」の4ゾーン構成。<details class="more"><summary>くわしい条件</summary>パノラマ山頂から日帰りセンターまで全長6kmのファミリー林間コースは初級者でも山頂の眺望を楽しめる。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://jkokusai.co.jp/ski/wp-content/uploads/2025/01/a85404dc3f2d12d8116865b7bdb90257.jpg" alt="上越国際スキー場 ゲレンデマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://jkokusai.co.jp/ski/gelande/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -79,10 +92,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">上越国際<wbr>スキー場</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">上越国際<wbr>スキー場</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>JR上越国際スキー場前駅の目の前が日帰りセンター。塩沢石打ICからも約6kmと車・電車どちらでも行きやすい</li>
           <li>4ゾーン・22コースの広大なエリアで、初級者向けの6kmロングコースから最大38°の上級コースまで揃う</li>
@@ -92,7 +105,7 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>土日祝・年末年始はアネックス駐車場が¥1,000（15時以降無料）</li>
           <li>エリアが横に広く、ゾーン間の移動に林間コースやリフトの乗り継ぎで時間がかかる</li>
@@ -100,7 +113,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -138,7 +152,8 @@
         <span class="label">1日入場券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金。リフト券は「入場券」と呼び3歳から必要。今シーズンから入場券の販売は「アソビュー！」（要会員登録）。早割（12/18まで延長）は1日入場券＋が大人¥3,900／ジュニア¥2,200。午後＆ナイター¥4,500／¥2,800／¥3,500、ナイター¥1,500／¥1,000／¥1,000、いっかい入場券¥800。岩原との相互利用は1日単位。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金。<details class="more"><summary>くわしい条件</summary>リフト券は「入場券」と呼び3歳から必要。今シーズンから入場券の販売は「アソビュー！」（要会員登録）。早割（12/18まで延長）は1日入場券＋が大人¥3,900／ジュニア¥2,200。午後＆ナイター¥4,500／¥2,800／¥3,500、ナイター¥1,500／¥1,000／¥1,000、いっかい入場券¥800。岩原との相互利用は1日単位。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -152,7 +167,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">ナイターのみは割安（フルセット大人¥6,500など）。板・ブーツ・ポールの単品、ショートスキー2点セット¥4,500もあり。ゴーグル・グローブのレンタルなし。アネックス利用時はWEB事前申込みが必要、大沢・当間は当日受付。ホテル宿泊者はホテル内の専用レンタルコーナー（料金体系が異なる）。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">ナイターのみは割安（フルセット大人¥6,500など）。<details class="more"><summary>くわしい条件</summary>板・ブーツ・ポールの単品、ショートスキー2点セット¥4,500もあり。ゴーグル・グローブのレンタルなし。アネックス利用時はWEB事前申込みが必要、大沢・当間は当日受付。ホテル宿泊者はホテル内の専用レンタルコーナー（料金体系が異なる）。</details></div>
         </div>
       </details>
     </div>
@@ -166,7 +182,8 @@
       <li><div class="shop-main"><span>ソリランド</span><span class="shop-tag">キッズパラダイス隣。大人も楽しめるソリコース、色々な種類のソリを無料で</span></div><span class="shop-tag">無料</span></li>
       <li><div class="shop-main"><span>スポンジ・ボブ キッズパーク</span><span class="shop-tag">アーチやウェーブのある子供専用の練習パーク</span></div><span class="shop-tag">無料</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2026-27シーズンの公式掲載内容（12月中旬〜）。日帰り利用はアネックスからリーゼン第2ロマンスリフト（3歳以上有料）またはホテル行き無料バスでホテル前へ。託児所「ポーくんのおうち」は2026-27は営業休止。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2026-27シーズンの公式掲載内容（12月中旬〜）。<details class="more"><summary>くわしい条件</summary>日帰り利用はアネックスからリーゼン第2ロマンスリフト（3歳以上有料）またはホテル行き無料バスでホテル前へ。託児所「ポーくんのおうち」は2026-27は営業休止。</details></div>
   </section>
 
   <section id="gochiso">
@@ -177,7 +194,8 @@
       <li><div class="shop-main"><span>サンモリッツ（大別当ゲレンデ下部）</span><span class="shop-tag">長岡生姜醤油ラーメンなど新潟のご当地ラーメンと丼。350席、10:00〜16:00</span></div><a class="maplink" href="https://www.google.com/maps/search/%E4%B8%8A%E8%B6%8A%E5%9B%BD%E9%9A%9B%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%AA%E3%83%83%E3%83%84" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>ホルン（当間第4ゲレンデ下部）</span><span class="shop-tag">暖炉のあるアットホームな店内。特製ソーセージポトフ。230席、現金のみ</span></div><a class="maplink" href="https://www.google.com/maps/search/%E4%B8%8A%E8%B6%8A%E5%9B%BD%E9%9A%9B%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%9B%E3%83%AB%E3%83%B3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。ゲレンデレストランはホテルグリーンプラザ上越の料理長が監修。ホテル内レストラン（窯焼きピッツァのクッチーナなど）も日帰りで利用可。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">2025-26シーズンの内容。<details class="more"><summary>くわしい条件</summary>ゲレンデレストランはホテルグリーンプラザ上越の料理長が監修。ホテル内レストラン（窯焼きピッツァのクッチーナなど）も日帰りで利用可。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</details></div>
   </section>
 
   <section id="onsen">
@@ -186,7 +204,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>縄文の湯（日帰りセンターアネックス2F）</span><span class="shop-tag">樺野沢温泉・ナトリウム-カルシウム塩化物泉。ゲレンデ隣接で滑った後そのまま入浴。平日・休日15:00〜19:00、土曜15:00〜20:00（最終入場30分前）</span></div><span class="shop-tag">大人¥1,000／小人¥500（タオル付き）</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">日程により営業内容が異なります。ホテルグリーンプラザ上越の天然温泉もあり（2026年12月に展望風呂付きの「マザーズ棟」がオープン予定）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">日程により営業内容が異なります。ホテルグリーンプラザ上越の天然温泉もあり（2026年12月に展望風呂付きの「マザーズ棟」がオープン予定）。</div>
   </section>
 
   <section id="access">
@@ -201,15 +220,16 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://jkokusai.co.jp/ski/access/" target="_blank" rel="noopener">jkokusai.co.jp／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">岩原スキー場との完全予約制無料送迎バス（前日17時までにホテルグリーンプラザ上越へ予約）あり。駐車場の情報は2025-26シーズンの掲載値。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">岩原スキー場との完全予約制無料送迎バス（前日17時までにホテルグリーンプラザ上越へ予約）あり。駐車場の情報は2025-26シーズンの掲載値。</div>
   </section>
 
   <section id="news">
     <div class="section-head"><h2><span class="rn">上越国際<wbr>スキー場</span>のお知らせ</h2><span class="section-num">10 / 運営情報</span></div>
     <ul class="news-list" id="newsList">
-      <li><span class="news-date">2026年09月08日</span><a href="https://jkokusai.co.jp/news/20260901/" target="_blank" rel="noopener">2026-2027ウィンターシーズンのご案内</a></li>
-      <li><span class="news-date">2026年09月01日</span><a href="https://jkokusai.co.jp/news/closed/" target="_blank" rel="noopener">休館のご案内</a></li>
-      <li><span class="news-date">2026年08月28日</span><a href="https://jkokusai.co.jp/news/20260828/" target="_blank" rel="noopener">予約システムが新しくなります</a></li>
+      <li><span class="news-date">2026年12月28日</span><a href="https://jkokusai.co.jp/ski/news/%e3%82%b9%e3%82%ad%e3%83%bc%e5%a0%b4%e5%96%b6%e6%a5%ad%e4%ba%88%e5%ae%9a/" target="_blank" rel="noopener">スキー場営業予定</a></li>
+      <li><span class="news-date">2026年10月08日</span><a href="https://jkokusai.co.jp/ski/news/2025110501/" target="_blank" rel="noopener">冬期アルバイト募集</a></li>
+      <li><span class="news-date">2026年09月01日</span><a href="https://jkokusai.co.jp/ski/news/20260901/" target="_blank" rel="noopener">2026-2027シーズン以降のハーフパイプ・スノーパークについて</a></li>
     </ul>
   </section>
 
@@ -224,6 +244,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月12日〜2027年4月4日（公式発表・予定）。ゲレンデマップは上越国際スキー場（ホテルグリーンプラザ上越）公式サイト掲載の著作物です。</p>

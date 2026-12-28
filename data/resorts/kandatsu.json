@@ -335,5 +335,18 @@
       "quad": 3,
       "pair": 3
     }
+  },
+  "facets": {
+    "price_options": [
+      "weekday",
+      "saturday"
+    ],
+    "ic": "湯沢IC 約3分",
+    "rail": "無料シャトル",
+    "night": "あり",
+    "onsen": "場内",
+    "kids_free": false,
+    "park_free": true,
+    "ski_only": false
   }
 }

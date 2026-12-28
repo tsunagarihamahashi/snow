@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>ムイカスノーリゾート</title>
+<title>ムイカスノーリゾートの料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">新潟県 / 関越道 六日町ICから約3km・約5分</p>
@@ -24,6 +25,17 @@
     </div>
   </div>
 </div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥5,600</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">公式サイトで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">六日町IC 約5分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料送迎（土日祝）</span></a>
+  </div>
+  <ul class="tags"><li>駐車場無料</li></ul>
+</div>
 
 <div class="hours-strip">
   <div class="inner">
@@ -35,10 +47,10 @@
   <p class="hours-foot">2026-27シーズンの公式掲載値。リフト券売場はむいか温泉ホテル1階（平日は自動発券機も利用可）。天候・日照時間により運行時間を変更する場合あり</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
-    <a href="#reviews">口コミ</a>
+    <a href="#reviews">特徴</a>
     <a href="#weather">天気</a>
     <a href="#livecam">ライブカメラ</a>
     <a href="#price">料金</a>
@@ -47,7 +59,7 @@
     <a href="#onsen">温泉</a>
     <a href="#access">アクセス</a>
     <a href="#news">お知らせ</a>
-    <a href="#sns">X</a>
+    <a href="#sns">SNS</a>
   </div>
 </nav>
 
@@ -66,7 +78,8 @@
       <div class="stat stat-wide stat-na"><div class="num">算出不可</div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div><span class="idx-tag">算出対象外</span></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさ指標：総面積が公式に公開されていないため算出対象外（駐車場500台・リフト4基）。</p>
-    <p class="calc-foot" style="margin-top:8px;">八海山と南魚沼市を一望する最大幅200mのワイドなメインゲレンデが特徴。ゲレンデ最上部の3コース（ダイナミック・コンドル・イーグル）は板を担いで上がる非圧雪の「オフピステフィールド」で、申請制の管理区域外山岳コースへのアプローチにもなる。スマイルウェーブ・スノーパークルーキー・スマイルクロス・リンリンベルなど初級者向けアトラクションコースが6つ。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">八海山と南魚沼市を一望する最大幅200mのワイドなメインゲレンデが特徴。<details class="more"><summary>くわしい条件</summary>ゲレンデ最上部の3コース（ダイナミック・コンドル・イーグル）は板を担いで上がる非圧雪の「オフピステフィールド」で、申請制の管理区域外山岳コースへのアプローチにもなる。スマイルウェーブ・スノーパークルーキー・スマイルクロス・リンリンベルなど初級者向けアトラクションコースが6つ。</details></div>
     <img class="trail-map-img" id="trailMapImg" src="https://www.muikamachi.com/cms/wp-content/themes/muica2022/images/course_img01-2025_02.jpg" alt="ムイカスノーリゾート ゲレンデマップ（クリックで拡大）" loading="lazy">
     <a class="map-card" href="https://www.muikamachi.com/ski/" target="_blank" rel="noopener">
       <div class="mc-text">
@@ -78,10 +91,10 @@
   </section>
 
   <section id="reviews">
-    <div class="section-head"><h2><span class="rn">ムイカ<wbr>スノーリゾート</span>の口コミまとめ</h2><span class="section-num">02 / みんなの声</span></div>
+    <div class="section-head"><h2><span class="rn">ムイカ<wbr>スノーリゾート</span>の特徴と注意点</h2><span class="section-num">02 / 向き・不向き</span></div>
     <div class="review-cols">
       <div class="review-col good">
-        <p class="review-col-head"><span class="review-dot"></span>良い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>向いている点</p>
         <ul>
           <li>六日町ICから約5分、駐車場500台が全日無料で日帰りしやすい</li>
           <li>最大幅200mの緩やかなメインゲレンデで、初心者・ファミリーがのびのび練習できる</li>
@@ -91,7 +104,7 @@
         </ul>
       </div>
       <div class="review-col bad">
-        <p class="review-col-head"><span class="review-dot"></span>悪い点</p>
+        <p class="review-col-head"><span class="review-dot"></span>気をつけたい点</p>
         <ul>
           <li>コンパクトなゲレンデで、上級者向けは山頂の非圧雪3コースに限られる</li>
           <li>山麓の屋台村食堂・展望レストランは土日祝のみ営業で、平日の食事はホテル内ダイニング中心</li>
@@ -99,7 +112,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">公式サイト掲載情報および一般的な口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">公式サイトの掲載情報をもとに当サイトがまとめたものです。利用者の口コミの要約ではありません。</div>
   </section>
 
   <section id="weather">
@@ -133,7 +147,8 @@
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">2026-27シーズンの公式発表料金（オートゲート・ICカード、営業期間12/24〜3/28）。4時間券 大人¥4,800／中高生¥3,600／小学生¥2,400、3回券¥1,800、10回券¥6,000。スノーエスカレーターは別途1日券¥1,000（2歳以下無料）。障がい者割引1日券¥2,500（本人と同伴1名）。18歳は平日リフト無料の「スマイル18」、19〜22歳は「雪マジ」対象。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">2026-27シーズンの公式発表料金（オートゲート・ICカード、営業期間12/24〜3/28）。<details class="more"><summary>くわしい条件</summary>4時間券 大人¥4,800／中高生¥3,600／小学生¥2,400、3回券¥1,800、10回券¥6,000。スノーエスカレーターは別途1日券¥1,000（2歳以下無料）。障がい者割引1日券¥2,500（本人と同伴1名）。18歳は平日リフト無料の「スマイル18」、19〜22歳は「雪マジ」対象。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -147,7 +162,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">午後半日（13:00〜）はセット¥4,500／¥3,000。板・ブーツ単品¥3,000／¥2,500、ストック¥1,000、長靴¥1,000。グローブ・ゴーグル・帽子のレンタルなし。利用2日前正午までの事前予約で当日の受付がスムーズ。身分証明書が必要。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">午後半日（13:00〜）はセット¥4,500／¥3,000。<details class="more"><summary>くわしい条件</summary>板・ブーツ単品¥3,000／¥2,500、ストック¥1,000、長靴¥1,000。グローブ・ゴーグル・帽子のレンタルなし。利用2日前正午までの事前予約で当日の受付がスムーズ。身分証明書が必要。</details></div>
         </div>
       </details>
     </div>
@@ -161,7 +177,8 @@
       <li><div class="shop-main"><span>アトラクションコース</span><span class="shop-tag">スマイルウェーブ・林間ウェーブ・スマイルクロス・リンリンベルコース・スマイルポールなど初級者向け6コース</span></div><span class="shop-tag">リフト券で利用可</span></li>
       <li><div class="shop-main"><span>室内キッズルーム（ホテル2階）</span><span class="shop-tag">保護者と子供が一緒に過ごせる室内スペース。7:00〜21:00</span></div><span class="shop-tag">無料</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">スノーエスカレーター券は2歳以下無料。未就学児はリフト券を持つ保護者との同伴乗車でリフト無料。SAJムイカスノースクールのキッズレッスンあり。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">スノーエスカレーター券は2歳以下無料。未就学児はリフト券を持つ保護者との同伴乗車でリフト無料。SAJムイカスノースクールのキッズレッスンあり。</div>
   </section>
 
   <section id="gochiso">
@@ -172,7 +189,8 @@
       <li><div class="shop-main"><span>屋台村食堂（山麓ロッジ）</span><span class="shop-tag">ファミリー向けランチとスイーツ。土日祝のみ10:00〜16:30</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%83%A0%E3%82%A4%E3%82%AB%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E5%B1%B1%E9%BA%93%E3%83%AD%E3%83%83%E3%82%B8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>ジェラート工房ヤミー（センターロッジ2階）</span><span class="shop-tag">地元で人気の本格ジェラート店が出店。たこ焼きも。土日祝11:00〜15:00</span></div><a class="maplink" href="https://www.google.com/maps/search/%E3%83%A0%E3%82%A4%E3%82%AB%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88%E5%B7%A5%E6%88%BF%E3%83%A4%E3%83%9F%E3%83%BC" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">各店のメニュー料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">各店のメニュー料金は公式サイトに掲載がないため未記載です。ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。</div>
   </section>
 
   <section id="onsen">
@@ -182,7 +200,8 @@
       <li><div class="shop-main"><span>むいか温泉ホテル（六日町温泉）</span><span class="shop-tag">国民保養温泉地・六日町温泉のナトリウム-塩化物温泉。ゲレンデ直結だが日帰り入浴は現在中止（宿泊者のみ）。冬季は露天風呂閉鎖</span></div><span class="shop-tag">宿泊者のみ</span></li>
       <li><div class="shop-main"><span>六日町温泉の日帰り入浴施設</span><span class="shop-tag">六日町駅周辺（車で約10分）に日帰り入浴可の施設あり</span></div><span class="shop-tag">施設により異なる</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">日帰り客向けの温泉はスキー場内にありません。周辺施設の料金・営業時間は直接ご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">日帰り客向けの温泉はスキー場内にありません。周辺施設の料金・営業時間は直接ご確認ください。</div>
   </section>
 
   <section id="access">
@@ -197,7 +216,8 @@
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.muikamachi.com/access.php" target="_blank" rel="noopener">muikamachi.com／アクセス詳細</a></dd>
     </dl>
-    <p class="calc-foot" style="margin-top:14px;">送迎バスはホテル発8:25〜17:00、六日町駅東口発8:50〜15:50の各7〜9便（2025-26ダイヤ）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">送迎バスはホテル発8:25〜17:00、六日町駅東口発8:50〜15:50の各7〜9便（2025-26ダイヤ）。</div>
   </section>
 
   <section id="news">
@@ -207,7 +227,8 @@
       <li><span class="news-date">2026年09月01日</span><a href="https://www.muikamachi.com/ski/2026-2027-%e6%97%a9%e5%89%b2%e3%82%b7%e3%83%bc%e3%82%ba%e3%83%b3%e3%83%91%e3%82%b9-9%e6%9c%881%e6%97%a5%e7%81%ab%e3%82%88%e3%82%8a%e8%b2%a9%e5%a3%b2%e9%96%8b%e5%a7%8b%ef%bc%81" target="_blank" rel="noopener">2026-2027 早割シーズンパス 9月1日(火)より販売開始！（11/30まで）</a></li>
       <li><span class="news-date">2026年09月01日</span><a href="https://www.muikamachi.com/ski/info-ski/%e3%81%8a%e5%be%97%e3%81%aa%e6%97%a9%e5%89%b2%e3%82%8a%e3%83%aa%e3%83%95%e3%83%881%e6%97%a5%e5%88%b8%e3%81%ae%e3%81%94%e8%b3%bc%e5%85%a5%e3%81%af12%e6%9c%8819%e6%97%a5%e3%81%be%e3%81%a7" target="_blank" rel="noopener">10月1日（木）よりオフィシャルチケットサイト「Smile Ticket」にて早割リフト券販売！</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:10px;">公式サイトのお知らせに掲載日の明記がないものは、本文中の日付をもとにしています。</p>
+    
+    <div class="calc-foot" style="margin-top:10px;">公式サイトのお知らせに掲載日の明記がないものは、本文中の日付をもとにしています。</div>
   </section>
 
   <section id="sns">
@@ -221,6 +242,8 @@
       <span class="mc-arrow">→</span>
     </a>
   </section>
+
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
 
   <footer>
     <p>営業期間：2026年12月24日〜2027年3月28日（公式発表）。ゲレンデマップはムイカスノーリゾート（六日町リゾート）公式サイト掲載の著作物です。</p>

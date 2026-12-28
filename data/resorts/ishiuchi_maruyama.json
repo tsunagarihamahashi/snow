@@ -172,8 +172,8 @@
             "mode": "channel",
             "prices": {
               "web_domestic": 6000,
-              "web_general": 7400,
-              "madoguchi": 7900
+              "web_general": 7900,
+              "madoguchi": 8500
             },
             "note": "WEB国内は日により5,200〜6,800円で変動（目安を表示）"
           },
@@ -193,7 +193,7 @@
             "label": "シニア",
             "cond": "65歳以上・窓口のみ",
             "mode": "fixed",
-            "price": 6700
+            "price": 6800
           },
           {
             "key": "kids",
@@ -221,8 +221,8 @@
             "label": "大人",
             "mode": "channel",
             "prices": {
-              "web_general": 8300,
-              "madoguchi": 8700
+              "web_general": 8800,
+              "madoguchi": 9400
             }
           },
           {
@@ -232,7 +232,7 @@
             "mode": "channel",
             "prices": {
               "web_general": 4400,
-              "madoguchi": 4600
+              "madoguchi": 4700
             }
           },
           {
@@ -240,7 +240,7 @@
             "label": "シニア",
             "cond": "65歳以上・窓口のみ",
             "mode": "fixed",
-            "price": 7400
+            "price": 7600
           }
         ]
       },
@@ -258,7 +258,7 @@
             "key": "adult",
             "label": "大人",
             "mode": "fixed",
-            "price": 6300
+            "price": 6500
           },
           {
             "key": "elemMid",
@@ -578,5 +578,15 @@
       "triple": 5,
       "pair": 3
     }
+  },
+  "facets": {
+    "price_options": "flex",
+    "ic": "塩沢石打IC 約5分",
+    "rail": "無料シャトル",
+    "night": "あり",
+    "onsen": "隣接",
+    "kids_free": false,
+    "park_free": false,
+    "ski_only": false
   }
 }

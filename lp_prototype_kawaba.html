@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>川場スキー場</title>
+<title>川場スキー場の料金・天気・ライブカメラ・アクセス</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap">
@@ -12,6 +12,7 @@
 
 <div class="statusbar">
   <div class="inner">
+    <a class="back-link" href="index.html">← ゲレンデ一覧</a>
     <div class="resort-kicker">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M3 24 12 9l5 8 3-5 9 12H3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 24h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <p class="eyebrow">群馬県 / 首都圏から日帰りのゲレンデ</p>
@@ -22,6 +23,16 @@
       <span class="pill" id="statusPill"><span class="dot"></span><span id="statusText">確認中</span></span>
       <span class="status-note" id="statusNote"></span>
     </div>
+  </div>
+</div>
+<div class="glance">
+  <div class="inner">
+    <a class="gl" href="#price"><span class="gl-k">大人1日券</span><span class="gl-v">¥7,600〜8,400</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">きょうの天気</span><span class="gl-v" id="glWeather">…</span></a>
+    <a class="gl" href="#weather"><span class="gl-k">積雪</span><span class="gl-v" id="glSnow">…</span></a>
+    <a class="gl" href="#livecam"><span class="gl-k">ライブカメラ</span><span class="gl-v">このページで見る</span></a>
+    <a class="gl" href="#access"><span class="gl-k">車</span><span class="gl-v">沼田IC 約25分</span></a>
+    <a class="gl" href="#access"><span class="gl-k">電車</span><span class="gl-v">無料送迎（要予約）</span></a>
   </div>
 </div>
 
@@ -35,7 +46,7 @@
   <p class="hours-foot">終了時刻は日没状況により前後する場合あり。年末年始は始発が繰り上がることがあります</p>
 </div>
 
-<nav class="jumpnav">
+<nav class="jumpnav" aria-label="ページ内の項目">
   <div class="inner">
     <a href="#scale">コース</a>
     <a href="#reviews">口コミ</a>
@@ -64,11 +75,12 @@
       <div class="stat stat-wide tier-low"><div class="num">9<span class="num-unit">位 / 13件</span></div><div class="unit">混雑しにくさ 総合（ゲレンデとリフトの順位平均）</div></div>
     </div>
     <p class="calc-foot" style="margin-top:10px;">混雑しにくさは駐車場台数を来場者数の代理指標として算出した参考値。輸送力は公式発表値。順位は算出対象13ゲレンデ中。</p>
-    <p class="calc-foot" style="margin-top:8px;">標高差640m（1,230m〜1,870m）。フード付きリフトもあり初級者でも山頂まで行ける構成。</p>
+    
+    <div class="calc-foot" style="margin-top:8px;">標高差640m（1,230m〜1,870m）。フード付きリフトもあり初級者でも山頂まで行ける構成。</div>
     <a class="map-card" href="https://www.kawaba.co.jp/gelande/course/" target="_blank" rel="noopener">
       <div class="mc-text">
         <span class="mc-title">コースマップを見る（公式サイト）</span>
-        <span class="mc-sub">全体図の画像を確認できていないため、公式サイトへのリンクに留めています</span>
+        <span class="mc-sub">コース全体図は公式サイトで見られます</span>
       </div>
       <span class="mc-arrow">→</span>
     </a>
@@ -97,7 +109,8 @@
         </ul>
       </div>
     </div>
-    <p class="calc-foot" style="margin-top:14px;">じゃらん・SURF&SNOW・スキー・スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">じゃらん・SURF&SNOW・スキー・スノボ研究所等の口コミサイトに投稿された内容を要約したものです（個別の口コミそのものではありません）。</div>
   </section>
 
   <section id="weather">
@@ -130,17 +143,18 @@
     <div class="section-head"><h2><span class="rn">川場<wbr>スキー場</span>のリフト券・人数計算</h2><span class="section-num">05 / 料金</span></div>
     <div class="calc-card">
       <div class="daytype-toggle" role="group" aria-label="日付タイプ">
-        <button data-day="normal" aria-pressed="true">通常</button>
-        <button data-day="peak_wd" aria-pressed="false">繁忙期平日</button>
-        <button data-day="peak_we" aria-pressed="false">繁忙期休日</button>
+        <button data-day="weekday" aria-pressed="true">平日</button>
+        <button data-day="weekend" aria-pressed="false">土日祝</button>
         <button data-day="special" aria-pressed="false">特定日</button>
+        <button data-day="spring" aria-pressed="false">春滑り</button>
       </div>
       <div id="catRows"></div>
       <div class="calc-total">
         <span class="label">1日券 合計</span>
         <span class="amount" id="totalAmount">¥0</span>
       </div>
-      <p class="calc-foot">シニア・中学生は50歳以上または中学生が対象。繁忙期のシニア・中学生料金は未確認のため通常料金と同額で表示しています。特定日は年末年始等の指定日。</p>
+      
+    <div class="calc-foot" style="margin-top:10px;">公式サイトの掲載料金（2026年12月28日確認）。<details class="more"><summary>くわしい条件</summary>特定日は12/30、1/2・9・10、2/6・13・20・27。10時から使える5時間券は大人¥7,000。春滑りの未就学児料金は公式サイトに記載がありません。</details></div>
       <details class="rental-acc">
         <summary>レンタル料金をシミュレーション<span class="chev">▾</span></summary>
         <div class="rental-sim">
@@ -154,7 +168,8 @@
             <span class="label">リフト券＋レンタル 合計</span>
             <span class="amount" id="grandTotalAmount">¥0</span>
           </div>
-          <p class="calc-foot">大人は高校生以上、小人は中学生以下。事前決済利用で1品目あたり200円程度割引の場合あり。</p>
+          
+    <div class="calc-foot" style="margin-top:10px;">大人は高校生以上、小人は中学生以下。事前決済利用で1品目あたり200円程度割引の場合あり。</div>
         </div>
       </details>
     </div>
@@ -166,7 +181,8 @@
     <ul class="shop-list">
       <li><div class="shop-main"><span>キッズパーク</span><span class="shop-tag">フード付きスノーエスカレーター完備。そり・スノーストライダー</span></div><span class="shop-tag">未就学児1日券¥2,000</span></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">3歳〜就学前は1日券¥2,000、2歳以下は無料。「NSDキッズプログラム」会員はキッズパーク無料。最新情報は<a class="outlink" href="https://www.kawaba.co.jp/" rel="noopener" target="_blank">公式サイト</a>でご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">3歳〜就学前は1日券¥2,000、2歳以下は無料。「NSDキッズプログラム」会員はキッズパーク無料。最新情報は<a class="outlink" href="https://www.kawaba.co.jp/" rel="noopener" target="_blank">公式サイト</a>でご確認ください。</div>
   </section>
 
   <section id="gochiso">
@@ -178,7 +194,8 @@
       <li><div class="shop-main"><span>パノラマハウス</span><span class="shop-tag">ゲレンデ中腹・カワバーガー</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%B7%9D%E5%A0%B4%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E3%83%8F%E3%82%A6%E3%82%B9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
       <li><div class="shop-main"><span>かわばジェラート</span><span class="shop-tag">川場産生乳のジェラート</span></div><a class="maplink" href="https://www.google.com/maps/search/%E5%B7%9D%E5%A0%B4%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%81%8B%E3%82%8F%E3%81%B0%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>地図で見る</a></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">ゲレ飯コスパ指数は算出に必要な店舗データが十分に集まっていないため今回は未掲載です。各店の評価・写真・営業時間はGoogleマップの店舗ページに委ねる方針です。</div>
   </section>
 
   <section id="onsen">
@@ -189,7 +206,8 @@
       <li><div class="shop-main"><span>かわば田園温泉 楽楽の湯</span><span class="shop-tag">道の駅 川場田園プラザすぐそば</span></div></li>
       <li><div class="shop-main"><span>川場温泉 悠湯里庵</span><span class="shop-tag">スキー場から約14分・10:30〜20:00</span></div></li>
     </ul>
-    <p class="calc-foot" style="margin-top:14px;">料金・営業時間は変動するため、各施設にご確認ください。</p>
+    
+    <div class="calc-foot" style="margin-top:14px;">料金・営業時間は変動するため、各施設にご確認ください。</div>
   </section>
 
   <section id="access">
@@ -200,7 +218,7 @@
       <dt>電車</dt>
       <dd>JR沼田駅・上毛高原駅から無料送迎バスあり（朝・夕のみ、要予約）</dd>
       <dt>駐車場</dt>
-      <dd>立体駐車場900台＋屋外400台＝計1,300台。立体駐車場は日帰りスキーセンターと直結</dd>
+      <dd>立体駐車場900台＋屋外400台＝計1,300台。立体駐車場は日帰りスキーセンターと直結。レギュラーシーズンの土日祝は立体¥1,500・屋外第1¥1,000（屋外第2〜5は無料）</dd>
       <dt>公式</dt>
       <dd><a class="outlink" href="https://www.kawaba.co.jp/access/" rel="noopener" target="_blank">kawaba.co.jp／アクセス詳細</a></dd>
     </dl>
@@ -227,13 +245,15 @@
     </a>
   </section>
 
+  <a class="back-bottom" href="index.html">← ほかのゲレンデと比べる</a>
+
   <footer>
     <p>営業期間：例年12月中旬〜4月中旬（2025-26シーズンは2025年12月13日〜2026年4月19日）。2026-27シーズンの正式な日程は公式サイトでご確認ください。ゲレンデマップ画像は各スキー場の著作物のため本ページには掲載せず、公式サイトへ直接リンクしています。</p>
     <p>データ精度：料金・面積は複数の公開情報を照合した参考値です。当日の運行状況は公式サイトのライブ情報を優先してください。</p>
   </footer>
 </div>
 
-<script>window.RESORT = {"livecam": {"alt": "\u5ddd\u5834\u30b9\u30ad\u30fc\u5834\u30e9\u30a4\u30d6\u30ab\u30e1\u30e9", "aspect": "4/3", "cams": [{"label": "\u30b2\u30ec\u30f3\u30c7\uff08\u4e2d\u9593\u30a8\u30ea\u30a2\uff09", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch2.jpg"}, {"label": "\u30d1\u30ce\u30e9\u30de\u30cf\u30a6\u30b9", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch3.jpg"}, {"label": "FLUX PARK", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch4.jpg"}, {"label": "\u99d0\u8eca\u5834", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch5.jpg"}], "cards": [], "foot": null, "label": "\u30b2\u30ec\u30f3\u30c7\uff08\u4e2d\u9593\u30a8\u30ea\u30a2\uff09", "refresh_ms": 30000, "type": "image"}, "price": {"aria_label": "\u65e5\u4ed8\u30bf\u30a4\u30d7", "categories": [{"cond": null, "key": "adult", "label": "\u5927\u4eba"}, {"cond": null, "key": "elem", "label": "\u5c0f\u5b66\u751f"}, {"cond": "50\u6b73\u4ee5\u4e0a \u307e\u305f\u306f \u4e2d\u5b66\u751f", "key": "senior", "label": "\u30b7\u30cb\u30a2\u30fb\u4e2d\u5b66\u751f"}, {"cond": "\u672a\u5c31\u5b66\u5150", "key": "infant", "label": "\u5e7c\u5150"}], "counts": {"adult": 2, "elem": 0, "infant": 0, "senior": 0}, "default_option": "normal", "foot": "\u30b7\u30cb\u30a2\u30fb\u4e2d\u5b66\u751f\u306f50\u6b73\u4ee5\u4e0a\u307e\u305f\u306f\u4e2d\u5b66\u751f\u304c\u5bfe\u8c61\u3002\u7e41\u5fd9\u671f\u306e\u30b7\u30cb\u30a2\u30fb\u4e2d\u5b66\u751f\u6599\u91d1\u306f\u672a\u78ba\u8a8d\u306e\u305f\u3081\u901a\u5e38\u6599\u91d1\u3068\u540c\u984d\u3067\u8868\u793a\u3057\u3066\u3044\u307e\u3059\u3002\u7279\u5b9a\u65e5\u306f\u5e74\u672b\u5e74\u59cb\u7b49\u306e\u6307\u5b9a\u65e5\u3002", "intro": null, "mode": "toggle", "options": [{"key": "normal", "label": "\u901a\u5e38"}, {"key": "peak_wd", "label": "\u7e41\u5fd9\u671f\u5e73\u65e5"}, {"key": "peak_we", "label": "\u7e41\u5fd9\u671f\u4f11\u65e5"}, {"key": "special", "label": "\u7279\u5b9a\u65e5"}], "price_table": {"normal": {"adult": 5900, "elem": 2800, "infant": 0, "senior": 4000}, "peak_wd": {"adult": 6500, "elem": 2800, "infant": 0, "senior": 4000}, "peak_we": {"adult": 6800, "elem": 2800, "infant": 0, "senior": 4000}, "special": {"adult": 7300, "elem": 5700, "infant": 0, "senior": 6800}}, "total_label": "1\u65e5\u5238 \u5408\u8a08"}, "rental": {"default_line": {"category": "adult", "count": 1, "plan": "ski_set"}, "foot": "\u5927\u4eba\u306f\u9ad8\u6821\u751f\u4ee5\u4e0a\u3001\u5c0f\u4eba\u306f\u4e2d\u5b66\u751f\u4ee5\u4e0b\u3002\u4e8b\u524d\u6c7a\u6e08\u5229\u7528\u30671\u54c1\u76ee\u3042\u305f\u308a200\u5186\u7a0b\u5ea6\u5272\u5f15\u306e\u5834\u5408\u3042\u308a\u3002", "legend": null, "mode": "cart", "plans": [{"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 6000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 4800}], "id": "ski_set", "label": "\u30b9\u30ad\u30fc3\u70b9\u30bb\u30c3\u30c8\uff08\u677f\u30fb\u30d6\u30fc\u30c4\u30fb\u30b9\u30c8\u30c3\u30af\uff09"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 6000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 4800}], "id": "board_set", "label": "\u30b9\u30ce\u30fc\u30dc\u30fc\u30c92\u70b9\u30bb\u30c3\u30c8\uff08\u30dc\u30fc\u30c9\u30fb\u30d6\u30fc\u30c4\uff09"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4300}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3900}], "id": "board_only", "label": "\u677f\uff0f\u30dc\u30fc\u30c9\u306e\u307f"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4300}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3900}], "id": "boots_only", "label": "\u30d6\u30fc\u30c4\u306e\u307f"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 2000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 1300}], "id": "poles_only", "label": "\u30b9\u30c8\u30c3\u30af\u306e\u307f"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 5500}, {"key": "child", "label": "\u5c0f\u4eba", "price": 4700}], "id": "wear_set", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30bb\u30c3\u30c8"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4200}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3900}], "id": "wear_half", "label": "\u30a6\u30a7\u30a2\uff08\u30b8\u30e3\u30b1\u30c3\u30c8\u307e\u305f\u306f\u30d1\u30f3\u30c4\u306e\u307f\uff09"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3700}], "id": "snowboots", "label": "\u30b9\u30ce\u30fc\u30d6\u30fc\u30c4"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 2000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 1000}], "id": "helmet", "label": "\u30d8\u30eb\u30e1\u30c3\u30c8"}], "summary": "\u30ec\u30f3\u30bf\u30eb\u6599\u91d1\u3092\u30b7\u30df\u30e5\u30ec\u30fc\u30b7\u30e7\u30f3"}, "season": {"approximate": true, "end": "2027-04-18", "next_note": "\u6b21\u30b7\u30fc\u30ba\u30f3\u306f\u4f8b\u5e7412\u6708\u4e2d\u65ec\u30aa\u30fc\u30d7\u30f3\u4e88\u5b9a", "start": "2026-12-12"}, "snow": {"fallback_url": "https://www.kawaba.co.jp/", "key": "kawaba", "layout": "amount"}, "weather": {"foot": "\u5c71\u9802\u4ed8\u8fd1\uff08\u6a19\u9ad8\u7d041,300m\uff09\u306e\u4e88\u5831\u3002\u003ca href=\"https://weathernews.jp/s/ski/spot/34201/\" rel=\"noopener\" target=\"_blank\"\u003e\u73fe\u5730\u306e\u6700\u65b0\u60c5\u5831\u003c/a\u003e\u3082\u5408\u308f\u305b\u3066\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002", "lat": 36.7689, "lon": 139.1081}};</script>
+<script>window.RESORT = {"livecam": {"alt": "\u5ddd\u5834\u30b9\u30ad\u30fc\u5834\u30e9\u30a4\u30d6\u30ab\u30e1\u30e9", "aspect": "4/3", "cams": [{"label": "\u30b2\u30ec\u30f3\u30c7\uff08\u4e2d\u9593\u30a8\u30ea\u30a2\uff09", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch2.jpg"}, {"label": "\u30d1\u30ce\u30e9\u30de\u30cf\u30a6\u30b9", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch3.jpg"}, {"label": "FLUX PARK", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch4.jpg"}, {"label": "\u99d0\u8eca\u5834", "url": "https://livecam.kannet.ne.jp/kawaba-sky/kawaba-ch5.jpg"}], "cards": [], "foot": null, "label": "\u30b2\u30ec\u30f3\u30c7\uff08\u4e2d\u9593\u30a8\u30ea\u30a2\uff09", "refresh_ms": 30000, "type": "image"}, "price": {"aria_label": "\u65e5\u4ed8\u30bf\u30a4\u30d7", "categories": [{"cond": null, "key": "adult", "label": "\u5927\u4eba"}, {"cond": "\u5c0f\u5b66\u751f\u30fb\u4e2d\u5b66\u751f", "key": "elem", "label": "\u5c0f\u4eba"}, {"cond": "50\u6b73\u4ee5\u4e0a", "key": "senior", "label": "\u30b7\u30cb\u30a2"}, {"cond": "2\u6b73\u4ee5\u4e0b\u306f\u7121\u6599\uff08IC\u30ab\u30fc\u30c9\u4fdd\u8a3c\u91d1\u00a5500\uff09", "key": "infant", "label": "3\u6b73\u4ee5\u4e0a\u306e\u672a\u5c31\u5b66\u5150"}], "counts": {"adult": 2, "elem": 0, "infant": 0, "senior": 0}, "default_option": "weekday", "foot": "\u516c\u5f0f\u30b5\u30a4\u30c8\u306e\u63b2\u8f09\u6599\u91d1\uff082026\u5e7412\u670828\u65e5\u78ba\u8a8d\uff09\u3002\u7279\u5b9a\u65e5\u306f12/30\u30011/2\u30fb9\u30fb10\u30012/6\u30fb13\u30fb20\u30fb27\u300210\u6642\u304b\u3089\u4f7f\u3048\u308b5\u6642\u9593\u5238\u306f\u5927\u4eba\u00a57,000\u3002\u6625\u6ed1\u308a\u306e\u672a\u5c31\u5b66\u5150\u6599\u91d1\u306f\u516c\u5f0f\u30b5\u30a4\u30c8\u306b\u8a18\u8f09\u304c\u3042\u308a\u307e\u305b\u3093\u3002", "intro": null, "mode": "toggle", "options": [{"key": "weekday", "label": "\u5e73\u65e5"}, {"key": "weekend", "label": "\u571f\u65e5\u795d"}, {"key": "special", "label": "\u7279\u5b9a\u65e5"}, {"key": "spring", "label": "\u6625\u6ed1\u308a"}], "price_table": {"special": {"adult": 8400, "elem": 5800, "infant": 2500, "senior": 7900}, "spring": {"adult": 6900, "elem": 4000, "infant": null, "senior": 6600}, "weekday": {"adult": 7600, "elem": 5000, "infant": 2500, "senior": 7100}, "weekend": {"adult": 7900, "elem": 5200, "infant": 2500, "senior": 7300}}, "total_label": "1\u65e5\u5238 \u5408\u8a08"}, "rental": {"default_line": {"category": "adult", "count": 1, "plan": "ski_set"}, "foot": "\u5927\u4eba\u306f\u9ad8\u6821\u751f\u4ee5\u4e0a\u3001\u5c0f\u4eba\u306f\u4e2d\u5b66\u751f\u4ee5\u4e0b\u3002\u4e8b\u524d\u6c7a\u6e08\u5229\u7528\u30671\u54c1\u76ee\u3042\u305f\u308a200\u5186\u7a0b\u5ea6\u5272\u5f15\u306e\u5834\u5408\u3042\u308a\u3002", "legend": null, "mode": "cart", "plans": [{"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 6000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 4800}], "id": "ski_set", "label": "\u30b9\u30ad\u30fc3\u70b9\u30bb\u30c3\u30c8\uff08\u677f\u30fb\u30d6\u30fc\u30c4\u30fb\u30b9\u30c8\u30c3\u30af\uff09"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 6000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 4800}], "id": "board_set", "label": "\u30b9\u30ce\u30fc\u30dc\u30fc\u30c92\u70b9\u30bb\u30c3\u30c8\uff08\u30dc\u30fc\u30c9\u30fb\u30d6\u30fc\u30c4\uff09"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4300}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3900}], "id": "board_only", "label": "\u677f\uff0f\u30dc\u30fc\u30c9\u306e\u307f"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4300}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3900}], "id": "boots_only", "label": "\u30d6\u30fc\u30c4\u306e\u307f"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 2000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 1300}], "id": "poles_only", "label": "\u30b9\u30c8\u30c3\u30af\u306e\u307f"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 5500}, {"key": "child", "label": "\u5c0f\u4eba", "price": 4700}], "id": "wear_set", "label": "\u30a6\u30a7\u30a2\u4e0a\u4e0b\u30bb\u30c3\u30c8"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4200}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3900}], "id": "wear_half", "label": "\u30a6\u30a7\u30a2\uff08\u30b8\u30e3\u30b1\u30c3\u30c8\u307e\u305f\u306f\u30d1\u30f3\u30c4\u306e\u307f\uff09"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 4000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 3700}], "id": "snowboots", "label": "\u30b9\u30ce\u30fc\u30d6\u30fc\u30c4"}, {"categories": [{"key": "adult", "label": "\u5927\u4eba", "price": 2000}, {"key": "child", "label": "\u5c0f\u4eba", "price": 1000}], "id": "helmet", "label": "\u30d8\u30eb\u30e1\u30c3\u30c8"}], "summary": "\u30ec\u30f3\u30bf\u30eb\u6599\u91d1\u3092\u30b7\u30df\u30e5\u30ec\u30fc\u30b7\u30e7\u30f3"}, "season": {"approximate": true, "end": "2027-04-18", "next_note": "\u6b21\u30b7\u30fc\u30ba\u30f3\u306f\u4f8b\u5e7412\u6708\u4e2d\u65ec\u30aa\u30fc\u30d7\u30f3\u4e88\u5b9a", "start": "2026-12-12"}, "snow": {"fallback_url": "https://www.kawaba.co.jp/", "key": "kawaba", "layout": "amount"}, "weather": {"foot": "\u5c71\u9802\u4ed8\u8fd1\uff08\u6a19\u9ad8\u7d041,300m\uff09\u306e\u4e88\u5831\u3002\u003ca href=\"https://weathernews.jp/s/ski/spot/34201/\" rel=\"noopener\" target=\"_blank\"\u003e\u73fe\u5730\u306e\u6700\u65b0\u60c5\u5831\u003c/a\u003e\u3082\u5408\u308f\u305b\u3066\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002", "lat": 36.7689, "lon": 139.1081}};</script>
 <script src="assets/site.js"></script>
 </body>
 </html>

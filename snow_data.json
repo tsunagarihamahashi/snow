@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T01:27:11.110167+00:00",
+  "scraped_at": "2027-01-01T01:45:26.247897+00:00",
   "resorts": {
     "oze_iwakura": {
       "available": true,
@@ -14,7 +14,7 @@
     "kawaba": {
       "available": true,
       "amount": 70.0,
-      "updated": "2026/12/31/06:07"
+      "updated": "2027/01/01/06:07"
     },
     "marunuma": {
       "available": false,
@@ -23,7 +23,7 @@
     "hodaigi": {
       "available": true,
       "amount": 60.0,
-      "updated": "2026.12.31 06:00"
+      "updated": "2027.1.1 06:00"
     },
     "naeba": {
       "available": false,
